@@ -35,7 +35,7 @@
  xmin=1,xmax=512,xmode=log,log basis x=2,
  xtick={1,8,64,512},xticklabels={1,8,64,512},
  ymin=1e-4,ymax=1,ytick={1e-4,1e-3,1e-2,1e-1,1},
- xlabel={Tree depth $n$},ylabel={Tail probability $\widehat P_h$},
+ xlabel={Tree depth $n$},ylabel={Tail probability $\widehat H_n(h)$},
  legend pos=north east]
 \addplot[blue,,mark=*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
 table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_a_h9_10.csv};

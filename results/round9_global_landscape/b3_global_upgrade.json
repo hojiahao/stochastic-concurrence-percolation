@@ -1,0 +1,31 @@
+{
+  "low_q_growth_factor": "15/8",
+  "low_q_growth_bernstein": [
+    "9/8",
+    "9/16",
+    "7/64"
+  ],
+  "quarter_invariance_bernstein": [
+    "21/16",
+    "33/8",
+    "3"
+  ],
+  "fixed_point_jury_P_bernstein": [
+    "3/8",
+    "81/224",
+    "33/98",
+    "939/2744",
+    "225/343"
+  ],
+  "fixed_point_jury_R_bernstein": [
+    "3/2",
+    "45/28",
+    "411/196",
+    "3993/1372",
+    "1125/343"
+  ],
+  "exact_critical_amplitude_m2_over_dc": "63281250/15647317",
+  "exact_critical_amplitude_decimal": 4.044223683843051,
+  "axis_derivative_at_qstar": "-3/7",
+  "critical_exponent_beta": "1/2"
+}

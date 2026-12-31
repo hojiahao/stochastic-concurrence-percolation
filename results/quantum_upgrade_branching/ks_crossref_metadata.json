@@ -1,0 +1,408 @@
+{
+  "query_url": "https://api.crossref.org/works/10.1214/aoap/1019487349",
+  "retrieved_utc": "2026-12-31T15:17:27.753718+00:00",
+  "response_sha256": "6d75cc1021e834fddc00387d1ab2f6b2e0aef376df8236a93804c622967c0496",
+  "metadata": {
+    "indexed": {
+      "date-parts": [
+        [
+          2026,
+          11,
+          26
+        ]
+      ],
+      "date-time": "2026-11-26T18:17:38Z",
+      "timestamp": 1795717058887,
+      "version": "4.11.3"
+    },
+    "reference-count": 40,
+    "publisher": "Institute of Mathematical Statistics",
+    "issue": "2",
+    "content-domain": {
+      "domain": [],
+      "crossmark-restriction": false
+    },
+    "short-container-title": [
+      "Ann. Appl. Probab."
+    ],
+    "published-print": {
+      "date-parts": [
+        [
+          2000,
+          5,
+          1
+        ]
+      ]
+    },
+    "abstract": "<jats:p>Consider a process in which information is transmitted from a given root node on a noisy tree network $T$.We start with an unbiased random bit $R$ at the root of the tree and send it down the edges of $T$.On every edge the bit can be reversed with probability $\\varepsilon$, and these errors occur independently. The goal is to reconstruct $R$ from the values which arrive at the $n$th level of the tree. This model has been studied in information theory,genetics and statistical mechanics.We bound the reconstruction probability from above, using the maximum flow on $T$ viewed as a capacitated network, and from below using the electrical conductance of $T$. For general infinite trees, we establish a sharp threshold: the probability of correct reconstruction tends to 1/2 as $n \\to \\infty$ if $(1 - 2\\varepsilon)^2 &lt; p_c(T)$, but the reconstruction probability stays bounded away from ½ if the opposite inequality holds. Here $p_c(T)$ is the critical probability for percolation on $T$; in particular $p_c(T) = 1/b$ for the $b + 1$-regular tree. The asymptotic reconstruction problem is equivalent to purity of the “free boundary” Gibbs state for the Ising model on a tree. The special case of regular trees was solved in 1995 by Bleher, Ruiz and Zagrebnov; our extension to general trees depends on a coupling argument and on a reconstruction algorighm that weights the input bits by the electrical current flow from the root to the leaves.</jats:p>",
+    "DOI": "10.1214/aoap/1019487349",
+    "type": "journal-article",
+    "created": {
+      "date-parts": [
+        [
+          2002,
+          10,
+          11
+        ]
+      ],
+      "date-time": "2002-10-11T16:16:32Z",
+      "timestamp": 1034352992000
+    },
+    "page": "410-433",
+    "source": "Crossref",
+    "is-referenced-by-count": 163,
+    "title": [
+      "Broadcasting on trees and the Ising model"
+    ],
+    "prefix": "10.1214",
+    "volume": "10",
+    "author": [
+      {
+        "given": "William",
+        "family": "Evans",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Claire",
+        "family": "Kenyon",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Yuval",
+        "family": "Peres",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Leonard J.",
+        "family": "Schulman",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "member": "108",
+    "reference": [
+      {
+        "key": "12",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[12] Fitch, W. M. (1971). Toward defining the course of evolution: minimum change for a specific tree topology. Syst. Zool. 20 406-416.",
+        "DOI": "10.1093/sysbio/20.4.406"
+      },
+      {
+        "key": "13",
+        "unstructured": "432 EVANS, KENYON, PERES AND SCHULMAN"
+      },
+      {
+        "key": "39",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[38] von Neumann, J. (1956). Probabilistic logics and the synthesis of reliable organisms from unreliable components. In Automata Studies (C. E. Shannon and J. McCarthy, eds.) 43-98. Princeton Univ. Press.",
+        "DOI": "10.1515/9781400882618-003"
+      },
+      {
+        "key": "40",
+        "unstructured": "LRI, Universit´e de Paris-Sud Orsay France E-mail: Claire.Kenyon@lri.fr"
+      },
+      {
+        "key": "1",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[1] Benjamini, I., Pemantle, R. and Peres, Y. (1998). Unpredictable paths and percolation. Ann. Probab. 26 1198-1211.",
+        "DOI": "10.1214/aop/1022855749"
+      },
+      {
+        "key": "2",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[2] Bleher, P. M., Ruiz, J. and Zagrebnov, V. A. (1995). On the purity of the limiting Gibbs state for the Ising model on the Bethe lattice. J. Statist. Phys. 79 473-482.",
+        "DOI": "10.1007/BF02179399"
+      },
+      {
+        "key": "3",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[3] Brightwell, G. R. and Winkler, P. (1999). Graph homomorphisms and phase transitions. J. Combin. Theory Ser. A. To appear.",
+        "DOI": "10.1006/jctb.1999.1899"
+      },
+      {
+        "key": "4",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[4] Cavender, J. (1978). Taxonomy with confidence. Math. Biosci. 40 271-280.",
+        "DOI": "10.1016/0025-5564(78)90089-5"
+      },
+      {
+        "key": "5",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[5] Chayes, J. T., Chayes, L., Sethna, J. P. and Thouless, D. J. (1986). A mean field spin glass with short range interactions, Comm. Math. Phys. 106 41-89.",
+        "DOI": "10.1007/BF01210926"
+      },
+      {
+        "key": "6",
+        "unstructured": "[6] Cover, T. M. and Thomas, J. A. (1991). Elements of Information Theory. Wiley, New York."
+      },
+      {
+        "key": "7",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[7] Doyle, P. G. and Snell, E. J. (1984). Random Walks and Electrical Networks. Math. Assoc. Amer., Washington, D.C.",
+        "DOI": "10.5948/UPO9781614440222"
+      },
+      {
+        "key": "8",
+        "unstructured": "[8] Evans, W. (1994). Information theory and noisy computation. Ph.D. dissertation, Dept. Computer Science, Univ. California, Berkeley."
+      },
+      {
+        "key": "9",
+        "unstructured": "[9] Evans, W., Kenyon, C., Peres, Y. and Schulman, L. J. (1995). A critical phenomenon in a broadcast process. Unpublished manuscript."
+      },
+      {
+        "key": "10",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[10] Evans, W. and Schulman, L. J. (1993). Signal propagation, with application to a lower bound on the depth of noisy formulas. In Proceedings of the 34th Annual Symposium on Foundations of Computer Science 594-603.",
+        "DOI": "10.1109/SFCS.1993.366827"
+      },
+      {
+        "key": "11",
+        "unstructured": "[11] Evans, W. and Schulman, L. J. (1994). Lower bound on the depth of noisy circuits. Unpublished manuscript."
+      },
+      {
+        "key": "14",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[13] Georgii, H. O. (1988). Gibbs Measures and Phase Transitions. de Gruyter, Berlin.",
+        "DOI": "10.1515/9783110850147"
+      },
+      {
+        "key": "15",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[14] Grimmett, G. R. (1996). Percolation and disordered systems. Lectures in Probability Theory and Statistics, Ecole d'Et´e de Probabilit´es de Saint Flour XXVI. Lecture Notes in Math. 1665 153-300. Springer, Berlin.",
+        "DOI": "10.1007/BFb0092620"
+      },
+      {
+        "key": "16",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[15] H¨aggstr ¨om, O. and Mossel, E. (1998). A nearest neighbor process with low predictability and percolation in 2 + dimensions. Ann. Probab. 26 1212-1231.",
+        "DOI": "10.1214/aop/1022855750"
+      },
+      {
+        "key": "17",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[16] Hajek, B. and Weller, T. (1991). On the maximum tolerable noise for reliable computation by formulas. IEEE Trans. Inform. Theory 37 388-391.",
+        "DOI": "10.1109/18.75261"
+      },
+      {
+        "key": "18",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[17] Hartigan, J. A. (1971). Minimum mutation fits to a given tree. Biometrics 29 53-65.",
+        "DOI": "10.2307/2529676"
+      },
+      {
+        "key": "19",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[18] Higuchi, Y. (1977). Remarks on the limiting Gibbs state on a d+1 -tree. Publ. RIMS Kyoto Univ. 13 335-348.",
+        "DOI": "10.2977/prims/1195189812"
+      },
+      {
+        "key": "20",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[19] Ioffe, D. (1996). A note on the extremality of the disordered state for the Ising model on the Bethe lattice. Lett. Math. Phys. 37 137-143.",
+        "DOI": "10.1007/BF00416016"
+      },
+      {
+        "key": "21",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[20] Ioffe, D. (1996). A note on the extremality of the disordered state for the Ising model on the Bethe lattice. In Trees (B. Chauvin, S. Cohen, A. Roualt, eds.). Birkh¨auser, Boston.",
+        "DOI": "10.1007/BF00416016"
+      },
+      {
+        "key": "22",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[21] Kesten, H. and Stigum, B. P. (1966). Additional limit theorems for indecomposable multidimensional Galton-Watson processes. Ann. Math. Statist. 37 1463-1481.",
+        "DOI": "10.1214/aoms/1177699139"
+      },
+      {
+        "key": "23",
+        "unstructured": "[22] Le Cam, L. (1974). Notes on Asymptotic Methods in Statistical Decision Theory. Centre de Rech. Math., Univ. Montr´eal."
+      },
+      {
+        "key": "24",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[23] Lyons, R. (1989). The Ising model and percolation on trees and tree-like graphs. Comm. Math. Phys. 125 337-352.",
+        "DOI": "10.1007/BF01217911"
+      },
+      {
+        "key": "25",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[24] Lyons, R. (1990). Random walks and percolation on trees. Ann. Probab. 18 931-958.",
+        "DOI": "10.1214/aop/1176990730"
+      },
+      {
+        "key": "26",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[25] Lyons, R. (1992). Random walks, capacity, and percolation on trees. Ann. Probab. 20 2043- 2088.",
+        "DOI": "10.1214/aop/1176989540"
+      },
+      {
+        "key": "27",
+        "unstructured": "[26] Lyons, R. and Peres, Y. (1997). Probability on Trees and Networks. To appear. Available at http://php.indiana.edu/ rdlyons/."
+      },
+      {
+        "key": "28",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[27] Moore, T. and Snell, J. L. (1979). A branching process showing a phase transition. J. Appl. Probab. 16 252-260.",
+        "DOI": "10.2307/3212894"
+      },
+      {
+        "key": "29",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[28] Mossel, E. (1998). Recursive reconstruction on periodic trees. Random Structures Algorithms 13 81-97.",
+        "DOI": "10.1002/(SICI)1098-2418(199808)13:1<81::AID-RSA5>3.0.CO;2-O"
+      },
+      {
+        "key": "30",
+        "unstructured": "[29] Mossel, E. (1999). Reconstruction on trees: beating the second eigenvalue. Unpublished manuscript."
+      },
+      {
+        "key": "31",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[30] Pemantle, R. and Peres, Y. (1994). Domination between trees and application to an explosion problem. Ann. Probab. 22 180-194.",
+        "DOI": "10.1214/aop/1176988855"
+      },
+      {
+        "key": "32",
+        "unstructured": "[31] Pemantle, R. and Peres, Y. (1995). Recursions on trees and the Ising model at critical temperatures. Unpublished manuscript."
+      },
+      {
+        "key": "33",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[32] Pippenger, N. (1988). Reliable computation by formulas in the presence of noise. IEEE Trans. Inform. Theory 34 194-197.",
+        "DOI": "10.1109/18.2628"
+      },
+      {
+        "key": "34",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[33] Preston, C. J. (1974). Gibbs States on Countable Sets. Cambridge Univ. Press.",
+        "DOI": "10.1017/CBO9780511897122"
+      },
+      {
+        "key": "35",
+        "doi-asserted-by": "publisher",
+        "unstructured": "[34] Spitzer, F. (1975). Markov random fields on an infinite tree. Ann Probab. 3 387-394.",
+        "DOI": "10.1214/aop/1176996347"
+      },
+      {
+        "key": "36",
+        "unstructured": "[35] Steel, M. (1989). Distribution in bicolored evolutionary trees. Ph.D. thesis, Massey Univ., Palmerston North, New Zealand."
+      },
+      {
+        "key": "37",
+        "doi-asserted-by": "crossref",
+        "unstructured": "[36] Steel, M. and Charleston, M. (1995). Five surprising properties of parsimoniously colored trees. Bull. Math. Biology 57 367-375.",
+        "DOI": "10.1016/0092-8240(94)00051-D"
+      },
+      {
+        "key": "38",
+        "unstructured": "[37] Vajda, I. (1989). Theory of Statistical Inference and Information. Kluwer, Dordrecht."
+      }
+    ],
+    "container-title": [
+      "The Annals of Applied Probability"
+    ],
+    "original-title": [],
+    "link": [
+      {
+        "URL": "http://projecteuclid.org/download/pdf_1/euclid.aoap/1019487349",
+        "content-type": "unspecified",
+        "content-version": "vor",
+        "intended-application": "similarity-checking"
+      }
+    ],
+    "deposited": {
+      "date-parts": [
+        [
+          2026,
+          10,
+          12
+        ]
+      ],
+      "date-time": "2026-10-12T23:53:52Z",
+      "timestamp": 1791849232000
+    },
+    "score": 1,
+    "resource": {
+      "primary": {
+        "URL": "https://projecteuclid.org/journals/annals-of-applied-probability/volume-10/issue-2/Broadcasting-on-trees-and-the-Ising-model/10.1214/aoap/1019487349.full"
+      }
+    },
+    "subtitle": [],
+    "short-title": [],
+    "issued": {
+      "date-parts": [
+        [
+          2000,
+          5,
+          1
+        ]
+      ]
+    },
+    "references-count": 40,
+    "journal-issue": {
+      "issue": "2",
+      "published-online": {
+        "date-parts": [
+          [
+            2000,
+            5,
+            1
+          ]
+        ]
+      }
+    },
+    "URL": "https://doi.org/10.1214/aoap/1019487349",
+    "relation": {},
+    "ISSN": [
+      "1050-5164",
+      "2168-8737"
+    ],
+    "issn-type": [
+      {
+        "value": "1050-5164",
+        "type": "print"
+      },
+      {
+        "value": "2168-8737",
+        "type": "electronic"
+      }
+    ],
+    "subject": [],
+    "published": {
+      "date-parts": [
+        [
+          2000,
+          5,
+          1
+        ]
+      ]
+    }
+  }
+}

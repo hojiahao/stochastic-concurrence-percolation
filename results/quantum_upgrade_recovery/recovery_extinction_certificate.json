@@ -1,0 +1,290 @@
+{
+  "status": "exact rational certificate passed",
+  "protocol": "sequential recovery, skip absent, consume each input at most once; common target station T",
+  "branches": 6,
+  "edge_parameter_interval": [
+    "0",
+    "267/500"
+  ],
+  "initial_states": "all 0 <= m <= q <= 1",
+  "capture_interval": [
+    "333/500",
+    "4/5"
+  ],
+  "contraction_factor_after_capture": "1999/2000",
+  "Q_polynomial_q_w": "-243*q**6/32 + 243*q**5/8 + 263*q**4*w/32 - 405*q**4/8 - 111*q**3*w/4 + 45*q**3 - 53*q**2*w**2/32 + 75*q**2*w/2 - 45*q**2/2 + 27*q*w**2/8 - 25*q*w + 6*q + w**3/32 - 15*w**2/8 + 15*w/2",
+  "R_polynomial_q_w": "-61*q**5/16 + 123*q**4/8 + 25*q**3*w/8 - 105*q**3/4 - 39*q**2*w/4 + 25*q**2 - 5*q*w**2/16 + 45*q*w/4 - 15*q + 3*w**2/8 - 5*w + 6",
+  "w_definition": "(c*m)^2",
+  "parameter_extension": "For c<=c0 use z=(c*m/(c0*q))^2 in [0,1]; Q is unchanged and M/m=c*R<=c0*R since R>0 in strip. c=0 gives zero mean directly.",
+  "axis_derivative": "-3*(3*q - 2)**5/16",
+  "invariance_endpoint_margins": [
+    "333333333333333/500000000000000000",
+    "39/62500"
+  ],
+  "certificates": [
+    {
+      "label": "Q >= f: nonnegative quality correction",
+      "variables": [
+        "t",
+        "z"
+      ],
+      "degrees": [
+        4,
+        2
+      ],
+      "root_bernstein_coefficients": [
+        [
+          "15/2",
+          "15/2",
+          "15/2"
+        ],
+        [
+          "5/4",
+          "5/4",
+          "5/4"
+        ],
+        [
+          "5/4",
+          "1928711/1600000",
+          "928711/800000"
+        ],
+        [
+          "9/16",
+          "8786133/16000000",
+          "4286133/8000000"
+        ],
+        [
+          "15/32",
+          "1428711/3200000",
+          "853470871521/2000000000000"
+        ]
+      ],
+      "subdivision_rule": "split q-normalized t at even path depth, z at odd depth; univariate always t; midpoint de Casteljau",
+      "leaves": [
+        {
+          "binary_path": "",
+          "minimum": "853470871521/2000000000000"
+        }
+      ],
+      "leaf_count": 1,
+      "max_depth": 0,
+      "minimum": "853470871521/2000000000000"
+    },
+    {
+      "label": "global upper capture Q < 4/5",
+      "variables": [
+        "t",
+        "z"
+      ],
+      "degrees": [
+        6,
+        3
+      ],
+      "root_bernstein_coefficients": [
+        [
+          "4/5",
+          "4/5",
+          "4/5",
+          "4/5"
+        ],
+        [
+          "-1/5",
+          "-1/5",
+          "-1/5",
+          "-1/5"
+        ],
+        [
+          "3/10",
+          "126237/500000",
+          "51237/250000",
+          "78711/500000"
+        ],
+        [
+          "1/20",
+          "26237/1000000",
+          "1237/500000",
+          "-21289/1000000"
+        ],
+        [
+          "7/40",
+          "63737/500000",
+          "41668040507/500000000000",
+          "21293121521/500000000000"
+        ],
+        [
+          "9/80",
+          "153711/2000000",
+          "42905040507/1000000000000",
+          "10648621521/1000000000000"
+        ],
+        [
+          "23/160",
+          "158711/1600000",
+          "23549540507/400000000000",
+          "11031915040139431/500000000000000000"
+        ]
+      ],
+      "subdivision_rule": "split q-normalized t at even path depth, z at odd depth; univariate always t; midpoint de Casteljau",
+      "leaves": [
+        {
+          "binary_path": "0",
+          "minimum": "1130149602418139431/32000000000000000000"
+        },
+        {
+          "binary_path": "1",
+          "minimum": "16356225800639431/1000000000000000000"
+        }
+      ],
+      "leaf_count": 2,
+      "max_depth": 1,
+      "minimum": "16356225800639431/1000000000000000000"
+    },
+    {
+      "label": "R > 0 throughout capture strip",
+      "variables": [
+        "t",
+        "z"
+      ],
+      "degrees": [
+        5,
+        2
+      ],
+      "root_bernstein_coefficients": [
+        [
+          "934893494152527/500000000000000",
+          "9061496760789475437/5000000000000000000",
+          "10984258495146791213290347/6250000000000000000000000"
+        ],
+        [
+          "4526208681921/2500000000000",
+          "1095295656534743259/625000000000000000",
+          "265223124624789473981913/156250000000000000000000"
+        ],
+        [
+          "43878620527/25000000000",
+          "21210080428119293/12500000000000000",
+          "40081544721113803237/24414062500000000000"
+        ],
+        [
+          "53226291/31250000",
+          "25699065323847/15625000000000",
+          "1552559651877116031/976562500000000000"
+        ],
+        [
+          "103401/62500",
+          "62339600637/39062500000",
+          "1881415877941593/1220703125000000"
+        ],
+        [
+          "5026/3125",
+          "15135938/9765625",
+          "1825785371521/1220703125000"
+        ]
+      ],
+      "subdivision_rule": "split q-normalized t at even path depth, z at odd depth; univariate always t; midpoint de Casteljau",
+      "leaves": [
+        {
+          "binary_path": "",
+          "minimum": "1825785371521/1220703125000"
+        }
+      ],
+      "leaf_count": 1,
+      "max_depth": 0,
+      "minimum": "1825785371521/1220703125000"
+    },
+    {
+      "label": "uniform mean contraction",
+      "variables": [
+        "t",
+        "z"
+      ],
+      "degrees": [
+        5,
+        2
+      ],
+      "root_bernstein_coefficients": [
+        [
+          "258437061275291/250000000000000000",
+          "79330364869210058321/2500000000000000000000",
+          "190640481795806746051477351/3125000000000000000000000000"
+        ],
+        [
+          "40877281927093/1250000000000000",
+          "19899809705223549847/312500000000000000000",
+          "7271363225181210446829229/78125000000000000000000000"
+        ],
+        [
+          "778158319291/12500000000000",
+          "583783525692148769/6250000000000000000",
+          "1499155293837614535721/12207031250000000000000"
+        ],
+        [
+          "1405767803/15625000000",
+          "946943308532851/7812500000000000",
+          "73503682323810019723/488281250000000000000"
+        ],
+        [
+          "906577/7812500",
+          "2876811004921/19531250000000",
+          "107708347308344669/610351562500000000"
+        ],
+        [
+          "879107/6250000",
+          "3356302591/19531250000",
+          "122561692522643/610351562500000"
+        ]
+      ],
+      "subdivision_rule": "split q-normalized t at even path depth, z at odd depth; univariate always t; midpoint de Casteljau",
+      "leaves": [
+        {
+          "binary_path": "",
+          "minimum": "258437061275291/250000000000000000"
+        }
+      ],
+      "leaf_count": 1,
+      "max_depth": 0,
+      "minimum": "258437061275291/250000000000000000"
+    },
+    {
+      "label": "low-q growth > 1+1/2000",
+      "variables": [
+        "t"
+      ],
+      "degrees": [
+        5
+      ],
+      "root_bernstein_coefficients": [
+        [
+          "9999/2000"
+        ],
+        [
+          "801/400"
+        ],
+        [
+          "500751/500000"
+        ],
+        [
+          "1002003003/2000000000"
+        ],
+        [
+          "501753003003/2500000000000"
+        ],
+        [
+          "501001001001/1000000000000000"
+        ]
+      ],
+      "subdivision_rule": "split q-normalized t at even path depth, z at odd depth; univariate always t; midpoint de Casteljau",
+      "leaves": [
+        {
+          "binary_path": "",
+          "minimum": "501001001001/1000000000000000"
+        }
+      ],
+      "leaf_count": 1,
+      "max_depth": 0,
+      "minimum": "501001001001/1000000000000000"
+    }
+  ],
+  "conclusion": "Every physical trajectory is captured in 333/500 <= q <= 4/5 after finitely many steps unless q0=0; thereafter m_(n+1) <= (1999/2000)*m_n. Thus m_n -> 0 for every physical initial state.",
+  "scope": "Extinction includes c=267/500. This does not identify the exact recovery threshold 243/454, which remains a local linear candidate here."
+}

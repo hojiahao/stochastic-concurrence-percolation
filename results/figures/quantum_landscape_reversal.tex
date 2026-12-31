@@ -1,0 +1,105 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{blue}{HTML}{0072B2}
+\definecolor{red}{HTML}{D55E00}
+\definecolor{green}{HTML}{009E73}
+\definecolor{ink}{HTML}{263238}
+\definecolor{muted}{HTML}{697780}
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{9}{10}\selectfont,text=ink]
+\path[use as bounding box] (0,0) rectangle (180mm,82mm);
+\pgfplotsset{base/.style={
+ scale only axis,width=66mm,height=50mm,
+ tick label style={font=\fontsize{8}{9}\selectfont,text=ink},
+ label style={font=\fontsize{9}{10}\selectfont,text=ink},
+ axis line style={black!55,line width=.45pt},
+ tick style={black!55,line width=.4pt},tick align=outside,
+ axis x line*=bottom,axis y line*=left,
+ ymajorgrids=true,grid style={black!8,line width=.3pt},
+ scaled ticks=false,legend style={draw=none,fill=white,fill opacity=0.88,text opacity=1,
+ font=\fontsize{7.5}{8.5}\selectfont,cells={anchor=west},row sep=-1pt},
+ every axis plot/.append style={line width=.95pt},clip=true}}
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (3mm,76mm) {a};
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (94mm,76mm) {b};
+
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (15mm,76mm) {Branching landscape and benchmarks};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {Certified failure-rule reversal ($b=6$)};
+\begin{axis}[base,at={(16mm,17mm)},anchor=south west,
+ xmode=log,xmin=1.9,xmax=42,ymin=0.14,ymax=0.95,
+ xtick={2,3,5,6,10,20,40},xticklabels={2,3,5,6,10,20,40},
+ ytick={0.2,0.4,0.5,0.6,0.8},yticklabels={0.2,0.4,0.5,0.6,0.8},
+ xlabel={Bulk branching number $b$},ylabel={Edge concurrence threshold $c$},
+ legend style={at={(0.98,0.56)},anchor=south east,legend columns=2,
+ column sep=2pt,font=\fontsize{6.6}{7.6}\selectfont}]
+% Shaded Kesten-Stigum forbidden zone bc^2 <= 1
+\addplot[fill=black!6,draw=none,forget plot]
+ table[col sep=comma,x=b,y=c_ks_bound]{quantum_landscape_ks_poly.csv} \closedcycle;
+% Regime separator lines at b=5.5 (period-2) and b=10.5 (period-4+/chaos)
+\addplot[black!22,dotted,line width=.55pt,forget plot] coordinates {(5.5,0.14) (5.5,0.95)};
+\addplot[black!22,dotted,line width=.55pt,forget plot] coordinates {(10.5,0.14) (10.5,0.95)};
+\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:3.2,0.94) {fixed};
+\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:7.6,0.94) {per.-2};
+\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:21,0.94) {per.-4+ / chaos};
+% Reference curves
+\addplot[muted,densely dotted,line width=.9pt]
+ table[col sep=comma,x=b,y=c_effective_branch]{quantum_landscape_main.csv};
+\addlegendentry{Eff.\ branch [7]}
+\addplot[green,dashed,line width=1.0pt]
+ table[col sep=comma,x=b,y=c_seq_exact]{quantum_landscape_main.csv};
+\addlegendentry{Seq.\ recovery}
+\addplot[blue,line width=1.05pt]
+ table[col sep=comma,x=b,y=c_abort_local]{quantum_landscape_main.csv};
+\addlegendentry{Abort rule}
+\addplot[red,densely dashdotted,line width=.95pt]
+ table[col sep=comma,x=b,y=c_abort_thinned]{quantum_landscape_thinned.csv};
+\addlegendentry{Thinned ($\theta<1$)}
+\addplot[ink,line width=.8pt]
+ table[col sep=comma,x=b,y=c_ks_bound]{quantum_landscape_main.csv};
+\addlegendentry{EKPS $1/\sqrt{b}$}
+\addplot[only marks,mark=asterisk,mark size=2.0pt,ink!80,line width=.7pt]
+ table[col sep=comma,x=b,y=c_majority]{quantum_landscape_maj.csv};
+\addlegendentry{Odd-$b$ maj.}
+\end{axis}
+
+\begin{axis}[base,at={(108mm,17mm)},anchor=south west,
+ xmin=0.530,xmax=0.540,ymin=0,ymax=0.16,clip=false,
+ xtick={0.530,0.532,0.534,0.536,0.538,0.540},
+ xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=3,
+ /pgf/number format/fixed zerofill,font=\fontsize{7.5}{8.5}\selectfont},
+ ytick={0,0.05,0.10,0.15},yticklabels={0,0.05,0.10,0.15},
+ xlabel={Edge concurrence $c$},ylabel={Mean concurrence $m_n$},
+ legend style={at={(0.02,0.97)},anchor=north west}]
+% Certified reversal band [0.534, 0.535]
+\addplot[fill=black!7,draw=none,forget plot]
+ coordinates {(0.534,0) (0.535,0) (0.535,0.16) (0.534,0.16)} \closedcycle;
+% Abort parity band
+\addplot[fill=red!14,draw=none,forget plot]
+ table[col sep=comma,x=c,y=m]{quantum_reversal_abort_poly.csv} \closedcycle;
+% Vertical marker for exact sequential linear threshold 243/454
+\addplot[green!70!black,dotted,line width=.7pt,forget plot]
+ coordinates {(0.5352422907,0) (0.5352422907,0.16)};
+\addplot[red,line width=1.0pt]
+ table[col sep=comma,x=c,y=abort_even]{quantum_reversal_b6.csv};
+\addlegendentry{Abort ($n=4096$)}
+\addplot[red,dashed,line width=.9pt]
+ table[col sep=comma,x=c,y=abort_odd]{quantum_reversal_b6.csv};
+\addlegendentry{Abort ($n=4095$)}
+\addplot[green,line width=1.1pt]
+ table[col sep=comma,x=c,y=seq_even]{quantum_reversal_b6.csv};
+\addlegendentry{Sequential ($n=4096$)}
+\node[anchor=south west,text=green!70!black,font=\fontsize{7}{8}\selectfont]
+ at (axis cs:0.5354,0.005) {$243/454$};
+\node[anchor=south,text=ink,font=\fontsize{6.8}{7.8}\selectfont]
+ at (axis cs:0.5345,0.161) {$[0.534,0.535]$};
+\end{axis}
+\node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
+ at (16mm,5mm) {Shaded zone: universal extinction $bc^2\le 1$ (EKPS)};
+\node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
+ at (106mm,5mm) {Gray band: sequential extinct, abort persists};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,31 @@
+{
+  "runtime_seconds": 55.095967054367065,
+  "full_map_cases": 16,
+  "extra_period_checks": [
+    {
+      "b": 13,
+      "depth": 32768,
+      "precision_dps": 80,
+      "period_candidate_tol_1e50": 16,
+      "q_min": "0.040008477291594197940148535058936944",
+      "q_max": "0.51929317784393288729447325657543272"
+    },
+    {
+      "b": 22,
+      "depth": 32768,
+      "precision_dps": 80,
+      "period_candidate_tol_1e50": 3,
+      "q_min": "0.003026066334919907539272424451135062",
+      "q_max": "0.5111766193019714282149123219318867"
+    },
+    {
+      "b": 39,
+      "depth": 32768,
+      "precision_dps": 80,
+      "period_candidate_tol_1e50": 4,
+      "q_min": "0.000023025411994488806178637191103855093",
+      "q_max": "0.50585233582720018666218274699665536"
+    }
+  ],
+  "classical_reference_definition": "Binary symmetric broadcast, c=1-2 epsilon; full leaves for KS; one-bit fair-tie local majority otherwise."
+}

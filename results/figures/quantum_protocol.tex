@@ -34,7 +34,7 @@
 \node[text=graytext,align=center,font=\sffamily\fontsize{8}{9}\selectfont] at (27,5) {Disjoint resources; public records};
 
 \node[flowbox,minimum width=52mm,minimum height=10mm] (select) at (88,67) {Swap through incoming links\\and skip absent inputs};
-\node[flowbox,minimum width=52mm,minimum height=11mm] (purify) at (88,49) {Purify selected inputs\\in a fixed order};
+\node[flowbox,minimum width=52mm,minimum height=11mm] (purify) at (88,49) {Bilateral purification at $v,T$\\in a fixed order};
 \draw[arrow] (select.south) -- (purify.north);
 \node[card,draw=blue!60,fill=blue!8,minimum width=24mm,minimum height=13mm] (accept) at (74,23) {All accept\\Retain pair};
 \node[card,draw=orange!65,fill=orange!8,minimum width=26mm,minimum height=13mm] (reject) at (103,23) {First rejection\\Abort module};

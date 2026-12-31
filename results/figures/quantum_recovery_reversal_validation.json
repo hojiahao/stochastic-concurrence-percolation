@@ -1,0 +1,58 @@
+{
+  "figure": "results\\figures\\quantum_recovery_reversal.pdf",
+  "copied_pdf": "manuscript\\figures\\quantum_recovery_reversal.pdf",
+  "branches": 6,
+  "edge_c_exact": "267/500",
+  "perfect_boundary_q0_m0": [
+    1,
+    1
+  ],
+  "precision_decimal_digits": 80,
+  "all_depths": [
+    0,
+    8192
+  ],
+  "total_exact_moment_samples": 8193,
+  "plot_sample_count": 951,
+  "plot_sampling": "every depth 0..128, logarithmic later grid plus adjacent odd/even depths",
+  "plot_x": "n+1, logarithmic scale; labels show original n",
+  "minimum_abort_m_sampled": "0.03462653557105039460792216421833214750986",
+  "abort_bound_is_separate_exact_certificate": "3/100",
+  "recovery_first_sampled_capture_depth": 1,
+  "maximum_recovery_ratio_after_sampled_capture": "0.9976790123456790122787007812999291515694",
+  "recovery_contraction_is_separate_exact_certificate": "1999/2000",
+  "finite_depth_trajectories_do_not_prove_phase": true,
+  "final_depth_values": {
+    "depth": 8192,
+    "q_abort": "0.5071460364747402854457698130868186852089",
+    "m_abort": "0.04659913072581933170103658923383837284486",
+    "q_recovery": "0.6666666666666666667055345397550553321022",
+    "m_recovery": "0.0000000003879949264361026182109388965206773298041"
+  },
+  "float_vs_80digit_max_q_abs_error": 1.27675647831893e-15,
+  "float_vs_80digit_max_m_abs_error": 1.0755285551056204e-15,
+  "float_vs_80digit_max_m_relative_error": 3.234391598190457e-13,
+  "figure_width_mm": 179.9999222222222,
+  "figure_height_mm": 88.00006388888889,
+  "vector_pdf": true,
+  "raster_images_in_pdf": 0,
+  "fonts_all_embedded": true,
+  "type3_fonts": false,
+  "preview_dpi": 600,
+  "palette": [
+    "#0072B2",
+    "#D55E00"
+  ],
+  "sha256_sources": {
+    "results\\quantum_upgrade_recovery\\abort_persistence_certificate.json": "021c8a149176794e2e675e091767bf4cb9dd37b612689f529513398a79084615",
+    "results\\quantum_upgrade_recovery\\recovery_extinction_certificate.json": "bcbc572646d27ec415c88dbe0b03c9b21a638f7eb24ed2ff21b2660dc5fab6da",
+    "results\\quantum_upgrade_recovery\\bounded_review.json": "8b5b1c4dff8caadb31c91a6d635495605740179e068ea7dfd717d073dcac1bff",
+    "src\\stochastic_tree.py": "811df1a3df89d48c070abd08369c72d1b7c6a7104442b277feeaeea52ff3becc",
+    "src\\protocol_variants.py": "e36d324dc06f8972c4d93e57d82d7409632559470b17e88ac3a391b3c2016ffa",
+    "experiments\\build_quantum_recovery_figure.py": "7420c013848dca32c3ef49b77810ce16cd7cbded7a79ddb5ca226d074537fcc0"
+  },
+  "sha256_pdf": "26456c9404ee913c44f70787d55d35672e8a9381f0d8a18916b385a38aea4d33",
+  "copy_hash_matches": true,
+  "formal_main_tex_modified": false,
+  "runtime_seconds": 11.020355701446533
+}

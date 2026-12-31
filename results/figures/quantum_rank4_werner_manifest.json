@@ -1,0 +1,13 @@
+{
+  "stem": "quantum_rank4_werner",
+  "width_mm": 179.9999222222222,
+  "height_mm": 82.00001944444445,
+  "vector_only": true,
+  "embedded_fonts": true,
+  "raster_images": 0,
+  "sources_sha256": {
+    "experiments\\build_round9_figures.py": "3a82bb74b11835f77b8e03173b0e8fa36c69753b706da7b1ef5c2dcc84e027bd",
+    "results\\round9_rank4\\werner_thresholds.csv": "7127db1135a92a525ceb82f74cea0487fe9c4fecce7700aabc4a91ebcf95b805",
+    "results\\round9_rank4\\werner_curves.csv": "ce7b46b11653e46a91954ba00ad702fddd00e996a0a13643dfe865035dfca8cc"
+  }
+}

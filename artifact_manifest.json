@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "repository": "https://github.com/hojiahao/stochastic-concurrence-percolation",
   "files": {
     ".gitattributes": {
@@ -16,7 +16,7 @@
     },
     "CITATION.cff": {
       "bytes": 406,
-      "sha256": "b9e74aad761af220dd60930382bb0ae664d0b861d17301eb440fc36dafc2e7c0"
+      "sha256": "aed041c3223a54fcff14cb5a47ff849e23fe201ca3cfeae75df502eb292601d1"
     },
     "DATA_LICENSE.md": {
       "bytes": 415,
@@ -27,8 +27,12 @@
       "sha256": "c18bf0ab98f1c51d4d97ccf43478f3e575be1d9bde704650e9830f511cc34fe3"
     },
     "experiments/build_quantum_protocol_figure.py": {
-      "bytes": 5081,
-      "sha256": "9709c0a12cb0a31cd8bc27c7ea24135489be9e28038f7fd1aea307103fc2c1e0"
+      "bytes": 5090,
+      "sha256": "d5627cd2eded8c9a07f849d3e70e3dab734eab7a522ec72ed1f0d47104576759"
+    },
+    "experiments/build_quantum_recovery_figure.py": {
+      "bytes": 12068,
+      "sha256": "7420c013848dca32c3ef49b77810ce16cd7cbded7a79ddb5ca226d074537fcc0"
     },
     "experiments/build_round2_figure.py": {
       "bytes": 5430,
@@ -43,8 +47,12 @@
       "sha256": "f53a98db5bfd1bc12ab82c0ff21af2e308b8992b4642e37cdd96a6712d2cb266"
     },
     "experiments/build_round8_quality_figure.py": {
-      "bytes": 16690,
-      "sha256": "f6ae7c2899adbab1185d1daa221d2919368f9c7a508880c7774a0228e3f86a82"
+      "bytes": 16829,
+      "sha256": "c9615e8845814c8deb84683a46f8d62012c27dd375d94d76585242d2a49a375d"
+    },
+    "experiments/build_round9_figures.py": {
+      "bytes": 15574,
+      "sha256": "3a82bb74b11835f77b8e03173b0e8fa36c69753b706da7b1ef5c2dcc84e027bd"
     },
     "experiments/build_validation_figure.py": {
       "bytes": 4449,
@@ -53,6 +61,10 @@
     "experiments/population_pilot.py": {
       "bytes": 4521,
       "sha256": "8d5e441420183ad1af75ea2d54905789b39b329f7259e41a587e08896f628ed5"
+    },
+    "experiments/rank4_finite_depth_pilot.py": {
+      "bytes": 4806,
+      "sha256": "58f0fe2b6654f48e004f260bd29c28563466edad968d39e7cda9e432ae5c916c"
     },
     "experiments/reproduce_self_averaging.py": {
       "bytes": 6098,
@@ -90,17 +102,29 @@
       "bytes": 10880,
       "sha256": "9a602bf895abd888d67ae53f67fa35637f7a94d179c3581eb79d65775ccd36ea"
     },
+    "experiments/round9_rank4_audit.py": {
+      "bytes": 19697,
+      "sha256": "3cfbb96a24aadf5c8e8c9df5922d8f804c5a4fd29161d80c10aa9ad7c3e08297"
+    },
     "experiments/validate_stochastic_tree.py": {
       "bytes": 7428,
       "sha256": "567998477560feffd29303eb877c7c9b0a6cb22783c1044b49f25ef6e400eb19"
+    },
+    "experiments/verify_bell_diagonal_closure.py": {
+      "bytes": 15829,
+      "sha256": "59cd8f2b329b57ca0594ed2ec4d4ce7975afa8948d033236a76eae4694deb7ca"
+    },
+    "experiments/verify_three_branch_upgrade.py": {
+      "bytes": 4618,
+      "sha256": "39babb5f2037cabb4dc72b0fcffad1fbf7581f5acd56412366eb45d258b4f6a5"
     },
     "LICENSE": {
       "bytes": 1087,
       "sha256": "3ad2e89323162695e464c7b060eef0481df4296e9b05f911fedc9a7b92976491"
     },
     "README.md": {
-      "bytes": 5736,
-      "sha256": "16dc6f92c1efd5a22437c82d2f44a4ad225da4fd6623b368068af89042da68ce"
+      "bytes": 11122,
+      "sha256": "b9f86a63b98d15f3f70617d6578b7a946a6bec899762a5b3ff5cd4204ea99a2c"
     },
     "requirements.txt": {
       "bytes": 105,
@@ -150,17 +174,45 @@
       "bytes": 2722,
       "sha256": "ea2aa9621a251424ce98be2fb3e82ffc018f4ce4a1376b3337dfe56d7bd8c43f"
     },
+    "results/figures/quantum_landscape_ks_poly.csv": {
+      "bytes": 897,
+      "sha256": "63ca4a2c2ebaec03f74843318e83729ec0c45abdf6a986b3ec2236f87ba44f1b"
+    },
+    "results/figures/quantum_landscape_main.csv": {
+      "bytes": 7423,
+      "sha256": "7eca50d509eddd7f3e0a303751d1d4f8d9136ac9c0cc1d4099fe8040459d3dfe"
+    },
+    "results/figures/quantum_landscape_maj.csv": {
+      "bytes": 2111,
+      "sha256": "163a01fae9f57770dd39895d504b9982181fb7188fb1c59c47ba81d7e7249284"
+    },
+    "results/figures/quantum_landscape_reversal.pdf": {
+      "bytes": 89307,
+      "sha256": "aec66e0e3a083998b46804c9cd84a6d3529f4a1bf50e5304d91c8ee3d81e3940"
+    },
+    "results/figures/quantum_landscape_reversal.tex": {
+      "bytes": 5583,
+      "sha256": "d1fc27f0f3d677de23e4fb60764d7aed4d833142fd7cc3dc8926d2c1d192deb5"
+    },
+    "results/figures/quantum_landscape_reversal_manifest.json": {
+      "bytes": 590,
+      "sha256": "08e8c1bd46670566cd3961eb1a14fb71ca3500ad3e1bd98221f06ebc05625612"
+    },
+    "results/figures/quantum_landscape_thinned.csv": {
+      "bytes": 5214,
+      "sha256": "8250fda3ffc764509902c16eecc7349d7cc01063109a7f7b73bcf09e255d3f6a"
+    },
     "results/figures/quantum_protocol.pdf": {
-      "bytes": 129183,
-      "sha256": "5909064872c124ef930f2a2fce3af73b511c32f48a464d51a75035b131c6302e"
+      "bytes": 129709,
+      "sha256": "82243f06386c574e4cb447ba64348dc5fd2be0e98ac28369dc3a81b4ed281297"
     },
     "results/figures/quantum_protocol.tex": {
-      "bytes": 3330,
-      "sha256": "82fcdd2efdc29c72924b12b3eb4a4a6d073e25e966eca4e624385af3e95f76f3"
+      "bytes": 3339,
+      "sha256": "93096ed04a9a46ebcf80b6cd2075762b1cabe89f2617b85f3c536eedc15ecaa0"
     },
     "results/figures/quantum_protocol_manifest.json": {
       "bytes": 358,
-      "sha256": "92fb6c3424ddd7df8eed22e3343d0201f94af30ff15b2371de7774a646526e45"
+      "sha256": "4110150eda784470395a637e03de2d9c29ff31fec086138eaa712e559c14120a"
     },
     "results/figures/quantum_quality_boundaries.pdf": {
       "bytes": 96533,
@@ -181,6 +233,70 @@
     "results/figures/quantum_quality_boundaries_manifest.json": {
       "bytes": 2131,
       "sha256": "9ed2c7f5bcd30ddfe2ba63599ba31d298b27df4d2881f0d095f24257dbf5ac31"
+    },
+    "results/figures/quantum_rank4_werner.pdf": {
+      "bytes": 133070,
+      "sha256": "e1c49464761cf61d45d654abb59d553be996b097ce74b52f69ab944a3428cc23"
+    },
+    "results/figures/quantum_rank4_werner.tex": {
+      "bytes": 3834,
+      "sha256": "ca51dccb1d0bdb00ad400d669793ed76f384733806f2eccf0272b8976a910ea6"
+    },
+    "results/figures/quantum_rank4_werner_manifest.json": {
+      "bytes": 562,
+      "sha256": "ace3091d18dc9ece8dd275846676be13351e1545863c529e96426fe3bdabf200"
+    },
+    "results/figures/quantum_recovery_reversal.pdf": {
+      "bytes": 139140,
+      "sha256": "26456c9404ee913c44f70787d55d35672e8a9381f0d8a18916b385a38aea4d33"
+    },
+    "results/figures/quantum_recovery_reversal.tex": {
+      "bytes": 4851,
+      "sha256": "7e9aec632075df3982c0a9171413d50c6627f376610eef258c117c47014eefaf"
+    },
+    "results/figures/quantum_recovery_reversal_all_depths.csv": {
+      "bytes": 1540521,
+      "sha256": "c3bfa7a968dd1ade2f668a6bc90707ad3683045e42dd2de326bb54592b8df8b8"
+    },
+    "results/figures/quantum_recovery_reversal_even.csv": {
+      "bytes": 87105,
+      "sha256": "e40c9a2894517054e9f3ba75c87f81ea165f6c81de424054c01e89e5f4c88a6d"
+    },
+    "results/figures/quantum_recovery_reversal_inset_even.csv": {
+      "bytes": 51494,
+      "sha256": "e11ac7a3e3f96ddee61246c86ce327aeb5f7801644d700b6d82513b195be3098"
+    },
+    "results/figures/quantum_recovery_reversal_inset_odd.csv": {
+      "bytes": 53027,
+      "sha256": "d402da5a0e33b9667ad623e109840cef7071f9012ff1779a3cb1855dd4f7df7d"
+    },
+    "results/figures/quantum_recovery_reversal_odd.csv": {
+      "bytes": 88177,
+      "sha256": "797ce0877a4452af39c0c2712d1cb33b9bf6b486add4e2b106998f0842fc677e"
+    },
+    "results/figures/quantum_recovery_reversal_plot.csv": {
+      "bytes": 175230,
+      "sha256": "c68484cd51a6d75c64c4d290fc6c0ea837aa9354c9aa93ed56c9aa5e0009a46a"
+    },
+    "results/figures/quantum_recovery_reversal_validation.json": {
+      "bytes": 2694,
+      "sha256": "47a2f881f1e9adaa545aec0d9e25bb6567b1b088cffcc2d27603141fc19785a0"
+    },
+    "results/figures/quantum_reversal_abort_poly.csv": {
+      "bytes": 4960,
+      "sha256": "2faa35400cec4c8e286065a8aecfb30d45672753fdee2f2ac9a0fc90c2ba7198"
+    },
+    "results/figures/quantum_reversal_b6.csv": {
+      "bytes": 7589,
+      "sha256": "913e3f1a248739d2b15fd8c4b7609e7c62978cd91f3a010840b0c0b254874b6f"
+    },
+    "results/figures/quantum_werner_curves.csv": {
+      "bytes": 55246,
+      "sha256": "ce7b46b11653e46a91954ba00ad702fddd00e996a0a13643dfe865035dfca8cc"
+    },
+    "results/figures/quantum_werner_thresholds.csv": {
+      "bytes": 445,
+      "sha256": "6fee363b52dc57cef4219092c738d39601b7a9303c8531b70fe85d89ab04d6c9"
     },
     "results/figures/round2_depth_trace.csv": {
       "bytes": 1281,
@@ -251,12 +367,12 @@
       "sha256": "256b2f53299898aaf25f7cf658247628f415a11c0ad68111859837955655be97"
     },
     "results/figures/round8_quality_convergence.pdf": {
-      "bytes": 123569,
-      "sha256": "241166232b6992d8b98f688ced9bdcd888bb2db5d6199e2283ca580bb0f84e3e"
+      "bytes": 124096,
+      "sha256": "f3443f0297b0f58b0be370ba40fbba1f482cfd01a9368d68b09ef5c84bac022f"
     },
     "results/figures/round8_quality_convergence.tex": {
-      "bytes": 6525,
-      "sha256": "4f0f21a6149091164f99f354e1b31b679048b90ee061c8440e5e0977f1b0d925"
+      "bytes": 6528,
+      "sha256": "883d47b24ef0a887558fcb555905846d8c63f2f2eb951d2a470228a6eb938c5d"
     },
     "results/figures/round8_quality_convergence_a_h49_50.csv": {
       "bytes": 4275,
@@ -296,11 +412,159 @@
     },
     "results/figures/round8_quality_convergence_manifest.json": {
       "bytes": 1296,
-      "sha256": "9994513ae67d0c189fec6341d5e8b0ccdaf65fbd9050be84119e5b15908470c2"
+      "sha256": "d7cd82403536c43a09e2cd4ecb6dbbc14e13a68cf4978141ff074b7d774e4a36"
     },
     "results/figures/round8_quality_convergence_selected_source.csv": {
       "bytes": 12870,
       "sha256": "55b3a0ba351c49af17b85af30aac33f7f1f3ba0f6b79b32a59a84c0a9a44edaa"
+    },
+    "results/quantum_upgrade_branching/audit_branching.py": {
+      "bytes": 12773,
+      "sha256": "bc1f583669917b66b110e7aed3cb59e2d1898f29d711168bfe62b211845a4049"
+    },
+    "results/quantum_upgrade_branching/audit_summary.json": {
+      "bytes": 1669,
+      "sha256": "4c99fc9c25bf17fb1f3bc21ed62e4ba736dca4a91f0f7f73f430f5f3bf8cf1b9"
+    },
+    "results/quantum_upgrade_branching/axis_diagnostics.csv": {
+      "bytes": 17773,
+      "sha256": "3e9f92d20c976ffa93653cbde1da77a4b404be05e761b6ecfcb1d1de61ff2380"
+    },
+    "results/quantum_upgrade_branching/axis_high_precision.csv": {
+      "bytes": 4056,
+      "sha256": "79534460eb0ed336549d64483095a9e05190053e0b3054eb3b661c62bf422416"
+    },
+    "results/quantum_upgrade_branching/axis_tail.csv": {
+      "bytes": 157632,
+      "sha256": "867eaf73c134a8760d6c6b73ef1500d96b56093360dd18e320d6a5ceb30c9b27"
+    },
+    "results/quantum_upgrade_branching/BRANCHING_AND_KS_AUDIT_ZH.md": {
+      "bytes": 11537,
+      "sha256": "0d3ac3c1ae622923a10164d6e4b016c8346cf16fdeae2c0e96b950bce160f803"
+    },
+    "results/quantum_upgrade_branching/branching_diagnostics.pdf": {
+      "bytes": 291334,
+      "sha256": "71024f081acc199c6eca1fbae9eb13f2f8c72a5e0604b70dbd0aa96349e92702"
+    },
+    "results/quantum_upgrade_branching/branching_diagnostics.tex": {
+      "bytes": 2867,
+      "sha256": "da0d24885bf93e43685113753a5cd510153af020d669c3cb24b7c0eef7d4a1c1"
+    },
+    "results/quantum_upgrade_branching/build_diagnostic_figure.py": {
+      "bytes": 3799,
+      "sha256": "a79eca6412801ae0c1eab1fdf5ce97fab8da39247af503334e12b1de941df336"
+    },
+    "results/quantum_upgrade_branching/classical_information_references.csv": {
+      "bytes": 5451,
+      "sha256": "5e70a95b1068b00d561f6ec8f5550b812b760741c23ec046024bb4f7fcd96142"
+    },
+    "results/quantum_upgrade_branching/comparison_plot.csv": {
+      "bytes": 2797,
+      "sha256": "9fa3d189641594e5261d6cbd86f70e0bc6bcea4f52512cc81dc0c4b8639bb0a1"
+    },
+    "results/quantum_upgrade_branching/finite_depth_detection_bands.csv": {
+      "bytes": 4394,
+      "sha256": "4dcd5d7f9aa5b055cfb632237555a3cf9f69ba58c6bc8603bd433d41d32a72c6"
+    },
+    "results/quantum_upgrade_branching/focused_basin_high_precision.csv": {
+      "bytes": 3109,
+      "sha256": "ce904a5c610b3c081073cf301eed7b284238bb14f53f4592490f91ad28cc0ee9"
+    },
+    "results/quantum_upgrade_branching/focused_basin_precision.py": {
+      "bytes": 1699,
+      "sha256": "171a64d473f3adac44960158c7f97cf0abb73568b3a86fecd7b44c4291eb6791"
+    },
+    "results/quantum_upgrade_branching/full_map_high_precision.csv": {
+      "bytes": 4691,
+      "sha256": "a4c36a437de6a6440ed5957e31672e7b4fea151145cc2e43b8c24d918e1b5d8b"
+    },
+    "results/quantum_upgrade_branching/kernel_validation.json": {
+      "bytes": 436,
+      "sha256": "702c8a5433dd1d98f177d940530848f28d445490c63183c83fd409ab14e84a5f"
+    },
+    "results/quantum_upgrade_branching/ks_crossref_metadata.json": {
+      "bytes": 15709,
+      "sha256": "1ffc355c8093aff75548d44dc21ccb9ba610447123a8969ab2b80e71529bf17a"
+    },
+    "results/quantum_upgrade_branching/mp_and_classical_checks.py": {
+      "bytes": 3874,
+      "sha256": "3c0ba8378e7b65d1abb2d71c38cb6418d5d64df03d3743e39b9e0b7b62078be6"
+    },
+    "results/quantum_upgrade_branching/multistart_basin_probe.csv": {
+      "bytes": 43507,
+      "sha256": "6ee3d2f1d7fca7d775823ced3380c586c0bf3894b37f6b87fbea723f8d00e080"
+    },
+    "results/quantum_upgrade_branching/perfect_boundary_scan.csv": {
+      "bytes": 1864825,
+      "sha256": "c9d5347699a2f2d71301090c223bf9029dd870d89094583a4c8a91d83d0cb59a"
+    },
+    "results/quantum_upgrade_branching/period_window_high_precision.csv": {
+      "bytes": 340,
+      "sha256": "ba7c41443e41448210bd2d558986ee7b4bddc5ea238e1bd1b225430515b9f772"
+    },
+    "results/quantum_upgrade_branching/selected_checks_summary.json": {
+      "bytes": 957,
+      "sha256": "6a1aa32b03d743e250a14f3ac471f5821206c61331732e8b6424947507512993"
+    },
+    "results/quantum_upgrade_critical/critical_scaling.json": {
+      "bytes": 3120,
+      "sha256": "01cc36607ec3fc230229eaee071bd7fa159b451b942dc5e118d8ddbfb7ba2cd0"
+    },
+    "results/quantum_upgrade_critical/independent_check.json": {
+      "bytes": 889,
+      "sha256": "52a81b23a2307a65c6cb285b0ebb5bcc23600a9a6a8733036e43d0f8fef7f931"
+    },
+    "results/quantum_upgrade_rank4/audit.json": {
+      "bytes": 10570,
+      "sha256": "4a2a38b1d55e7ec14749602feb96216e2ae61785580f27b17a9a23a3df422e8e"
+    },
+    "results/quantum_upgrade_rank4/notes.md": {
+      "bytes": 9463,
+      "sha256": "d378245793d1d0134079b11d0fe72d1b7107056a9d3b4be9e0e5056c939ebeec"
+    },
+    "results/quantum_upgrade_rank4/werner_finite_depth.csv": {
+      "bytes": 582105,
+      "sha256": "9114d599eb8840013acff4055d234a6998c8d301cfdf10cde592e48a8e2b0a19"
+    },
+    "results/quantum_upgrade_rank4/werner_pilot.json": {
+      "bytes": 4954,
+      "sha256": "efe0aa1004a16e041b869eb0a8d73c2a8ed0525e0470d68ebdb230dc76b8a8d6"
+    },
+    "results/quantum_upgrade_recovery/abort_persistence_certificate.json": {
+      "bytes": 35952,
+      "sha256": "021c8a149176794e2e675e091767bf4cb9dd37b612689f529513398a79084615"
+    },
+    "results/quantum_upgrade_recovery/abort_persistence_certificate.py": {
+      "bytes": 8170,
+      "sha256": "c43c06a1895a26b4f1a913594c545c8afaac5fcb2e73577962c90a0add4651a8"
+    },
+    "results/quantum_upgrade_recovery/bounded_review.json": {
+      "bytes": 7711,
+      "sha256": "8b5b1c4dff8caadb31c91a6d635495605740179e068ea7dfd717d073dcac1bff"
+    },
+    "results/quantum_upgrade_recovery/bounded_review.py": {
+      "bytes": 9648,
+      "sha256": "9da3dc9339da134831f25538e5e8fc595a16d6d0ec1be222f5ae84e7423080ac"
+    },
+    "results/quantum_upgrade_recovery/ordering_counterexample.json": {
+      "bytes": 2031,
+      "sha256": "4482813c10e55fffdb966f4004e8fad31e27a17e0b1a1df45ba2385676e9bcea"
+    },
+    "results/quantum_upgrade_recovery/ordering_counterexample.py": {
+      "bytes": 3609,
+      "sha256": "c4a5f49aee26f6e1f3950fcab20f3ea645d8100cdd151922038ebb834614ccfb"
+    },
+    "results/quantum_upgrade_recovery/RECOVERY_ANALYSIS.md": {
+      "bytes": 9282,
+      "sha256": "d19ebde35b95217aaa782b98b07c8b459219785fce1eeb1c4799e81f00b1df49"
+    },
+    "results/quantum_upgrade_recovery/recovery_extinction_certificate.json": {
+      "bytes": 8167,
+      "sha256": "bcbc572646d27ec415c88dbe0b03c9b21a638f7eb24ed2ff21b2660dc5fab6da"
+    },
+    "results/quantum_upgrade_recovery/recovery_extinction_certificate.py": {
+      "bytes": 4445,
+      "sha256": "d2fbbf0ed7725bb1347bff87ab421860ed37197a0f4764854f445a06cc0ec26c"
     },
     "results/round2_scan/audit.json": {
       "bytes": 783,
@@ -406,10 +670,6 @@
       "bytes": 672,
       "sha256": "545c7d7ac44c20fb7864757d2a1825ee56c33ed10a9f3734e7cfb2f59f2b0169"
     },
-    "results/round3_protocol/audit_correspondence.py": {
-      "bytes": 6665,
-      "sha256": "604e9cbf31a4c281a8cf7baf22590991e489e290b87c0e8392f3d55e7722ea95"
-    },
     "results/round3_protocol/audit_results.json": {
       "bytes": 6454,
       "sha256": "e39df3543d58a4c189290aa765b40d1fefa94625ef3c602d29b590183fb09e77"
@@ -438,6 +698,10 @@
       "bytes": 4705,
       "sha256": "6745cfbe37f18e0ac8e163315976535414e3041d25c60f60d0c5ed60de475fdf"
     },
+    "results/round3_theory/GLOBAL_BOUNDARY_ZH.md": {
+      "bytes": 19246,
+      "sha256": "3a9b285da59dbf5b0aadc3ae86b0cb2dd9b375067df2061c2bd645973a9fb320"
+    },
     "results/round3_theory/local_normal_forms.csv": {
       "bytes": 2836,
       "sha256": "6fd66f3ce06b2ecbc820a61ad132528d97ceb8969e5dbd7a4ceca00ba5eb2759"
@@ -450,6 +714,10 @@
       "bytes": 3557,
       "sha256": "8034a3d6a96b296c0225c4a019a05eb27d3a24f8041450b06bb837eb5e1944b6"
     },
+    "results/round3_theory/QUALITY_GATE_REVIEW_ZH.md": {
+      "bytes": 10866,
+      "sha256": "569d9e309176b2b46d482316419bdeaafecf84d1aeec37c1d60f874d2d552117"
+    },
     "results/round4_positive/continuous_onset_certificate.json": {
       "bytes": 3286,
       "sha256": "e61426e97476e80b1e9ee35eacdd61b7f4d2ab9fbe2fb6de2ad6fdb320a90fbe"
@@ -457,6 +725,14 @@
     "results/round4_positive/continuous_onset_checks.py": {
       "bytes": 4178,
       "sha256": "32061f80e48c000f4f09dce5b9a67bf4e8cb090d835e75461f99a6f63b371eb4"
+    },
+    "results/round4_positive/CONTINUOUS_ONSET_ZH.md": {
+      "bytes": 6851,
+      "sha256": "54816a7bee0e567da8c5e7e41daaafc1f3dff780726377a443dcf6bf417ff0d4"
+    },
+    "results/round4_positive/notes.md": {
+      "bytes": 6760,
+      "sha256": "5a9d0a59cb767db40e6a636daaba80f5f3735fe511054fad89fc777c5c229f00"
     },
     "results/round4_positive/persistence_certificate.json": {
       "bytes": 1826,
@@ -481,6 +757,14 @@
     "results/round5_b56_bounds/extinction_checks.py": {
       "bytes": 6462,
       "sha256": "7a5b52af025a7a136e9c18451bf427873c91035c39f30c7b613d812b61290a80"
+    },
+    "results/round5_b56_bounds/EXTINCTION_ZH.md": {
+      "bytes": 5048,
+      "sha256": "343d1a460378f477948695be775ac2831b81e9d661b16273997de166742f943d"
+    },
+    "results/round5_b56_bounds/notes.md": {
+      "bytes": 5360,
+      "sha256": "d39ab37327595559c2d30d06ef52ce96754fd496681bbc67a16d2f2735988f51"
     },
     "results/round5_b56_bounds/persistence_certificate.json": {
       "bytes": 14515,
@@ -561,10 +845,6 @@
     "results/round6_equivalence/algebraic_checks.json": {
       "bytes": 3540,
       "sha256": "04c75a3fc13622add9c7a8ff19cf24cd7caff783890af00a68fc8139c4d2cccf"
-    },
-    "results/round6_equivalence/fetch_primary_sources.py": {
-      "bytes": 1901,
-      "sha256": "3b53fdb3e1eeb790d000cd08955ebbe5e7f9ed1b26af8c41417ad069e0125fad"
     },
     "results/round6_equivalence/primary_source_manifest.json": {
       "bytes": 1222,
@@ -706,6 +986,14 @@
       "bytes": 4154,
       "sha256": "6731716843b6a2f156093115da08faf973417dd6191ad228036da931cd6119b8"
     },
+    "results/round8_quality_theory/finite_depth_endpoint_notes.md": {
+      "bytes": 5244,
+      "sha256": "ad4bca9eaf20f6135e7f0886c0db1c1c80d0cd0b81b14ad1f57c4ee42d525ec4"
+    },
+    "results/round8_quality_theory/notes.md": {
+      "bytes": 12700,
+      "sha256": "a2f601f78d6f9355d9cbb9eddf53137f20785932caebe821d0784d7157019276"
+    },
     "results/round8_quality_theory/quality_boundaries.csv": {
       "bytes": 1004,
       "sha256": "4bcf5d95577b6bf5c85ed28321ad58a10356a971c12483d4f5baf62506614d6d"
@@ -717,6 +1005,58 @@
     "results/round8_quality_theory/quality_boundary_checks.py": {
       "bytes": 10235,
       "sha256": "43db2fe4502223ecf82322813b9c59d438aa9f87a098c4dc85e92cfe19823642"
+    },
+    "results/round9_deterministic_tails/cycle_sensitivity.csv": {
+      "bytes": 542,
+      "sha256": "780c9e80417eb06199384fd77a1a5ff86dfe714d82659e80007c6bc0582c60ec"
+    },
+    "results/round9_deterministic_tails/deterministic_solver.py": {
+      "bytes": 10650,
+      "sha256": "8be412b2207eeea5dc29022736d920875902d27444b990be493198de44ec6d32"
+    },
+    "results/round9_deterministic_tails/deterministic_tails.csv": {
+      "bytes": 12152,
+      "sha256": "87050cc794ef84363f03994dfafaaf9df41f7dbd9fff972b5e7d30e318548459"
+    },
+    "results/round9_global_landscape/b3_global_upgrade.json": {
+      "bytes": 623,
+      "sha256": "8b3b1109322311378a1c9a475a3867c8daaf36f819d573524369679012d7bd9d"
+    },
+    "results/round9_global_landscape/branch_landscape.csv": {
+      "bytes": 7423,
+      "sha256": "7eca50d509eddd7f3e0a303751d1d4f8d9136ac9c0cc1d4099fe8040459d3dfe"
+    },
+    "results/round9_global_landscape/compute_landscape.py": {
+      "bytes": 11981,
+      "sha256": "80545ef4a077df4c6bce77b2e2dc6562aab3a7093220c16a0a45205dc3a2a520"
+    },
+    "results/round9_global_landscape/resource_budget.csv": {
+      "bytes": 11877,
+      "sha256": "c83d90ad10b21208a42fd2e6dc559a876c1ee11061352bf41dfb3f2893e97f5a"
+    },
+    "results/round9_rank4/audit.json": {
+      "bytes": 14880,
+      "sha256": "ce0f38b1a291e826b0d7586e9816d2bdf6a82d4266b3be52a4dccc7d9a5c07c1"
+    },
+    "results/round9_rank4/biased_pauli_thresholds.csv": {
+      "bytes": 943,
+      "sha256": "ce2402f4759f77de323f413b928a110f050a1d37d3da078e253d883037f1f178"
+    },
+    "results/round9_rank4/werner_curves.csv": {
+      "bytes": 55246,
+      "sha256": "ce7b46b11653e46a91954ba00ad702fddd00e996a0a13643dfe865035dfca8cc"
+    },
+    "results/round9_rank4/werner_thresholds.csv": {
+      "bytes": 2987,
+      "sha256": "7127db1135a92a525ceb82f74cea0487fe9c4fecce7700aabc4a91ebcf95b805"
+    },
+    "results/round9_reversal/certify_reversal.py": {
+      "bytes": 17202,
+      "sha256": "3347bc22efc046ee3be6aa977e7a9238eb97eaa247e72603cf753340724e9033"
+    },
+    "results/round9_reversal/reversal_certificates.json": {
+      "bytes": 8001,
+      "sha256": "57253f9a6b4ef9036990d39a14b0c64be1c8b7663425efdc455b54ab371109a6"
     },
     "results/self_averaging_v1/audit.json": {
       "bytes": 6643,
@@ -770,6 +1110,14 @@
       "bytes": 720,
       "sha256": "94b84e15ca9f444b053be1e09f035a1c0d79cbe5379fb759007b5754fd116b22"
     },
+    "src/bell_diagonal.py": {
+      "bytes": 9006,
+      "sha256": "4bb93e1ae746547adbd9062c4d69fe87f1c86d97e5038c008f9004290d240af6"
+    },
+    "src/bell_diagonal_tree.py": {
+      "bytes": 6869,
+      "sha256": "4a98e7b9e0ff4af5084debc9788d3c14fb7ef0125c1a9576b88eb4d549e7ea7b"
+    },
     "src/protocol_variants.py": {
       "bytes": 5239,
       "sha256": "e36d324dc06f8972c4d93e57d82d7409632559470b17e88ac3a391b3c2016ffa"
@@ -781,6 +1129,10 @@
     "src/stochastic_tree.py": {
       "bytes": 4844,
       "sha256": "811df1a3df89d48c070abd08369c72d1b7c6a7104442b277feeaeea52ff3becc"
+    },
+    "tests/test_bell_diagonal.py": {
+      "bytes": 4117,
+      "sha256": "153bcddef518765411381a7c13504258748eae368340b14e1c7d2cce95cf49d0"
     },
     "tests/test_matched_compression.py": {
       "bytes": 1913,
@@ -802,5 +1154,18 @@
       "bytes": 2775,
       "sha256": "7ebbb419d1e0bd3223fdd132e0e4cefc8b6a076ed26d7a33cfb74690ee22bd86"
     }
+  },
+  "release_scope": {
+    "verified_new_results": "results/quantum_upgrade_* and results/round9_* (including all 9 vector manuscript figures and 108 unit tests)",
+    "excluded_one_use_or_external_source_scripts": [
+      "audit_correspondence.py",
+      "build_quantum_manuscript.py",
+      "export_reproducibility.py",
+      "fetch_primary_sources.py",
+      "finalize_upgrade_scope.py",
+      "integrate_branching_diagnostics.py",
+      "integrate_quantum_upgrade.py"
+    ],
+    "formal_manuscript_included": false
   }
 }

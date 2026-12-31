@@ -1,0 +1,13 @@
+{
+  "stem": "quantum_landscape_reversal",
+  "width_mm": 179.9999222222222,
+  "height_mm": 82.00001944444445,
+  "vector_only": true,
+  "embedded_fonts": true,
+  "raster_images": 0,
+  "sources_sha256": {
+    "experiments\\build_round9_figures.py": "3a82bb74b11835f77b8e03173b0e8fa36c69753b706da7b1ef5c2dcc84e027bd",
+    "results\\round9_global_landscape\\branch_landscape.csv": "7eca50d509eddd7f3e0a303751d1d4f8d9136ac9c0cc1d4099fe8040459d3dfe",
+    "results\\round9_reversal\\reversal_certificates.json": "57253f9a6b4ef9036990d39a14b0c64be1c8b7663425efdc455b54ab371109a6"
+  }
+}

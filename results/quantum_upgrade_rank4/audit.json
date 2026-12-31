@@ -1,0 +1,438 @@
+{
+  "all_passed": true,
+  "run_order": [
+    "independent full density matrices",
+    "symbolic Bell-label enumeration",
+    "exact rational regressions"
+  ],
+  "bell_order": [
+    "Phi+",
+    "Psi+",
+    "Phi-",
+    "Psi-"
+  ],
+  "correlator_order": [
+    "q",
+    "mZ=<ZZ>",
+    "mX=<XX>",
+    "mY=-<YY>"
+  ],
+  "matrix_cases": {
+    "two_pair_cases": 64,
+    "ordinary_six_qubit_cases": 91,
+    "DEJMPS_six_qubit_cases": 8,
+    "rotated_batch_six_qubit_cases": 8,
+    "absence_ensemble_depths": [
+      1,
+      2,
+      3
+    ]
+  },
+  "symbolic_checks": {
+    "enumerated_slot_events": {
+      "1": 5,
+      "2": 25,
+      "3": 125
+    },
+    "four_polynomial_residuals": {
+      "1": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "2": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "3": [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    }
+  },
+  "floating_checks": {
+    "absence_DEJMPS_ensemble_b1": {
+      "count": 1,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    "absence_DEJMPS_ensemble_b2": {
+      "count": 1,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    "absence_DEJMPS_ensemble_b3": {
+      "count": 1,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "absence_public_record_ensemble_b1": {
+      "count": 1,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    "absence_public_record_ensemble_b2": {
+      "count": 1,
+      "max_absolute_error": 1.3877787807814457e-17
+    },
+    "absence_public_record_ensemble_b3": {
+      "count": 1,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    "axis_XX": {
+      "count": 8,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "axis_ZZ": {
+      "count": 8,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "axis_minus_YY": {
+      "count": 8,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "b1_singleton_unchanged": {
+      "count": 8,
+      "max_absolute_error": 0.0
+    },
+    "b2_full_matrix_vs_BCNOT": {
+      "count": 64,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    "b2_full_matrix_vs_DEJMPS": {
+      "count": 64,
+      "max_absolute_error": 5.551115123125783e-16
+    },
+    "b2_same_accepted_record_state": {
+      "count": 112,
+      "max_absolute_error": 0.0
+    },
+    "b3_full_six_qubit_matrix": {
+      "count": 91,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "b3_rotated_batch_full_matrix": {
+      "count": 8,
+      "max_absolute_error": 4.996003610813204e-16
+    },
+    "b3_sequential_dejmps_full_matrix": {
+      "count": 8,
+      "max_absolute_error": 4.163336342344337e-16
+    },
+    "corrected_swap_character_product": {
+      "count": 64,
+      "max_absolute_error": 0.0
+    },
+    "corrected_swap_each_Bell_record": {
+      "count": 256,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    "matrix_instrument_trace_completeness": {
+      "count": 297,
+      "max_absolute_error": 2.220446049250313e-15
+    },
+    "matrix_swap_trace_completeness": {
+      "count": 64,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "opposite_X_rotations": {
+      "count": 8,
+      "max_absolute_error": 2.220446049250313e-16
+    }
+  },
+  "exact_check_counts": {
+    "symbolic_iid_b1": 1,
+    "symbolic_iid_b2": 1,
+    "symbolic_iid_b3": 1,
+    "rank_two_embedding": 15,
+    "BCNOT_counterexample_mass": 1,
+    "DEJMPS_counterexample_mass": 1,
+    "binary_vs_batch_are_distinct": 1,
+    "conjugated_frame_composition": 1,
+    "full_record_mean_concurrence": 1,
+    "collapsed_state_concurrence": 1,
+    "record_tail": 1,
+    "collapsed_tail": 1
+  },
+  "total_floating_assertions": 1074,
+  "total_exact_assertions": 26,
+  "exact_examples": {
+    "rotation_counterexample": {
+      "input_a": [
+        {
+          "fraction": "3/5",
+          "decimal": 0.6
+        },
+        {
+          "fraction": "1/10",
+          "decimal": 0.1
+        },
+        {
+          "fraction": "1/5",
+          "decimal": 0.2
+        },
+        {
+          "fraction": "1/10",
+          "decimal": 0.1
+        }
+      ],
+      "input_b": [
+        {
+          "fraction": "11/20",
+          "decimal": 0.55
+        },
+        {
+          "fraction": "1/20",
+          "decimal": 0.05
+        },
+        {
+          "fraction": "1/10",
+          "decimal": 0.1
+        },
+        {
+          "fraction": "3/10",
+          "decimal": 0.3
+        }
+      ],
+      "ordinary_output_weights": [
+        {
+          "fraction": "7/20",
+          "decimal": 0.35
+        },
+        {
+          "fraction": "7/200",
+          "decimal": 0.035
+        },
+        {
+          "fraction": "17/100",
+          "decimal": 0.17
+        },
+        {
+          "fraction": "7/200",
+          "decimal": 0.035
+        }
+      ],
+      "ordinary_success": {
+        "fraction": "59/100",
+        "decimal": 0.59
+      },
+      "DEJMPS_output_weights": [
+        {
+          "fraction": "9/25",
+          "decimal": 0.36
+        },
+        {
+          "fraction": "1/40",
+          "decimal": 0.025
+        },
+        {
+          "fraction": "47/200",
+          "decimal": 0.235
+        },
+        {
+          "fraction": "1/50",
+          "decimal": 0.02
+        }
+      ],
+      "DEJMPS_success": {
+        "fraction": "16/25",
+        "decimal": 0.64
+      }
+    },
+    "three_input_protocol_counterexample": {
+      "input_c": [
+        {
+          "fraction": "9/20",
+          "decimal": 0.45
+        },
+        {
+          "fraction": "3/20",
+          "decimal": 0.15
+        },
+        {
+          "fraction": "1/4",
+          "decimal": 0.25
+        },
+        {
+          "fraction": "3/20",
+          "decimal": 0.15
+        }
+      ],
+      "sequential_DEJMPS_weights": [
+        {
+          "fraction": "33/200",
+          "decimal": 0.165
+        },
+        {
+          "fraction": "1/16",
+          "decimal": 0.0625
+        },
+        {
+          "fraction": "63/1000",
+          "decimal": 0.063
+        },
+        {
+          "fraction": "83/2000",
+          "decimal": 0.0415
+        }
+      ],
+      "rotated_batch_weights": [
+        {
+          "fraction": "789/4000",
+          "decimal": 0.19725
+        },
+        {
+          "fraction": "7/800",
+          "decimal": 0.00875
+        },
+        {
+          "fraction": "639/4000",
+          "decimal": 0.15975
+        },
+        {
+          "fraction": "37/4000",
+          "decimal": 0.00925
+        }
+      ],
+      "sequential_success": {
+        "fraction": "83/250",
+        "decimal": 0.332
+      },
+      "rotated_batch_success": {
+        "fraction": "3/8",
+        "decimal": 0.375
+      }
+    },
+    "mean_substate_insufficiency": {
+      "interpretation": "Public record distinguishes two full-rank conditional states; not hidden Bell-label access",
+      "ensemble_A": [
+        [
+          {
+            "fraction": "1/2",
+            "decimal": 0.5
+          },
+          [
+            {
+              "fraction": "9/10",
+              "decimal": 0.9
+            },
+            {
+              "fraction": "1/25",
+              "decimal": 0.04
+            },
+            {
+              "fraction": "3/100",
+              "decimal": 0.03
+            },
+            {
+              "fraction": "3/100",
+              "decimal": 0.03
+            }
+          ]
+        ],
+        [
+          {
+            "fraction": "1/2",
+            "decimal": 0.5
+          },
+          [
+            {
+              "fraction": "3/10",
+              "decimal": 0.3
+            },
+            {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            {
+              "fraction": "1/4",
+              "decimal": 0.25
+            },
+            {
+              "fraction": "1/5",
+              "decimal": 0.2
+            }
+          ]
+        ]
+      ],
+      "ensemble_B": [
+        [
+          {
+            "fraction": "1",
+            "decimal": 1.0
+          },
+          [
+            {
+              "fraction": "3/5",
+              "decimal": 0.6
+            },
+            {
+              "fraction": "29/200",
+              "decimal": 0.145
+            },
+            {
+              "fraction": "7/50",
+              "decimal": 0.14
+            },
+            {
+              "fraction": "23/200",
+              "decimal": 0.115
+            }
+          ]
+        ]
+      ],
+      "shared_mean_moments": [
+        {
+          "fraction": "1",
+          "decimal": 1.0
+        },
+        {
+          "fraction": "12/25",
+          "decimal": 0.48
+        },
+        {
+          "fraction": "49/100",
+          "decimal": 0.49
+        },
+        {
+          "fraction": "43/100",
+          "decimal": 0.43
+        }
+      ],
+      "E_concurrence_A": {
+        "fraction": "2/5",
+        "decimal": 0.4
+      },
+      "E_concurrence_B": {
+        "fraction": "1/5",
+        "decimal": 0.2
+      },
+      "concurrence_threshold": {
+        "fraction": "3/5",
+        "decimal": 0.6
+      },
+      "tail_A": {
+        "fraction": "1/2",
+        "decimal": 0.5
+      },
+      "tail_B": {
+        "fraction": "0",
+        "decimal": 0.0
+      }
+    }
+  },
+  "conclusions": [
+    "Candidate four-power formula is exact for the declared ordinary Z-parity batch protocol with independent inputs and absence.",
+    "A DEJMPS step includes opposite local input rotations; it is not in general an output permutation of the ordinary map.",
+    "Repeated standard DEJMPS and once-rotated batch purification differ for three available inputs.",
+    "Both explicitly specified protocols close the unnormalized mean Bell substate under independent quality-independent input order.",
+    "Four mean moments do not determine expected record-conditioned concurrence or heralded concurrence tails.",
+    "This audit establishes algebra and physical convention, not novelty, full Bell-state critical behavior, or resource advantage."
+  ],
+  "primary_source_checked": {
+    "doi": "10.1103/PhysRevLett.77.2818",
+    "url": "https://arxiv.org/abs/quant-ph/9604039",
+    "scope": "opposite Rx rotations, bilateral CNOT and accept coincident targets, Eqs. (2)-(8); no security claim assessed"
+  }
+}

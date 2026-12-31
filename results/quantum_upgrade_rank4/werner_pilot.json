@@ -1,0 +1,160 @@
+{
+  "scope": "Finite-depth mean-state pilot, not critical thresholds or record-resolved tails",
+  "branches": [
+    3,
+    5,
+    6
+  ],
+  "werner_grid": [
+    0.84,
+    1,
+    0.0025
+  ],
+  "depths": [
+    1,
+    2,
+    16,
+    128,
+    512,
+    2048
+  ],
+  "protocol_definitions": "ordinary parity batch; once-rotated original inputs; standard repeated binary DEJMPS, no output undo",
+  "max_kernel_check_error": 1.6653345369377348e-16,
+  "checks": 9,
+  "rows": 3510,
+  "anchors_w095": [
+    {
+      "protocol": "ordinary_parity",
+      "b": 3,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.9306668131707473,
+      "mean_substate_concurrence_lower_bound": 0.0,
+      "max_bell_fraction_of_mean": 0.4997462427400095,
+      "p0": 0.46509724312489936,
+      "p1": 0.00023616346047422972,
+      "p2": 0.46509724312489936,
+      "p3": 0.00023616346047422972,
+      "tail_window_lower_bound_min": 0.0
+    },
+    {
+      "protocol": "once_rotated_batch",
+      "b": 3,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.8357384274465268,
+      "mean_substate_concurrence_lower_bound": 0.7468204005411433,
+      "max_bell_fraction_of_mean": 0.9468027172227444,
+      "p0": 0.7912794139938351,
+      "p1": 0.002236372719757654,
+      "p2": 0.03777655062803637,
+      "p3": 0.004446090104897749,
+      "tail_window_lower_bound_min": 0.7468204005411433
+    },
+    {
+      "protocol": "repeated_dejmps",
+      "b": 3,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.8706011143964867,
+      "mean_substate_concurrence_lower_bound": 0.8301724622152107,
+      "max_bell_fraction_of_mean": 0.9767811851416582,
+      "p0": 0.8503867883058487,
+      "p1": 0.0015242738564621478,
+      "p2": 0.01755898786113,
+      "p3": 0.001131064373045877,
+      "tail_window_lower_bound_min": 0.8301724622152107
+    },
+    {
+      "protocol": "ordinary_parity",
+      "b": 5,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.8931448265333065,
+      "mean_substate_concurrence_lower_bound": 0.0,
+      "max_bell_fraction_of_mean": 0.4999876410740684,
+      "p0": 0.44656137495589593,
+      "p1": 1.1038310757288007e-05,
+      "p2": 0.44656137495589593,
+      "p3": 1.1038310757288007e-05,
+      "tail_window_lower_bound_min": 0.0
+    },
+    {
+      "protocol": "once_rotated_batch",
+      "b": 5,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.7468264000466636,
+      "mean_substate_concurrence_lower_bound": 0.6639238843651365,
+      "max_bell_fraction_of_mean": 0.9444967962592464,
+      "p0": 0.7053751422059,
+      "p1": 0.0006290743999270688,
+      "p2": 0.03962454705017031,
+      "p3": 0.0011976363906662183,
+      "tail_window_lower_bound_min": 0.6639238843651359
+    },
+    {
+      "protocol": "repeated_dejmps",
+      "b": 5,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.8172363397502393,
+      "mean_substate_concurrence_lower_bound": 0.7922769171090511,
+      "max_bell_fraction_of_mean": 0.9847293729933643,
+      "p0": 0.8047566284296452,
+      "p1": 0.0004541634045977689,
+      "p2": 0.01174944310383709,
+      "p3": 0.0002761048121592385,
+      "tail_window_lower_bound_min": 0.7922769171090511
+    },
+    {
+      "protocol": "ordinary_parity",
+      "b": 6,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.8756110223417028,
+      "mean_substate_concurrence_lower_bound": 0.0,
+      "max_bell_fraction_of_mean": 0.4999965194433925,
+      "p0": 0.43780246355712205,
+      "p1": 3.0476137293404077e-06,
+      "p2": 0.43780246355712205,
+      "p3": 3.0476137293404077e-06,
+      "tail_window_lower_bound_min": 0.0
+    },
+    {
+      "protocol": "once_rotated_batch",
+      "b": 6,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.7047879084858029,
+      "mean_substate_concurrence_lower_bound": 0.6207493251958609,
+      "max_bell_fraction_of_mean": 0.9403802319264428,
+      "p0": 0.6627686168408319,
+      "p1": 0.000432583709868748,
+      "p2": 0.040779552325095406,
+      "p3": 0.0008071556100067961,
+      "tail_window_lower_bound_min": 0.6207493251958606
+    },
+    {
+      "protocol": "repeated_dejmps",
+      "b": 6,
+      "w": 0.95,
+      "depth": 2048,
+      "q": 0.7913394749678555,
+      "mean_substate_concurrence_lower_bound": 0.768307931763768,
+      "max_bell_fraction_of_mean": 0.9854477478170648,
+      "p0": 0.7798237033658117,
+      "p1": 0.0003575916045893925,
+      "p2": 0.010953576001032547,
+      "p3": 0.00020460399642188584,
+      "tail_window_lower_bound_min": 0.768307931763768
+    }
+  ],
+  "limitations": [
+    "Concurrence of the mean substate lower-bounds expected conditional-state concurrence",
+    "Zero lower bound does not prove separability of every heralded output",
+    "Finite-depth positivity does not prove infinite-depth persistence",
+    "No phase transition or threshold is inferred",
+    "No originality claim from these diagnostics"
+  ]
+}

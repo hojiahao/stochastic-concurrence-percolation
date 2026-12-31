@@ -1,0 +1,11 @@
+{
+  "all_passed": true,
+  "method": "Independent exact first-order coefficient matching; eigenvalue slopes from trace/determinant rather than characteristic-polynomial differentiation; interval sign checks and manual low-quality-excursion logic audit.",
+  "dq_dc": "16875/13034",
+  "d_m_squared_dc": "63281250/15647317",
+  "quality_eigenvalue_slope": "-150/49",
+  "availability_eigenvalue_slope": "-10125/6517",
+  "small_q_growth": "127/64",
+  "all_positive_initial_state_persistence": "Finite q capture and positive finite prefix justify replacing delta by min(sqrt(d/18),m_n0). Excursion bound remains trajectory-dependent, not uniform across initial states.",
+  "scope": "Checked the new capture extension and local branch coefficient/eigenvalue algebra, not a rerun of every pre-existing Bernstein certificate; no universal-class or global fixed-point convergence claim."
+}

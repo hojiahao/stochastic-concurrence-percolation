@@ -1,0 +1,315 @@
+{
+  "theorem": "Global Double Reversal of Failure-Rule Phase Boundaries",
+  "summary": {
+    "b3_normal_interval": [
+      "13/20",
+      "49/75"
+    ],
+    "b3_claim": "abort globally extinct (Theorem 1); sequential uniformly persistent",
+    "b6_reversal_interval": [
+      "267/500",
+      "107/200"
+    ],
+    "b6_claim": "sequential globally extinct from EVERY physical initial state; abort uniformly persistent"
+  },
+  "b6_sequential_extinction": {
+    "rule": "sequential_recovery",
+    "b": 6,
+    "all_c_at_most": "107/200",
+    "trapping_interval": [
+      "3333/5000",
+      "4/5"
+    ],
+    "one_step_contraction_margin": "3738507268126055611/10000000000000000000000",
+    "one_step_contraction_margin_decimal": 0.00037385072681260555,
+    "contraction_factor_upper": "9996261492731873944389/10000000000000000000000",
+    "scaling_argument": "Because c enters sequential_moment_step only through y = c*m, replacing m by (c/cL)*m <= q preserves Q identically and scales M/m by c/cL <= 1, extending the unweighted contraction 0 <= M/m <= 1 - eta uniformly to all c <= cL.",
+    "certificates": [
+      {
+        "label": "global upper capture Q < 4/5",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          6,
+          3
+        ],
+        "leaf_count": 2,
+        "max_depth": 1,
+        "minimum": "65404757928151/4096000000000000",
+        "minimum_decimal": 0.01596795847855249
+      },
+      {
+        "label": "availability lower bound (Q - f6_seq)/(q^2 z) > 0",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          4,
+          2
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "250060810151849/2048000000000000",
+        "minimum_decimal": 0.12210000495695753
+      },
+      {
+        "label": "low-q growth f6_seq/q > 5/4 on [0, 1/2]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          5
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "85/1024",
+        "minimum_decimal": 0.0830078125
+      },
+      {
+        "label": "R_qz > 0 on J_seq x [0, 1]",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          5,
+          2
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "4999831757307/6250000000000",
+        "minimum_decimal": 0.79997308116912
+      },
+      {
+        "label": "uniform contraction 1 - M/m > 0 on J_seq x [0, 1]",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          5,
+          2
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "3738507268126055611/10000000000000000000000",
+        "minimum_decimal": 0.00037385072681260555
+      }
+    ]
+  },
+  "b6_abort_persistence": {
+    "rule": "available_abort",
+    "b": 6,
+    "all_c_at_least": "267/500",
+    "delta": "1/500",
+    "eta": "1/10000",
+    "u_bound": "15000015000001/500000000000000000",
+    "gamma": "2001/2000",
+    "q_upper_U": "11/20",
+    "weight_center": "21/50",
+    "weight_coefficients": [
+      "1",
+      "-153/100",
+      "218/100",
+      "-583/100"
+    ],
+    "one_step_a6": "801/8000",
+    "perfect_boundary_inf_lower": "641601/100000000000",
+    "perfect_boundary_inf_lower_decimal": 6.41601e-06,
+    "certificates": [
+      {
+        "label": "one-step capture f6(q) + eta < 11/20 on [0, 1]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          6
+        ],
+        "leaf_count": 4,
+        "max_depth": 3,
+        "minimum": "569991/163840000",
+        "minimum_decimal": 0.003478948974609375
+      },
+      {
+        "label": "weight positivity w(q) > 4/5 on [0, U]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          3
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "2513349/100000000",
+        "minimum_decimal": 0.02513349
+      },
+      {
+        "label": "weight upper bound w(q) < 5/2 on [0, U]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          3
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "511437/12500000",
+        "minimum_decimal": 0.04091496
+      },
+      {
+        "label": "weight strictly decreasing -w'(q) > 1 on [0, U]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          2
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "103623/500000",
+        "minimum_decimal": 0.207246
+      },
+      {
+        "label": "weighted 1-step repulsion on [0, U]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          23
+        ],
+        "leaf_count": 4,
+        "max_depth": 3,
+        "minimum": "47217296401272342820940864902287407195368283731692597/1671919588448214496386819818008870912000000000000000000000",
+        "minimum_decimal": 2.8241368022427975e-05
+      }
+    ]
+  },
+  "b3_sequential_persistence": {
+    "rule": "sequential_recovery",
+    "b": 3,
+    "all_c_at_least": "13/20",
+    "delta": "1/200",
+    "eta": "1/1000",
+    "gamma": "201/200",
+    "q_upper_U": "19/25",
+    "weight": "1 - (9/10)*(q - 2/3)",
+    "global_one_step_a3": "1/2",
+    "perfect_boundary_inf_lower": "1/3200",
+    "perfect_boundary_inf_lower_decimal": 0.0003125,
+    "certificates": [
+      {
+        "label": "f3_seq(q) + eta < 19/25 on [0, 1]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          3
+        ],
+        "leaf_count": 2,
+        "max_depth": 1,
+        "minimum": "9/1000",
+        "minimum_decimal": 0.009
+      },
+      {
+        "label": "B2(q)*delta^2 < eta on [0, 1]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          1
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "77/80000",
+        "minimum_decimal": 0.0009625
+      },
+      {
+        "label": "B2(q) > 0 on [0, 1]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          1
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "1/4",
+        "minimum_decimal": 0.25
+      },
+      {
+        "label": "w(q) > 1/2 on [0, U]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          1
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "52/125",
+        "minimum_decimal": 0.416
+      },
+      {
+        "label": "w(q) < 2 on [0, U]",
+        "variables": [
+          "t"
+        ],
+        "degrees": [
+          1
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "2/5",
+        "minimum_decimal": 0.4
+      },
+      {
+        "label": "positive 1-step multiplier on [0, U] x [0, 1]",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          2,
+          1
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "2999347/3200000",
+        "minimum_decimal": 0.9372959375
+      },
+      {
+        "label": "weighted 1-step repulsion for b=3 sequential on [0, U] x [0, 1]",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          5,
+          1
+        ],
+        "leaf_count": 5,
+        "max_depth": 3,
+        "minimum": "3401864140549/1280000000000000",
+        "minimum_decimal": 0.0026577063598039064
+      },
+      {
+        "label": "global 1-step lower bound M/m > 1/2 on D",
+        "variables": [
+          "t",
+          "z"
+        ],
+        "degrees": [
+          2,
+          1
+        ],
+        "leaf_count": 1,
+        "max_depth": 0,
+        "minimum": "3/20",
+        "minimum_decimal": 0.15
+      }
+    ]
+  }
+}

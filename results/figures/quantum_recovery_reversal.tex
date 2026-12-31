@@ -1,0 +1,87 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{abort}{HTML}{0072B2}
+\definecolor{recovery}{HTML}{D55E00}
+\definecolor{ink}{HTML}{263238}
+\definecolor{muted}{HTML}{697780}
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{9}{10}\selectfont,text=ink]
+\path[use as bounding box] (0,0) rectangle (180mm,88mm);
+\pgfplotsset{base/.style={scale only axis,width=65mm,height=50mm,
+ tick label style={font=\fontsize{8}{9}\selectfont,text=ink},
+ label style={font=\fontsize{9}{10}\selectfont,text=ink},
+ axis line style={black!55,line width=.45pt},tick style={black!55,line width=.4pt},
+ tick align=outside,axis x line*=bottom,axis y line*=left,ymajorgrids=true,
+ grid style={black!8,line width=.3pt},scaled ticks=false,
+ legend style={draw=none,fill=white,fill opacity=.9,text opacity=1,
+ font=\fontsize{7.5}{8.5}\selectfont,cells={anchor=west},row sep=1pt},
+ every axis plot/.append style={line width=.95pt}}}
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (3mm,81mm) {a};
+\node[anchor=west] at (13mm,81mm) {Availability feedback};
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (94mm,81mm) {b};
+\node[anchor=west] at (104mm,81mm) {Opposite recursive phases};
+\begin{axis}[base,at={(16mm,23mm)},anchor=south west,
+ xmode=log,log basis x=2,xmin=1,xmax=8193,
+ xtick={1,5,33,257,2049,8193},xticklabels={0,4,32,256,2048,8192},
+ xlabel={Tree depth $n$},
+ ymin=.15,ymax=1.02,ytick={.2,.4,.6,.8,1},
+ ylabel={Output probability $q_n$},legend pos=north east]
+\addplot[abort,solid] table[col sep=comma,x=plot_x,y=q_abort]{quantum_recovery_reversal_even.csv};
+\addlegendentry{Abort: even $n$}
+\addplot[abort,densely dashed] table[col sep=comma,x=plot_x,y=q_abort]{quantum_recovery_reversal_odd.csv};
+\addlegendentry{Abort: odd $n$}
+\addplot[recovery,solid] table[col sep=comma,x=plot_x,y=q_recovery]{quantum_recovery_reversal_plot.csv};
+\addlegendentry{Sequential recovery}
+\node[anchor=south east,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
+ at (rel axis cs:.98,.03) {$b=6$, $c=267/500$};
+\end{axis}
+\begin{axis}[base,at={(108mm,23mm)},anchor=south west,
+ xmode=log,log basis x=2,xmin=1,xmax=8193,
+ xtick={1,5,33,257,2049,8193},xticklabels={0,4,32,256,2048,8192},
+ xlabel={Tree depth $n$},
+ ymode=log,log basis y=10,ymin=1e-10,ymax=1.5,
+ ytick={1e-10,1e-8,1e-6,1e-4,1e-2,1},
+ ylabel={Mean concurrence $m_n$}]
+\addplot[draw=none,fill=abort,fill opacity=.065,forget plot]
+ coordinates {(1,.03) (8193,.03) (8193,1.5) (1,1.5)} \closedcycle;
+\addplot[abort!65!black,densely dotted,line width=.7pt,forget plot]
+ coordinates {(1,.03) (8193,.03)};
+\addplot[abort,solid] table[col sep=comma,x=plot_x,y=m_abort]{quantum_recovery_reversal_even.csv};
+\addplot[abort,densely dashed] table[col sep=comma,x=plot_x,y=m_abort]{quantum_recovery_reversal_odd.csv};
+\addplot[recovery,solid] table[col sep=comma,x=plot_x,y=m_recovery]{quantum_recovery_reversal_plot.csv};
+\node[anchor=south east,text=abort!75!black,font=\fontsize{7.5}{8.5}\selectfont]
+ at (axis cs:6900,.037) {$m_n^{\rm abort}>3/100$};
+\end{axis}
+% Linear-scale inset resolves the two positive abort phases without distorting
+% the shared logarithmic main axis or adding an artificial vertical offset.
+\begin{axis}[scale only axis,at={(120mm,30mm)},anchor=south west,
+ width=43mm,height=17mm,xmode=log,log basis x=2,
+ xmin=513,xmax=8193,xtick={513,2049,8193},xticklabels={512,2048,8192},
+ ymin=.026,ymax=.057,ytick={.03,.04,.05},
+ tick label style={font=\fontsize{6.5}{7.5}\selectfont,text=ink},
+ yticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2},
+ axis line style={black!45,line width=.35pt},
+ tick style={black!45,line width=.35pt},tick align=outside,
+ axis background/.style={fill=white},
+ title={Abort detail},title style={font=\fontsize{7}{8}\selectfont,yshift=-2pt},
+ axis x line*=bottom,axis y line*=left,scaled ticks=false,
+ every axis plot/.append style={line width=.8pt}]
+\addplot[draw=none,fill=abort,fill opacity=.065,forget plot]
+ coordinates {(513,.03) (8193,.03) (8193,.057) (513,.057)} \closedcycle;
+\addplot[abort!65!black,densely dotted,line width=.6pt]
+ coordinates {(513,.03) (8193,.03)};
+\addplot[abort,solid]
+ table[col sep=comma,x=plot_x,y=m_abort]{quantum_recovery_reversal_inset_even.csv};
+\addplot[abort,densely dashed]
+ table[col sep=comma,x=plot_x,y=m_abort]{quantum_recovery_reversal_inset_odd.csv};
+\end{axis}
+\node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
+ at (16mm,7mm) {Logarithmic $n+1$ scale; perfect boundary};
+\node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
+ at (108mm,7mm) {Shading: certified abort lower bound};
+\end{tikzpicture}
+\end{document}

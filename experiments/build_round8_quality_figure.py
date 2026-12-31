@@ -150,7 +150,7 @@ TEX = r'''\documentclass[border=0pt]{standalone}
  xmin=1,xmax=@@DEPTH@@,xmode=log,log basis x=2,
  xtick={1,8,64,512},xticklabels={1,8,64,512},
  ymin=1e-4,ymax=1,ytick={1e-4,1e-3,1e-2,1e-1,1},
- xlabel={Tree depth $n$},ylabel={Tail probability $\widehat P_h$},
+ xlabel={Tree depth $n$},ylabel={Tail probability $\widehat H_n(h)$},
  legend pos=north east]
 @@PANEL_A@@
 \end{axis}
@@ -274,14 +274,16 @@ def main():
     tools = {name: shutil.which(name) for name in ('pdflatex','pdfinfo','pdffonts','pdfimages','pdftoppm')}
     assert all(tools.values()), tools
     build = subprocess.run([tools['pdflatex'], '-interaction=nonstopmode', '-halt-on-error',
-                            f'{STEM}.tex'], cwd=OUT, text=True, capture_output=True)
+                            f'{STEM}.tex'], cwd=OUT, text=True, capture_output=True,
+                           encoding='utf-8', errors='replace')
     (OUT / f'{STEM}_build_stdout.txt').write_text(build.stdout+build.stderr, encoding='utf-8')
     if build.returncode:
         raise RuntimeError(build.stdout[-5000:]+build.stderr)
     checks = {}
     for name, args in [('pdfinfo',[]),('pdffonts',[]),('pdfimages',['-list'])]:
         checks[name] = subprocess.run([tools[name], *args, f'{STEM}.pdf'], cwd=OUT,
-                                     check=True, capture_output=True, text=True).stdout
+                                     check=True, capture_output=True, text=True,
+                                     encoding='utf-8', errors='replace').stdout
     image_rows = [r for r in checks['pdfimages'].splitlines() if r.strip() and r.lstrip()[0].isdigit()]
     font_rows = [r.split() for r in checks['pdffonts'].splitlines()[2:] if r.strip()]
     assert not image_rows

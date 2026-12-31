@@ -1,0 +1,12 @@
+{
+  "validation_cases": 75,
+  "max_q_abs_error": 1.942890293094024e-16,
+  "max_m_relative_error": 6.8850786554352245e-15,
+  "b100_axis_first_naive": 1.5777218104420236e-30,
+  "b100_axis_first_stable": 1.577721810442021e-30,
+  "b100_expected_first": 1.5777218104420236e-30,
+  "b100_axis_second_naive": 0.0,
+  "b100_axis_second_stable": 1.577721810442021e-28,
+  "logmean_linear_switch": -300,
+  "validation_precision_dps": 90
+}
