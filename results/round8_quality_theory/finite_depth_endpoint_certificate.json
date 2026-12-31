@@ -1,0 +1,276 @@
+{
+  "c": "21/31",
+  "body_branches": 3,
+  "root_degree": 4,
+  "grid_denominator": 1000000000000000000,
+  "rounding": "upwards after every monotone rational support/defect map",
+  "depth_convention": "total depth n includes the optional 4-input root; it has depth-(n-1) body children",
+  "s3": "571/961",
+  "s4": "457601/923521",
+  "body_endpoint": "62/63",
+  "root_endpoint": "312/313",
+  "rows": [
+    {
+      "geometry": "bulk",
+      "top_layers_L": 1,
+      "certified_total_depth_N": 1,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "232168330955777461/250000000000000000"
+      ],
+      "max_single_defect_upper": "232168330955777461/250000000000000000",
+      "endpoint": "62/63",
+      "strict_defect_gap": "873395149786019957/15750000000000000000",
+      "number_of_3input_modules": 1,
+      "number_of_4input_modules": 0,
+      "tail_probability_upper": "571/961",
+      "tail_probability_upper_display": 0.5941727367325702,
+      "log10_probability_upper_display": -0.22608727942269732,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "bulk",
+      "top_layers_L": 2,
+      "certified_total_depth_N": 2,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1",
+        "49293825207615389/50000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "923706485730663647/1000000000000000000",
+        "61381432303896577/62500000000000000"
+      ],
+      "max_single_defect_upper": "61381432303896577/62500000000000000",
+      "endpoint": "62/63",
+      "strict_defect_gap": "7969764854515649/3937500000000000000",
+      "number_of_3input_modules": 4,
+      "number_of_4input_modules": 0,
+      "tail_probability_upper": "106302733681/852891037441",
+      "tail_probability_upper_display": 0.12463811790067456,
+      "log10_probability_upper_display": -0.9043491176907893,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "bulk",
+      "top_layers_L": 3,
+      "certified_total_depth_N": 3,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1",
+        "49293825207615389/50000000000000000",
+        "984327561265472117/1000000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "184629852316978747/200000000000000000",
+        "490884402380467889/500000000000000000",
+        "984064669294590291/1000000000000000000"
+      ],
+      "max_single_defect_upper": "984064669294590291/1000000000000000000",
+      "endpoint": "62/63",
+      "strict_defect_gap": "3925834440811667/63000000000000000000",
+      "number_of_3input_modules": 13,
+      "number_of_4input_modules": 0,
+      "tail_probability_upper": "685913589335868862593975790997597611/596216567187872108348956733961803993281",
+      "tail_probability_upper_display": 0.0011504436929202818,
+      "log10_probability_upper_display": -2.939134632495065,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "bulk",
+      "top_layers_L": 4,
+      "certified_total_depth_N": 4,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1",
+        "49293825207615389/50000000000000000",
+        "984327561265472117/1000000000000000000",
+        "492075039588892773/500000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "923085254475315621/1000000000000000000",
+        "245432679685196703/250000000000000000",
+        "492019062648420079/500000000000000000",
+        "492063182520114407/500000000000000000"
+      ],
+      "max_single_defect_upper": "492063182520114407/500000000000000000",
+      "endpoint": "62/63",
+      "strict_defect_gap": "19501232792359/31500000000000000000",
+      "number_of_3input_modules": 40,
+      "number_of_4input_modules": 0,
+      "tail_probability_upper": "184265627239412702450578216454629984028784918397844379025035711801469063090031653974234041988821257499439784801/203673959694231926278508213064335912651522265833517324977930700775281458464274730787275574290324159404665088284489766401",
+      "tail_probability_upper_display": 9.047088175437045e-10,
+      "log10_probability_upper_display": -9.043491176907892,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "bulk",
+      "top_layers_L": 5,
+      "certified_total_depth_N": 6,
+      "cutoff_body_depth": 1,
+      "cutoff_quality_upper": "49293825207615389/50000000000000000",
+      "full_subtree_upper_values": [
+        "49293825207615389/50000000000000000",
+        "984327561265472117/1000000000000000000",
+        "492075039588892773/500000000000000000",
+        "492064822337931163/500000000000000000",
+        "984127290639558983/1000000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "923077033653084769/1000000000000000000",
+        "490862915597665039/500000000000000000",
+        "984034731266881579/1000000000000000000",
+        "24603086956756361/25000000000000000",
+        "492063442234319349/500000000000000000"
+      ],
+      "max_single_defect_upper": "492063442234319349/500000000000000000",
+      "endpoint": "62/63",
+      "strict_defect_gap": "3139237881013/31500000000000000000",
+      "number_of_3input_modules": 121,
+      "number_of_4input_modules": 0,
+      "tail_probability_upper": "3572474172840856444078080184029652754199890683700669501115488807763613490573390983025681544334539526643799291686788157705606557532478912698140433616927883289624030105672104635101856448332997695861234283667664829645976891629208798544346734865599350407115448553935505838225311335301855838825724126961967803886260954504954735236794882971/8119511624095140871023194138795572466296082061192014597260192925289379011716996223084402696416565654764973433724084467375492148156226969985810285489441837483331669237861636807503033588992839383993145675133744622762495044847722963183639659264595569437989314574336661024272107928642571133861209025488530293033003894985761487616670357126416892253678582879492212161",
+      "tail_probability_upper_display": 4.3998633639975635e-28,
+      "log10_probability_upper_display": -27.356560810146373,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "root4",
+      "top_layers_L": 1,
+      "certified_total_depth_N": 1,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "49293825207615389/50000000000000000"
+      ],
+      "max_single_defect_upper": "49293825207615389/50000000000000000",
+      "endpoint": "312/313",
+      "strict_defect_gap": "171032710016383243/15650000000000000000",
+      "number_of_3input_modules": 0,
+      "number_of_4input_modules": 1,
+      "tail_probability_upper": "457601/923521",
+      "tail_probability_upper_display": 0.49549604177923406,
+      "log10_probability_upper_display": -0.3049598104830509,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "root4",
+      "top_layers_L": 2,
+      "certified_total_depth_N": 2,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1",
+        "49293825207615389/50000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "984327561265472117/1000000000000000000",
+        "996410117595013941/1000000000000000000"
+      ],
+      "max_single_defect_upper": "996410117595013941/1000000000000000000",
+      "endpoint": "312/313",
+      "strict_defect_gap": "123633192760636467/313000000000000000000",
+      "number_of_3input_modules": 4,
+      "number_of_4input_modules": 1,
+      "tail_probability_upper": "48644237235159281/787662783788549761",
+      "tail_probability_upper_display": 0.06175769407459774,
+      "log10_probability_upper_display": -1.20930892817384,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "root4",
+      "top_layers_L": 3,
+      "certified_total_depth_N": 3,
+      "cutoff_body_depth": 0,
+      "cutoff_quality_upper": "1",
+      "full_subtree_upper_values": [
+        "1",
+        "49293825207615389/50000000000000000",
+        "984327561265472117/1000000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "492075039588892773/500000000000000000",
+        "249082192178770997/250000000000000000",
+        "199358811013502357/200000000000000000"
+      ],
+      "max_single_defect_upper": "199358811013502357/200000000000000000",
+      "endpoint": "312/313",
+      "strict_defect_gap": "692152773762259/62600000000000000000",
+      "number_of_3input_modules": 16,
+      "number_of_4input_modules": 1,
+      "tail_probability_upper": "58433876291547502713299443760834932683921425446721/488675963633769261467693849486036510107332864779998081",
+      "tail_probability_upper_display": 0.00011957591664021331,
+      "log10_probability_upper_display": -3.922356281246208,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "root4",
+      "top_layers_L": 4,
+      "certified_total_depth_N": 5,
+      "cutoff_body_depth": 1,
+      "cutoff_quality_upper": "49293825207615389/50000000000000000",
+      "full_subtree_upper_values": [
+        "49293825207615389/50000000000000000",
+        "984327561265472117/1000000000000000000",
+        "492075039588892773/500000000000000000",
+        "492064822337931163/500000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "984127290639558983/1000000000000000000",
+        "996318380205532333/1000000000000000000",
+        "996786515824298281/1000000000000000000",
+        "996804482669058751/1000000000000000000"
+      ],
+      "max_single_defect_upper": "996804482669058751/1000000000000000000",
+      "endpoint": "312/313",
+      "strict_defect_gap": "196924584610937/313000000000000000000",
+      "number_of_3input_modules": 52,
+      "number_of_4input_modules": 1,
+      "tail_probability_upper": "101289538792140665921775396842635783668224186752728313501519458024213088868290104158994873837666019843822484362257724707968080855794511491669941358641/116697871300552201595671943318274090049709578642637923936408552815177760808304673229202377591907242224121911531757139347127013884961410724126180026771297673165441",
+      "tail_probability_upper_display": 8.679638939708866e-13,
+      "log10_probability_upper_display": -12.061498340463311,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    },
+    {
+      "geometry": "root4",
+      "top_layers_L": 5,
+      "certified_total_depth_N": 6,
+      "cutoff_body_depth": 1,
+      "cutoff_quality_upper": "49293825207615389/50000000000000000",
+      "full_subtree_upper_values": [
+        "49293825207615389/50000000000000000",
+        "984327561265472117/1000000000000000000",
+        "492075039588892773/500000000000000000",
+        "492064822337931163/500000000000000000",
+        "984127290639558983/1000000000000000000"
+      ],
+      "single_defect_bounds_by_depth_0_to_Lminus1": [
+        "196825403887892517/200000000000000000",
+        "996318256646189899/1000000000000000000",
+        "249196606602487431/250000000000000000",
+        "124600550505541377/125000000000000000",
+        "249201273504562017/250000000000000000"
+      ],
+      "max_single_defect_upper": "249201273504562017/250000000000000000",
+      "endpoint": "312/313",
+      "strict_defect_gap": "1393072088679/78250000000000000000",
+      "number_of_3input_modules": 160,
+      "number_of_4input_modules": 1,
+      "tail_probability_upper": "527550797855233453570358752123847308427348583885174399891464594285385869696613176378515497878113675604753210157762441039573999271221610973531718590587001200501616994132653400100921404964562509956158986169353445796374865947762180328689428751551365323713612656071182280837043993667941926314541737919408476602769509451647723912714470084994150001495848862252697615038208184981268989014115259285137486908488003951459431526534170070948467546728315756801/1589237493015552077265398542902761450727834598523293354380298140750246852698208690625546418346684361617402069020495166809635844065903262894052343611732808415031454798406855943816121520407365591182300233538484776135351471891310193022795999488496098640803654391386985120549904082437187453858529413035285917243303375439610088108780954274007891723239776206347696099995058585985389173427953120583461810578278233826879697222423792789202355181167531928862819361987278083194030153538167861121",
+      "tail_probability_upper_display": 3.319521469722027e-37,
+      "log10_probability_upper_display": -36.47892451811462,
+      "claim": "For every total depth n>=N, P(present,C>=endpoint)<=the exact rational upper bound."
+    }
+  ],
+  "scope": "Declared available-input/all-success-abort instrument with independent subtrees and complete public herald records.",
+  "not_claimed": "N is a sufficient depth, not the optimal first depth; these upper bounds are not actual tail estimates."
+}

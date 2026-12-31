@@ -1,0 +1,10 @@
+protocol,b,degree_k,depth,window,mean_floor,grid_step,first_positive_c,previous_grid_c,positive_grid_count,scope
+sequential_recovery,2,3,8192,128,1e-06,0.002,0.75,0.748,126,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,3,4,8192,128,1e-06,0.002,0.642,0.64,180,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,4,5,8192,128,1e-06,0.002,0.588,0.586,207,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,5,6,8192,128,1e-06,0.002,0.556,0.554,223,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,6,7,8192,128,1e-06,0.002,0.536,0.534,233,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,7,8,8192,128,1e-06,0.002,0.524,0.522,239,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,8,9,8192,128,1e-06,0.002,0.516,0.514,243,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,9,10,8192,128,1e-06,0.002,0.51,0.508,246,finite-window positivity onset; not an asymptotic threshold
+sequential_recovery,10,11,8192,128,1e-06,0.002,0.506,0.504,248,finite-window positivity onset; not an asymptotic threshold

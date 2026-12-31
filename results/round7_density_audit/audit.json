@@ -1,0 +1,87 @@
+{
+  "physical_model": "rank-two Phi+/Psi+; bilateral CNOT; Bell measurement with Pauli feed-forward",
+  "pair_grid_cases": 49,
+  "direct_six_qubit_cases": 64,
+  "assertion_count": 2074,
+  "checks": {
+    "S14_swapped_density_operator": {
+      "count": 196,
+      "max_absolute_error": 1.6653345369377348e-16
+    },
+    "S15_S17_density_operator": {
+      "count": 49,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    "S18_success_probability": {
+      "count": 49,
+      "max_absolute_error": 4.440892098500626e-16
+    },
+    "accepted_records_same_state": {
+      "count": 98,
+      "max_absolute_error": 0.0
+    },
+    "bell_outcome_probability": {
+      "count": 196,
+      "max_absolute_error": 1.942890293094024e-16
+    },
+    "hermiticity": {
+      "count": 295,
+      "max_absolute_error": 2.7755575615628914e-17
+    },
+    "normalized_trace": {
+      "count": 295,
+      "max_absolute_error": 2.220446049250313e-16
+    },
+    "positive_semidefinite": {
+      "count": 295,
+      "max_absolute_error": 1.4502357856618556e-16
+    },
+    "purification_branch_completeness": {
+      "count": 181,
+      "max_absolute_error": 6.661338147750939e-16
+    },
+    "swapping_branch_completeness": {
+      "count": 49,
+      "max_absolute_error": 7.771561172376096e-16
+    },
+    "three_input_all_success_probability": {
+      "count": 64,
+      "max_absolute_error": 6.661338147750939e-16
+    },
+    "three_input_branch_completeness": {
+      "count": 64,
+      "max_absolute_error": 9.992007221626409e-16
+    },
+    "three_input_density_operator": {
+      "count": 64,
+      "max_absolute_error": 1.6653345369377348e-16
+    },
+    "three_input_sequential_density": {
+      "count": 64,
+      "max_absolute_error": 5.551115123125783e-17
+    },
+    "three_input_sequential_probability": {
+      "count": 64,
+      "max_absolute_error": 1.1102230246251565e-16
+    },
+    "unequal_spectra_presence": {
+      "count": 1,
+      "max_absolute_error": 3.3306690738754696e-16
+    },
+    "unequal_spectra_unconditional_quality": {
+      "count": 1,
+      "max_absolute_error": 2.7755575615628914e-16
+    },
+    "wootters_concurrence": {
+      "count": 49,
+      "max_absolute_error": 1.15742888606718e-08
+    }
+  },
+  "all_passed": true,
+  "scope": [
+    "verifies SI S14-S18 on tested cases, not all original results",
+    "three-input check is all-success, no refill or retry",
+    "absence mixture verifies moments, not the quality-tail distribution",
+    "standard instruments are not claimed as novel"
+  ]
+}

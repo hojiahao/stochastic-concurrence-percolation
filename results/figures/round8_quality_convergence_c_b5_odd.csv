@@ -1,0 +1,4 @@
+b,c,population,depth,geometry,metric,replicates,mean,between_run_se,t95_low,t95_high,reference,mean_minus_reference,all_runs_zero,uncertainty_scope,plot_x,plot_y,error_minus,error_plus,interval_displayed,zero_is_certified
+5,11/20,131072,127,bulk,tail_ge_9/10,8,0.0,0.0,,,,,True,approximate between-run t interval; no population-bias or simultaneous-coverage guarantee,123,nan,0,0,False,False
+5,11/20,131072,255,bulk,tail_ge_9/10,8,0.0,0.0,,,,,True,approximate between-run t interval; no population-bias or simultaneous-coverage guarantee,251,nan,0,0,False,False
+5,11/20,131072,511,bulk,tail_ge_9/10,8,0.0,0.0,,,,,True,approximate between-run t interval; no population-bias or simultaneous-coverage guarantee,507,nan,0,0,False,False

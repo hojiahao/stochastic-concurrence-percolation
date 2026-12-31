@@ -1,0 +1,35 @@
+[
+  {
+    "name": "tan_ho_chuang_2024_v3",
+    "url": "https://arxiv.org/pdf/2306.13262v3",
+    "utc": "2026-12-31T07:38:27.019486+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2306.13262v3",
+    "sha256": "90daf0e16dbc6578524bb52707d5dad9a5841e531938edf1805f67cd82ae313f",
+    "bytes": 4183992,
+    "pages": 20,
+    "saved": true
+  },
+  {
+    "name": "damore_clementi_natale_2020_v1",
+    "url": "https://arxiv.org/pdf/2005.07423v1",
+    "utc": "2026-12-31T07:38:27.021488+00:00",
+    "status": 200,
+    "final_url": "https://arxiv.org/pdf/2005.07423v1",
+    "sha256": "c9fba51c4cdeee68dce5286e0a4354c6841baab7c87e32942d152d3cd6ca43b6",
+    "bytes": 435084,
+    "pages": 44,
+    "saved": true
+  },
+  {
+    "name": "perron_vasudevan_vojnovic_2008_tr",
+    "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2008-114-1.pdf",
+    "utc": "2026-12-31T07:38:27.022487+00:00",
+    "status": 200,
+    "final_url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/tr-2008-114-1.pdf",
+    "sha256": "235c251c54f88aa5df1d97cc759c55a9e8ac8a9860f60ed99b73888c6d4ce1eb",
+    "bytes": 248172,
+    "pages": 12,
+    "saved": true
+  }
+]

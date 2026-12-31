@@ -1,0 +1,85 @@
+{
+  "model": "available-input/all-success-abort; independent child modules",
+  "global_b3_forbidden": "0 <= c <= 16/25",
+  "eventual_q_strip": [
+    "12/25",
+    "18/25"
+  ],
+  "V": "m^2/q",
+  "contraction_factor": "199/200",
+  "upper_strip_certificates": [
+    {
+      "interval": [
+        "0",
+        "1/2"
+      ],
+      "coefficients": [
+        "18/25",
+        "11/50",
+        "219/5000",
+        "221/20000"
+      ]
+    },
+    {
+      "interval": [
+        "1/2",
+        "5/8"
+      ],
+      "coefficients": [
+        "221/20000",
+        "229/80000",
+        "233/64000",
+        "541/51200"
+      ]
+    },
+    {
+      "interval": [
+        "5/8",
+        "3/4"
+      ],
+      "coefficients": [
+        "541/51200",
+        "2239/128000",
+        "9781/320000",
+        "1503/32000"
+      ]
+    },
+    {
+      "interval": [
+        "3/4",
+        "1"
+      ],
+      "coefficients": [
+        "1503/32000",
+        "3191/40000",
+        "1259/10000",
+        "407/2500"
+      ]
+    }
+  ],
+  "low_q_growth_factor": "777/625",
+  "f_strip_endpoints": [
+    "9324/15625",
+    "7506/15625"
+  ],
+  "V_contraction_certificates": {
+    "0": [
+      "13907703/1953125000",
+      "257466243/7812500000",
+      "10948536/244140625",
+      "372114003/7812500000",
+      "88649823/1953125000"
+    ],
+    "1": [
+      "149852574628887/762939453125000",
+      "718629488038947/3051757812500000",
+      "24589303353144/95367431640625",
+      "820162571372787/3051757812500000",
+      "207899599715967/762939453125000"
+    ]
+  },
+  "general_information_bound": "b*c^2 <= 1 => m_n -> 0, including equality",
+  "exact_ternary_enumerations": 12,
+  "maximum_numerical_information_inequality_excess": -0.00014505737549932226,
+  "scope": "Global extinction certificate, not the exact global threshold; novelty unassessed."
+}

@@ -1,0 +1,165 @@
+{
+  "source_sha256": {
+    "wang_mixed_state_commphys_2026.pdf": "f3e666374678272e2d98be153ed970bf58a34f984e60dce2de467d046050cca3",
+    "commphys_supporting_information.pdf": "db1de34ef99c84c609eadb4cdcc4030c1b685b820de39142c893cb8ccd6517b9"
+  },
+  "rows": [
+    {
+      "b": 2,
+      "y": "1/5",
+      "joint_p": "13/25",
+      "conditional_quality": "5/13",
+      "same_instrument_exact_mean": "1/5",
+      "same_instrument_exact_mean_float": 0.2,
+      "paper_fractional_count_map": 0.20777215435914545,
+      "binomial_count_deterministic_concentration_mean": "637/3125",
+      "binomial_count_deterministic_concentration_mean_float": 0.20384,
+      "binomial_count_then_actual_purification_mean": "481/3125",
+      "paper_minus_same_instrument_exact": 0.007772154359145439
+    },
+    {
+      "b": 2,
+      "y": "3/5",
+      "joint_p": "17/25",
+      "conditional_quality": "15/17",
+      "same_instrument_exact_mean": "3/5",
+      "same_instrument_exact_mean_float": 0.6,
+      "paper_fractional_count_map": 0.7364512256081364,
+      "binomial_count_deterministic_concentration_mean": "2091/3125",
+      "binomial_count_deterministic_concentration_mean_float": 0.66912,
+      "binomial_count_then_actual_purification_mean": "1683/3125",
+      "paper_minus_same_instrument_exact": 0.13645122560813638
+    },
+    {
+      "b": 2,
+      "y": "4/5",
+      "joint_p": "41/50",
+      "conditional_quality": "40/41",
+      "same_instrument_exact_mean": "4/5",
+      "same_instrument_exact_mean_float": 0.8,
+      "paper_fractional_count_map": 0.9469842721964695,
+      "binomial_count_deterministic_concentration_mean": "2788/3125",
+      "binomial_count_deterministic_concentration_mean_float": 0.89216,
+      "binomial_count_then_actual_purification_mean": "2419/3125",
+      "paper_minus_same_instrument_exact": 0.14698427219646948
+    },
+    {
+      "b": 3,
+      "y": "1/5",
+      "joint_p": "7/25",
+      "conditional_quality": "19/35",
+      "same_instrument_exact_mean": "19/125",
+      "same_instrument_exact_mean_float": 0.152,
+      "paper_fractional_count_map": 0.1686680033122482,
+      "binomial_count_deterministic_concentration_mean": "33341/203125",
+      "binomial_count_deterministic_concentration_mean_float": 0.1641403076923077,
+      "binomial_count_then_actual_purification_mean": "242767/1953125",
+      "paper_minus_same_instrument_exact": 0.016668003312248214
+    },
+    {
+      "b": 3,
+      "y": "3/5",
+      "joint_p": "13/25",
+      "conditional_quality": "63/65",
+      "same_instrument_exact_mean": "63/125",
+      "same_instrument_exact_mean_float": 0.504,
+      "paper_fractional_count_map": 0.7936842392412194,
+      "binomial_count_deterministic_concentration_mean": "184743/265625",
+      "binomial_count_deterministic_concentration_mean_float": 0.6955030588235294,
+      "binomial_count_then_actual_purification_mean": "1015911/1953125",
+      "paper_minus_same_instrument_exact": 0.28968423924121944
+    },
+    {
+      "b": 3,
+      "y": "4/5",
+      "joint_p": "73/100",
+      "conditional_quality": "364/365",
+      "same_instrument_exact_mean": "91/125",
+      "same_instrument_exact_mean_float": 0.728,
+      "paper_fractional_count_map": 0.9838667669765255,
+      "binomial_count_deterministic_concentration_mean": "600133/640625",
+      "binomial_count_deterministic_concentration_mean_float": 0.936792975609756,
+      "binomial_count_then_actual_purification_mean": "94530547/125000000",
+      "paper_minus_same_instrument_exact": 0.25586676697652555
+    },
+    {
+      "b": 4,
+      "y": "1/5",
+      "joint_p": "97/625",
+      "conditional_quality": "65/97",
+      "same_instrument_exact_mean": "13/125",
+      "same_instrument_exact_mean_float": 0.104,
+      "paper_fractional_count_map": 0.12519603873007748,
+      "binomial_count_deterministic_concentration_mean": "8454598829863/69427490234375",
+      "binomial_count_deterministic_concentration_mean_float": 0.12177595360745089,
+      "binomial_count_then_actual_purification_mean": "1859056555597/19073486328125",
+      "paper_minus_same_instrument_exact": 0.021196038730077485
+    },
+    {
+      "b": 4,
+      "y": "3/5",
+      "joint_p": "257/625",
+      "conditional_quality": "255/257",
+      "same_instrument_exact_mean": "51/125",
+      "same_instrument_exact_mean_float": 0.408,
+      "paper_fractional_count_map": 0.8144438863315872,
+      "binomial_count_deterministic_concentration_mean": "117836136505839/168609619140625",
+      "binomial_count_deterministic_concentration_mean_float": 0.698869596565309,
+      "binomial_count_then_actual_purification_mean": "9664078813299/19073486328125",
+      "paper_minus_same_instrument_exact": 0.4064438863315872
+    },
+    {
+      "b": 4,
+      "y": "4/5",
+      "joint_p": "3281/5000",
+      "conditional_quality": "3280/3281",
+      "same_instrument_exact_mean": "82/125",
+      "same_instrument_exact_mean_float": 0.656,
+      "paper_fractional_count_map": 0.9937629706608553,
+      "binomial_count_deterministic_concentration_mean": "2183295270125141/2283477783203125",
+      "binomial_count_deterministic_concentration_mean_float": 0.9561272223382642,
+      "binomial_count_then_actual_purification_mean": "28677584408717639/39062500000000000",
+      "paper_minus_same_instrument_exact": 0.33776297066085526
+    }
+  ],
+  "fixed_protocol_quality_mean_collapse": {
+    "threshold_c": "17/20",
+    "original": {
+      "q": "5/8",
+      "m": "1/2",
+      "tail": "99/200",
+      "distribution": {
+        "None": "3/8",
+        "5/13": "13/100",
+        "25/29": "29/100",
+        "40/41": "41/200"
+      }
+    },
+    "collapsed": {
+      "q": "5/8",
+      "m": "1/2",
+      "tail": "0",
+      "distribution": {
+        "None": "3/8",
+        "4/5": "5/8"
+      }
+    }
+  },
+  "root_convention_example": {
+    "degree": 3,
+    "y": "3/5",
+    "fixed_point_implied_c": 0.8147179054587632,
+    "cavity_value": 0.7364512256081364,
+    "s46_root_count": "39/25",
+    "s48_root_count": "59/25",
+    "s46_root": 0.7936842392412194,
+    "s48_root": 0.9268869898173862
+  },
+  "checks": {
+    "single_module_hidden_Bell_patterns": 84,
+    "fraction_exact_single_layer_cases": 9,
+    "three_way_strict_inequality_cases": 9,
+    "same_protocol_mean_preservation_and_tail_difference": true,
+    "root_convention_formula_and_difference": true
+  }
+}

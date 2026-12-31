@@ -1,0 +1,8 @@
+{
+  "moderate_q_stable_vs_naive_max_abs": 4.773959005888173e-15,
+  "derivative_central_difference_max_abs": 1.921689474215782e-09,
+  "finite_difference_h": 1e-07,
+  "b64_q1": 1.084202172485506e-19,
+  "b64_q2_stable": 6.938893903907239e-18,
+  "b64_q2_naive": 0.0
+}

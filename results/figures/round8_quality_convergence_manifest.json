@@ -1,0 +1,32 @@
+{
+  "figure_mm": [
+    179.9999222222222,
+    89.9999611111111
+  ],
+  "vector_only": true,
+  "all_fonts_embedded": true,
+  "type3_fonts": false,
+  "preview_dpi": 600,
+  "palette": [
+    "#0072B2",
+    "#D55E00"
+  ],
+  "replicates": 8,
+  "population_sizes": [
+    8192,
+    32768,
+    131072
+  ],
+  "new_simulations": false,
+  "zero_rows_off_axis": 6,
+  "interval_omissions": [],
+  "interval_scope": "approximate between-run t; excludes population bias; not simultaneous",
+  "source_sha256": {
+    "results\\round8_quality_convergence\\main\\summary.csv": "51278b9d9e70de59d4e4b1524660173559367e98ad3d96d1b472bdf42abeccda",
+    "results\\round8_quality_convergence\\main\\runs.csv": "7f63b8e7da5eafba843fd50081fc756995f3a089e99949ead5e376853ca7020a",
+    "results\\round8_quality_convergence\\main\\audit.json": "3f199d1795f78efba5bb614e7be74492aa077988bf50d5147d09a518f6c26d96",
+    "results\\round8_quality_convergence\\main\\population_comparisons.csv": "8db344c6d10d42354e5b2ca5d7fc70ea7a30e5df17070d9c4e399b7e2d462a5e",
+    "experiments\\round8_quality_convergence.py": "9a602bf895abd888d67ae53f67fa35637f7a94d179c3581eb79d65775ccd36ea",
+    "experiments\\build_round8_quality_figure.py": "f6ae7c2899adbab1185d1daa221d2919368f9c7a508880c7774a0228e3f86a82"
+  }
+}

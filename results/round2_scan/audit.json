@@ -1,0 +1,30 @@
+{
+  "depth": 8192,
+  "last_window": 128,
+  "c_grid": {
+    "start": 0.1,
+    "stop": 1.0,
+    "step": 0.002,
+    "size": 451
+  },
+  "branches": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "mean_floor": 1e-06,
+  "checkpoint_rows": 81180,
+  "summary_rows": 16236,
+  "max_physical_region_violation": 2.220446049250313e-16,
+  "seconds": 25.225503800000297,
+  "budget": "same physical input branches; no fresh generation/retries",
+  "fixed_binary_cap": "uses fixed two labelled branches, ignores others",
+  "uncertainty": "deterministic numerical iteration, no sampling error; finite-depth and discretization error are not bounded",
+  "scope": "independent subtrees and ideal operations; no theorem of general global convergence"
+}

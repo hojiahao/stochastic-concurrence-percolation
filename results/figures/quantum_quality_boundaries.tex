@@ -1,0 +1,69 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{blue}{HTML}{0072B2}
+\definecolor{red}{HTML}{D55E00}
+\definecolor{ink}{HTML}{263238}
+\definecolor{muted}{HTML}{697780}
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{9}{10}\selectfont,text=ink]
+\path[use as bounding box] (0,0) rectangle (180mm,79mm);
+\pgfplotsset{base/.style={
+ scale only axis,width=66mm,height=48mm,
+ tick label style={font=\fontsize{8}{9}\selectfont,text=ink},
+ label style={font=\fontsize{9}{10}\selectfont,text=ink},
+ axis line style={black!55,line width=.45pt},
+ tick style={black!55,line width=.4pt},tick align=outside,
+ axis x line*=bottom,axis y line*=left,
+ ymajorgrids=true,grid style={black!8,line width=.3pt},
+ scaled ticks=false,legend style={draw=none,fill=white,
+ font=\fontsize{8}{9}\selectfont,cells={anchor=west}},
+ every axis plot/.append style={line width=.9pt},clip=true}}
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (3mm,73mm) {a};
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (94mm,73mm) {b};
+
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (15mm,73mm) {Exact quality-dependent boundary};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,73mm) {Certified endpoint bounds};
+\begin{axis}[base,at={(16mm,17mm)},anchor=south west,
+ xmode=log,x dir=reverse,xmin=.00001,xmax=.1,ymin=.63,ymax=1.0,
+ xtick={.1,.01,.001,.0001,.00001},
+ xticklabels={$10^{-1}$,$10^{-2}$,$10^{-3}$,$10^{-4}$,$10^{-5}$},
+ ytick={.65,.70,.80,.90,1.0},yticklabels={0.65,0.70,0.80,0.90,1.00},
+ xlabel={Target infidelity $1-F_{\min}$},ylabel={Critical edge concurrence $c$},
+ legend style={at={(.02,.98)},anchor=north west}]
+\addplot[black!40,dotted,line width=.6pt,forget plot]
+ coordinates {(.1,.653333333333333333) (.00001,.653333333333333333)};
+\addplot[blue]
+ table[col sep=comma,x=infidelity,y=bulk]{quantum_quality_boundaries_curves.csv};
+\addlegendentry{Bulk, $b=3$}
+\addplot[red,dashed]
+ table[col sep=comma,x=infidelity,y=root4]{quantum_quality_boundaries_curves.csv};
+\addlegendentry{Root, $r=4$}
+\node[anchor=south east,text=muted,font=\fontsize{8}{9}\selectfont]
+ at (axis cs:.000013,.658) {$49/75$};
+\end{axis}
+\begin{axis}[base,at={(108mm,17mm)},anchor=south west,
+ xmin=.8,xmax=5.2,ymode=log,ymin=1e-39,ymax=2,
+ xtick={1,2,3,4,5},ytick={1,1e-10,1e-20,1e-30},
+ yticklabels={$1$,$10^{-10}$,$10^{-20}$,$10^{-30}$},
+ xlabel={Certified top layers $L$},ylabel={Endpoint probability upper bound},
+ legend style={at={(.02,.04)},anchor=south west}]
+\addplot[blue,mark=*,mark size=1.6pt]
+ table[col sep=comma,x=L,y=bulk]{quantum_quality_boundaries_endpoint.csv};
+\addlegendentry{Bulk: $h=62/63$}
+\addplot[red,dashed,mark=square*,mark size=1.6pt]
+ table[col sep=comma,x=L,y=root4]{quantum_quality_boundaries_endpoint.csv};
+\addlegendentry{Root: $h=312/313$}
+\node[anchor=north east,text=muted,font=\fontsize{8}{9}\selectfont]
+ at (rel axis cs:.98,.98) {$c=21/31$};
+\end{axis}
+\node[anchor=west,text=muted,font=\fontsize{8}{9}\selectfont]
+ at (16mm,5mm) {$h=2F_{\min}-1$; equality excluded};
+\node[anchor=west,text=muted,font=\fontsize{8}{9}\selectfont]
+ at (108mm,5mm) {Bounds apply for every total depth $n\geq N(L)$};
+\end{tikzpicture}
+\end{document}

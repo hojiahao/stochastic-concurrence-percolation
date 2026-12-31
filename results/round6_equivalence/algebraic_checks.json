@@ -1,0 +1,163 @@
+{
+  "scope": "Exact transformations only; no originality or global-dynamics claim.",
+  "yager_bsc_polynomial_mapping": [
+    {
+      "b": 2,
+      "q_identity": true,
+      "m_identity": true
+    },
+    {
+      "b": 3,
+      "q_identity": true,
+      "m_identity": true
+    },
+    {
+      "b": 4,
+      "q_identity": true,
+      "m_identity": true
+    },
+    {
+      "b": 5,
+      "q_identity": true,
+      "m_identity": true
+    },
+    {
+      "b": 6,
+      "q_identity": true,
+      "m_identity": true
+    },
+    {
+      "b": 7,
+      "q_identity": true,
+      "m_identity": true
+    },
+    {
+      "b": 8,
+      "q_identity": true,
+      "m_identity": true
+    }
+  ],
+  "truth_table_mapping": [
+    {
+      "b": 2,
+      "rows": 9,
+      "differences": 0
+    },
+    {
+      "b": 3,
+      "rows": 27,
+      "differences": 0
+    },
+    {
+      "b": 4,
+      "rows": 81,
+      "differences": 0
+    },
+    {
+      "b": 5,
+      "rows": 243,
+      "differences": 0
+    },
+    {
+      "b": 6,
+      "rows": 729,
+      "differences": 0
+    },
+    {
+      "b": 7,
+      "rows": 2187,
+      "differences": 0
+    },
+    {
+      "b": 8,
+      "rows": 6561,
+      "differences": 0
+    }
+  ],
+  "b3_local_calculation": {
+    "zero_bias_map": "q*(7*q**2 - 18*q + 12)/4",
+    "physical_nonzero_q_fixed": "4/7",
+    "q_direction_eigenvalue": "-3/7",
+    "bias_direction_eigenvalue": "75*c/49",
+    "local_c_crossing": "49/75",
+    "equivalent_bsc_flip_probability": "13/75",
+    "equivalent_bsc_correct_probability": "62/75",
+    "warning": "This local calculation does not prove all-initial-state extinction, persistence, or continuous onset."
+  },
+  "original_scalar_zero_stability": {
+    "rows": [
+      {
+        "b": 2,
+        "A_derivative_at_zero": "1",
+        "A_of_c_x_derivative": "c"
+      },
+      {
+        "b": 3,
+        "A_derivative_at_zero": "3/4",
+        "A_of_c_x_derivative": "3*c/4"
+      },
+      {
+        "b": 4,
+        "A_derivative_at_zero": "1/2",
+        "A_of_c_x_derivative": "c/2"
+      },
+      {
+        "b": 5,
+        "A_derivative_at_zero": "5/16",
+        "A_of_c_x_derivative": "5*c/16"
+      },
+      {
+        "b": 6,
+        "A_derivative_at_zero": "3/16",
+        "A_of_c_x_derivative": "3*c/16"
+      },
+      {
+        "b": 7,
+        "A_derivative_at_zero": "7/64",
+        "A_of_c_x_derivative": "7*c/64"
+      },
+      {
+        "b": 8,
+        "A_derivative_at_zero": "1/16",
+        "A_of_c_x_derivative": "c/16"
+      }
+    ],
+    "conclusion": "For b>=2 and 0<=c<1 the zero of A_b(c*x) is locally attracting; this alone is not a global discontinuity theorem.",
+    "comparison": "The exact kernel preserves a nonzero presence background; for b=3 its zero-quality background has bias multiplier 75*c/49."
+  },
+  "bsc_vs_reliability_discount": {
+    "bsc": {
+      "q": "q",
+      "m": "c*m"
+    },
+    "discount": {
+      "q": "c*q",
+      "m": "c*m"
+    },
+    "q_difference": "-q*(c - 1)"
+  },
+  "input_bsc_vs_output_bsc_counterexample": {
+    "b": 3,
+    "q": "1",
+    "m": "1",
+    "c": "3/5",
+    "input_bsc_Q_M": [
+      "13/25",
+      "63/125"
+    ],
+    "output_bsc_Q_M": [
+      "1",
+      "3/5"
+    ]
+  },
+  "simultaneous_vs_sequential_counterexample": {
+    "labels": [
+      1,
+      -1,
+      1
+    ],
+    "simultaneous": 0,
+    "sequential": 1,
+    "warning": "Known non-associativity, not a proposed new result."
+  }
+}

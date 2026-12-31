@@ -1,0 +1,13 @@
+{
+  "method": "Original LaTeX/TikZ schematic",
+  "width_mm": 180,
+  "height_mm": 83,
+  "raster_preview_dpi": 600,
+  "palette": [
+    "#0072B2",
+    "#D55E00",
+    "#555555"
+  ],
+  "pdf_sha256": "5909064872c124ef930f2a2fce3af73b511c32f48a464d51a75035b131c6302e",
+  "tex_sha256": "82fcdd2efdc29c72924b12b3eb4a4a6d073e25e966eca4e624385af3e95f76f3"
+}

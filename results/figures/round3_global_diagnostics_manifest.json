@@ -1,0 +1,13 @@
+{
+  "script_sha256": "8e2b1bc832fe79fe1e508d8d209f9201e2b677377481ae5a702c0f75c381de9f",
+  "orbit_script_sha256": "5a4f524a520b2c49402f5cea06859c1b423c8d52572399a8217f73a69875b87b",
+  "burn_in": 32768,
+  "measure": 8192,
+  "terminal_points_per_branch": 64,
+  "fixed_branch_parameter_samples": 601,
+  "fixed_branch_residual": 5.551115123125783e-16,
+  "global_boundary_omitted": true,
+  "width_mm": 180,
+  "preview_dpi": 600,
+  "pdf_sha256": "ebd157941ff0c3d6d50ae24de00a49408df6e513dffc941d279aa760fc5b170a"
+}

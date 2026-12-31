@@ -1,0 +1,18 @@
+{
+  "seed": 2026123111,
+  "populations": [
+    25000,
+    100000
+  ],
+  "replicates": 8,
+  "c_values": [
+    0.74,
+    0.76,
+    0.8,
+    0.9
+  ],
+  "max_depth": 64,
+  "elapsed_seconds": 22.84349659999998,
+  "scope": "finite-depth distribution pilot; binary cavity only",
+  "uncertainty": "between independent population runs; particle count is not independent-tree count; no bias guarantee"
+}

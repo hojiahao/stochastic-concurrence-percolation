@@ -1,0 +1,80 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{five}{HTML}{0072B2}
+\definecolor{six}{HTML}{D55E00}
+\definecolor{ink}{HTML}{263238}
+\definecolor{muted}{HTML}{697780}
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{9}{10}\selectfont,text=ink]
+\path[use as bounding box] (0,0) rectangle (180mm,79mm);
+\pgfplotsset{base/.style={
+  scale only axis,width=66mm,height=48mm,
+  tick label style={font=\fontsize{8}{9}\selectfont,text=ink},
+  label style={font=\fontsize{9}{10}\selectfont,text=ink},
+  axis line style={black!55,line width=.45pt},
+  tick style={black!55,line width=.4pt},tick align=outside,
+  axis x line*=bottom,axis y line*=left,
+  ymajorgrids=true,grid style={black!8,line width=.3pt},
+  scaled ticks=false,legend style={draw=none,fill=none,
+    font=\fontsize{8}{9}\selectfont,cells={anchor=west}},
+  every axis plot/.append style={line width=.9pt},clip=false}}
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (3mm,73mm) {a};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (15mm,73mm) {Local quality response};
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (94mm,73mm) {b};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,73mm) {Matched local rules};
+\begin{axis}[base,at={(16mm,17mm)},anchor=south west,
+  xmin=.5395,xmax=.5555,ymin=.91,ymax=1.11,
+  xtick={.540,.545,.550,.555},
+  xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=3,
+    /pgf/number format/fixed zerofill},
+  ytick={.92,.96,1,1.04,1.08},
+  xlabel={Edge concurrence $c$},ylabel={Two-step quality multiplier},
+  legend pos=north west]
+\addplot[fill=five!22,draw=none,forget plot]
+  table[col sep=comma,x=c,y=five]{round7_mechanism_band_polygons.csv} \closedcycle;
+\addplot[five,densely dashed]
+  table[col sep=comma,x=c,y=five_high]{round7_mechanism_multipliers.csv};
+\addlegendentry{$b=5$: fixed background}
+\addplot[fill=six!22,draw=none,forget plot]
+  table[col sep=comma,x=c,y=six]{round7_mechanism_band_polygons.csv} \closedcycle;
+\addplot[six]
+  table[col sep=comma,x=c,y=six_high]{round7_mechanism_multipliers.csv};
+\addlegendentry{$b=6$: periodic background}
+\addplot[black!45,line width=.55pt,forget plot]
+  coordinates {(.5395,1) (.5555,1)};
+\node[anchor=south east,text=muted,font=\fontsize{8}{9}\selectfont]
+  at (axis cs:.5554,1.002) {Unity};
+\end{axis}
+\begin{axis}[base,at={(108mm,17mm)},anchor=south west,
+  xmin=.55,xmax=2.45,ymin=0,ymax=.215,
+  xtick={1,2},xticklabels={$b=5$ background,$b=6$ background},
+  ytick={0,.05,.10,.15,.20},yticklabels={0,0.05,0.10,0.15,0.20},
+  xlabel={Input background at depth 128},
+  ylabel={Output mean concurrence $M$},
+  legend style={at={(.02,.99)},anchor=north west}]
+\addplot[ybar,area legend,bar width=10pt,bar shift=-5.5pt,
+  draw=five,line width=.5pt,fill=five!82]
+  table[col sep=comma,x=x,y=five]{round7_mechanism_cross_bars.csv};
+\addlegendentry{Five inputs}
+\addplot[ybar,area legend,bar width=10pt,bar shift=5.5pt,
+  draw=six,line width=.5pt,fill=six!82]
+  table[col sep=comma,x=x,y=six]{round7_mechanism_cross_bars.csv};
+\addlegendentry{Six inputs}
+\node[anchor=south,font=\fontsize{8}{9}\selectfont]
+  at (axis cs:1,.022) {$\Delta M=-0.00090$};
+\node[anchor=south,font=\fontsize{8}{9}\selectfont]
+  at (axis cs:2,.177) {$\Delta M=-0.01811$};
+\node[anchor=north east,text=muted,font=\fontsize{8}{9}\selectfont]
+  at (rel axis cs:.99,.99) {$c=0.55$};
+\end{axis}
+\node[anchor=west,text=muted,font=\fontsize{8}{9}\selectfont]
+  at (16mm,5mm) {Certified zero-quality backgrounds};
+\node[anchor=west,text=muted,font=\fontsize{8}{9}\selectfont]
+  at (108mm,5mm) {Perfect-boundary trajectories};
+\end{tikzpicture}
+\end{document}

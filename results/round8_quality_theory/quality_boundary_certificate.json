@@ -1,0 +1,461 @@
+{
+  "scope": "b=3; perfect boundary; declared available-input/all-success-abort protocol; full public herald records",
+  "proof_dependencies": [
+    "../round3_theory/GLOBAL_BOUNDARY_ZH.md",
+    "../round4_positive/notes.md",
+    "../round3_theory/QUALITY_GATE_REVIEW_ZH.md"
+  ],
+  "warning": "This checks algebra and rational parameter signs; it does not re-prove the three proof dependencies.",
+  "identities": {
+    "b3_fixed_point_factorization": "u*(c**3*u**2 - 3*c**2*u**2 + 3*c - 1)/(3*c**2*u**2 + 1)",
+    "bulk_support_U_squared": "(3*c - 1)/(c**2*(3 - c))",
+    "root4_support_V_squared": "(3 - c)*(c + 1)**2*(3*c - 1)/(-c**2 + 6*c - 1)**2",
+    "inverse_c_from_t": "(3*t**2 + 1)/(t**2 + 3)",
+    "bulk_polynomial_derivative": "3*(c**2*h**2 - 2*c*h**2 + 1)"
+  },
+  "mean_threshold": "49/75",
+  "bulk_crossover_h_squared": "50625/52822",
+  "root4_crossover_h_squared": "3044448/3073009",
+  "bulk_crossover_h_display": 0.9789828812247418,
+  "root4_crossover_h_display": 0.9953420779545441,
+  "threshold_brackets": [
+    {
+      "F_min": "17/20",
+      "h": "7/10",
+      "bulk": {
+        "support_lower": "7069706577051/17592186044416",
+        "support_upper": "169672957849225/422212465065984",
+        "polynomial_at_lower": "-1279034210614323420346986253/544451787073501541541399371890829138329600",
+        "polynomial_at_upper": "758721112627191944810882641009/301060060180163412410732196680752880330735616",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.40186629218232045,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "6566121210317/17592186044416",
+        "support_upper": "157586909047609/422212465065984",
+        "polynomial_at_lower": "-129866395508297784356740781205282874711981/9578097130411805364739668919689432397617119513647513600",
+        "polynomial_at_upper": "30932861590494535590582948324396767409193293251/3177782753539507136691868395498881123151817443759917472153600",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.3732407782488861,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    },
+    {
+      "F_min": "19/20",
+      "h": "9/10",
+      "bulk": {
+        "support_lower": "35559940161287/70368744177664",
+        "support_upper": "213359640967723/422212465065984",
+        "polynomial_at_lower": "-11754398306169919238375303909/6968982874540819731729911960202612970618880",
+        "polynomial_at_upper": "298733358900333069899787509177/278759314981632789269196478408104518824755200",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.5053371433133277,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "185464754132791/422212465065984",
+        "support_upper": "23183094266599/52776558133248",
+        "polynomial_at_lower": "-72022102604442341922350655466234135114197983/1059260917846502378897289465166293707717272481253305824051200",
+        "polynomial_at_upper": "381102801903312153456686465128944240563353/28734291391235416094219006759068297192851358540942540800",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.4392687792952934,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    },
+    {
+      "F_min": "49/50",
+      "h": "24/25",
+      "bulk": {
+        "support_lower": "251019163107625/422212465065984",
+        "support_upper": "125509581553813/211106232532992",
+        "polynomial_at_lower": "-125644223139990305622692279/130668428897640369969935849253798993199104",
+        "polynomial_at_upper": "6861012110932615097770523053/10208471007628153903901238222953046343680000",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.5945328096090101,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "53087623209415/105553116266496",
+        "support_upper": "212350492837661/422212465065984",
+        "polynomial_at_lower": "-24631185398203667811877770369306024224841617/25860862252111874484797106083161467473566222686848286720000",
+        "polynomial_at_upper": "15390766007869128142608950964759838266265107029/2206793578846879956036019719096445224410984335944387133440000",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.5029470004029228,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    },
+    {
+      "F_min": "99/100",
+      "h": "49/50",
+      "bulk": {
+        "support_lower": "277674382723717/422212465065984",
+        "support_upper": "138837191361859/211106232532992",
+        "polynomial_at_lower": "-5162592235682655039674633496583/37632507522520426551341524585094110041341952000",
+        "polynomial_at_upper": "22201373046647505881507263120123/23520317201575266594588452865683818775838720000",
+        "total_threshold_lower": "277674382723717/422212465065984",
+        "total_threshold_upper": "138837191361859/211106232532992",
+        "support_midpoint_display": 0.6576650518366911,
+        "total_midpoint_display": 0.6576650518366911,
+        "threshold_is_exactly_mean": false,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "233360773607815/422212465065984",
+        "support_upper": "29170096700977/52776558133248",
+        "polynomial_at_lower": "-210037108379921606273496778591060120596270169741/79444568838487678417296709887472028078795436093997936803840000",
+        "polynomial_at_upper": "50304350268539718447147080734682398114152851/19395646689083905863597829562371100605174667015136215040000",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.552709341661302,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    },
+    {
+      "F_min": "199/200",
+      "h": "99/100",
+      "bulk": {
+        "support_lower": "301744787867993/422212465065984",
+        "support_upper": "50290797977999/70368744177664",
+        "polynomial_at_lower": "-9960611925966522939043344596733/27875931498163278926919647840810451882475520000",
+        "polynomial_at_upper": "1223132432475127560425964901607/3484491437270409865864955980101306485309440000",
+        "total_threshold_lower": "301744787867993/422212465065984",
+        "total_threshold_upper": "50290797977999/70368744177664",
+        "support_midpoint_display": 0.7146752235769173,
+        "total_midpoint_display": 0.7146752235769173,
+        "threshold_is_exactly_mean": false,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "63518015733341/105553116266496",
+        "support_upper": "84690687644455/140737488355328",
+        "polynomial_at_lower": "-104313721837973530496223415336370355170920129/137924598677929997252251232443527826525686520996524195840000",
+        "polynomial_at_upper": "10410943306904048324645916182582364558466857639/3923188584616675477397368389504791510063972152790021570560000",
+        "total_threshold_lower": "49/75",
+        "total_threshold_upper": "49/75",
+        "support_midpoint_display": 0.6017635289229505,
+        "total_midpoint_display": 0.6533333333333333,
+        "threshold_is_exactly_mean": true,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    },
+    {
+      "F_min": "999/1000",
+      "h": "499/500",
+      "bulk": {
+        "support_lower": "115371838716583/140737488355328",
+        "support_upper": "173057758074875/211106232532992",
+        "polynomial_at_lower": "-103170060437906952320067250573489/696898287454081973172991196020261297061888000000",
+        "polynomial_at_upper": "16594944289237205086287464291/150530030090081706205366098340376440165367808",
+        "total_threshold_lower": "115371838716583/140737488355328",
+        "total_threshold_upper": "173057758074875/211106232532992",
+        "support_midpoint_display": 0.8197662191135405,
+        "total_midpoint_display": 0.8197662191135405,
+        "threshold_is_exactly_mean": false,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "298030123988401/422212465065984",
+        "support_upper": "149015061994201/211106232532992",
+        "polynomial_at_lower": "-1579830711022599882995160940169114356429992086809/7944456883848767841729670988747202807879543609399793680384000000",
+        "polynomial_at_upper": "498051821703663972257797367180996319218664332231/496528555240547990108104436796700175492471475587487105024000000",
+        "total_threshold_lower": "298030123988401/422212465065984",
+        "total_threshold_upper": "149015061994201/211106232532992",
+        "support_midpoint_display": 0.7058771321254689,
+        "total_midpoint_display": 0.7058771321254689,
+        "threshold_is_exactly_mean": false,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    },
+    {
+      "F_min": "9999/10000",
+      "h": "4999/5000",
+      "bulk": {
+        "support_lower": "64138677744237/70368744177664",
+        "support_upper": "384832066465423/422212465065984",
+        "polynomial_at_lower": "-41237270369798791148821252381919/1742245718635204932932477990050653242654720000000",
+        "polynomial_at_upper": "65566264511394180940818753254418559/1881625376126021327567076229254705502067097600000000",
+        "total_threshold_lower": "64138677744237/70368744177664",
+        "total_threshold_upper": "384832066465423/422212465065984",
+        "support_midpoint_display": 0.9114654310485134,
+        "total_midpoint_display": 0.9114654310485134,
+        "threshold_is_exactly_mean": false,
+        "comparison": "c must be strictly above the exact threshold"
+      },
+      "root4": {
+        "support_lower": "28844704223615/35184372088832",
+        "support_upper": "346136450683381/422212465065984",
+        "polynomial_at_lower": "-8777125957681669456699783137729067187116594161/38312388521647221458958675678757729590468478054590054400000000",
+        "polynomial_at_upper": "15424066313425537263493220194045198567514079401951/794445688384876784172967098874720280787954360939979368038400000000",
+        "total_threshold_lower": "28844704223615/35184372088832",
+        "total_threshold_upper": "346136450683381/422212465065984",
+        "support_midpoint_display": 0.819815802049534,
+        "total_midpoint_display": 0.819815802049534,
+        "threshold_is_exactly_mean": false,
+        "comparison": "c must be strictly above the exact threshold"
+      }
+    }
+  ],
+  "suggested_exact_tests": [
+    {
+      "name": "below_mean",
+      "c": "13/20",
+      "h": "9/10",
+      "F_min": "19/20",
+      "observable": "bulk",
+      "exact_classification": "tail_tends_to_zero_by_mean_extinction",
+      "support_polynomial": null
+    },
+    {
+      "name": "at_mean",
+      "c": "49/75",
+      "h": "9/10",
+      "F_min": "19/20",
+      "observable": "bulk",
+      "exact_classification": "tail_tends_to_zero_by_mean_extinction",
+      "support_polynomial": null
+    },
+    {
+      "name": "bulk_positive_low",
+      "c": "33/50",
+      "h": "9/10",
+      "F_min": "19/20",
+      "observable": "bulk",
+      "exact_classification": "strictly_positive_liminf",
+      "support_polynomial": "1929547/12500000"
+    },
+    {
+      "name": "bulk_positive_high",
+      "c": "33/50",
+      "h": "49/50",
+      "F_min": "99/100",
+      "observable": "bulk",
+      "exact_classification": "strictly_positive_liminf",
+      "support_polynomial": "331387/312500000"
+    },
+    {
+      "name": "bulk_forbidden_high",
+      "c": "33/50",
+      "h": "99/100",
+      "F_min": "199/200",
+      "observable": "bulk",
+      "exact_classification": "eventually_exactly_zero_by_support",
+      "support_polynomial": "-23774813/1250000000"
+    },
+    {
+      "name": "root_positive_high",
+      "c": "33/50",
+      "h": "99/100",
+      "F_min": "199/200",
+      "observable": "root4",
+      "exact_classification": "strictly_positive_liminf",
+      "support_polynomial": "4585075479/62500000000"
+    },
+    {
+      "name": "root_forbidden_high",
+      "c": "33/50",
+      "h": "499/500",
+      "F_min": "999/1000",
+      "observable": "root4",
+      "exact_classification": "eventually_exactly_zero_by_support",
+      "support_polynomial": "-43732107721/1562500000000"
+    },
+    {
+      "name": "bulk_endpoint_below",
+      "c": "21/31",
+      "h": "49/50",
+      "F_min": "99/100",
+      "observable": "bulk",
+      "exact_classification": "strictly_positive_liminf",
+      "support_polynomial": "160862/18619375"
+    },
+    {
+      "name": "bulk_endpoint_exact",
+      "c": "21/31",
+      "h": "62/63",
+      "F_min": "125/126",
+      "observable": "bulk",
+      "exact_classification": "support_endpoint_tail_tends_to_zero",
+      "support_polynomial": "0"
+    },
+    {
+      "name": "bulk_endpoint_above",
+      "c": "21/31",
+      "h": "99/100",
+      "F_min": "199/200",
+      "observable": "bulk",
+      "exact_classification": "eventually_exactly_zero_by_support",
+      "support_polynomial": "-460169/37238750"
+    },
+    {
+      "name": "root_endpoint_below",
+      "c": "21/31",
+      "h": "199/200",
+      "F_min": "399/400",
+      "observable": "root4",
+      "exact_classification": "strictly_positive_liminf",
+      "support_polynomial": "14089631/577200625"
+    },
+    {
+      "name": "root_endpoint_exact",
+      "c": "21/31",
+      "h": "312/313",
+      "F_min": "625/626",
+      "observable": "root4",
+      "exact_classification": "support_endpoint_tail_tends_to_zero",
+      "support_polynomial": "0"
+    },
+    {
+      "name": "root_endpoint_above",
+      "c": "21/31",
+      "h": "499/500",
+      "F_min": "999/1000",
+      "observable": "root4",
+      "exact_classification": "eventually_exactly_zero_by_support",
+      "support_polynomial": "-233515876/14430015625"
+    },
+    {
+      "name": "perfect_edges",
+      "c": "1",
+      "h": "999/1000",
+      "F_min": "1999/2000",
+      "observable": "root4",
+      "exact_classification": "probability_identically_one",
+      "support_polynomial": null
+    },
+    {
+      "name": "separable_edges",
+      "c": "0",
+      "h": "9/10",
+      "F_min": "19/20",
+      "observable": "bulk",
+      "exact_classification": "tail_tends_to_zero_by_mean_extinction",
+      "support_polynomial": null
+    }
+  ],
+  "conservative_positive_probability_example": {
+    "c": "7/10",
+    "target_h": "9/10",
+    "d": "1/100",
+    "delta": "1/50",
+    "adjustment_steps_N": 10,
+    "small_quality_growth": "2958147/2800000",
+    "uniform_mean_lower_bound": "350277500542221/20971520000000000000",
+    "seed_quality": "4175633/500000000000",
+    "seed_tail_probability_lower_bound": "175138758597901/20971344861258055680",
+    "certified_amplification_layers_L": 17,
+    "quality_floor_after_L": "478818979499/500000000000",
+    "tail_lower_bound_expression": "seed_tail_probability_lower_bound^a / 4^b",
+    "exponent_a": 129140163,
+    "exponent_b": 64570081,
+    "log10_lower_bound_display_only": -694680322.2529385,
+    "finite_amplification_exact_trace": [
+      {
+        "input": "4175633/500000000000",
+        "exact_image": "2192207325024972446046710117869991/125000000012815394548756415000000000000",
+        "certified_floor": "8768829/500000000000"
+      },
+      {
+        "input": "8768829/500000000000",
+        "exact_image": "4603635225231269799101909430468627/125000000056515886092962135000000000000",
+        "certified_floor": "36829081/1000000000000"
+      },
+      {
+        "input": "36829081/1000000000000",
+        "exact_image": "77341070117134315759289231777285263/1000000001993880374737704670000000000000",
+        "certified_floor": "77341069/1000000000000"
+      },
+      {
+        "input": "77341069/1000000000000",
+        "exact_image": "162416245058680891476158083289207587/1000000008793012202472258670000000000000",
+        "certified_floor": "162416243/1000000000000"
+      },
+      {
+        "input": "162416243/1000000000000",
+        "exact_image": "341074111769543684387046141506811101/1000000038777182905645522030000000000000",
+        "certified_floor": "170537049/500000000000"
+      },
+      {
+        "input": "170537049/500000000000",
+        "exact_image": "89531952426180323591871846047126607/125000021375920534996874735000000000000",
+        "certified_floor": "89531937/125000000000"
+      },
+      {
+        "input": "89531937/125000000000",
+        "exact_image": "2937766928978495802524892796965879/1953126472934072771099303750000000000",
+        "certified_floor": "1504135533/1000000000000"
+      },
+      {
+        "input": "1504135533/1000000000000",
+        "exact_image": "3158685786526214952461935011809301891/1000003325762841400795310830000000000000",
+        "certified_floor": "3158675281/1000000000000"
+      },
+      {
+        "input": "3158675281/1000000000000",
+        "exact_image": "6633228899686104088272284434374073063/1000014666527410276630572670000000000000",
+        "certified_floor": "3316565807/500000000000"
+      },
+      {
+        "input": "3316565807/500000000000",
+        "exact_image": "1741209561632713284361182712177239449/125008084712432838747518015000000000000",
+        "certified_floor": "13928775611/1000000000000"
+      },
+      {
+        "input": "13928775611/1000000000000",
+        "exact_image": "29251355683236790975247022086529476933/1000285195861331734982281870000000000000",
+        "certified_floor": "1827688481/62500000000"
+      },
+      {
+        "input": "1827688481/62500000000",
+        "exact_image": "14994851186265045350811660972303863/244447528401241420526291875000000000",
+        "certified_floor": "12268359827/200000000000"
+      },
+      {
+        "input": "12268359827/200000000000",
+        "exact_image": "1031175589848580184114916634110803069/8044250719936355756159126000000000000",
+        "certified_floor": "25637579577/200000000000"
+      },
+      {
+        "input": "25637579577/200000000000",
+        "exact_image": "2159336649143567405018715957062150319/8193241933050700204685126000000000000",
+        "certified_floor": "131775472199/500000000000"
+      },
+      {
+        "input": "131775472199/500000000000",
+        "exact_image": "69966993146648959492312916009372533457/137763109678853025093266735000000000000",
+        "certified_floor": "253939510039/500000000000"
+      },
+      {
+        "input": "253939510039/500000000000",
+        "exact_image": "138934990933883255317422254265676936417/172396676947752825609417935000000000000",
+        "certified_floor": "402951476193/500000000000"
+      },
+      {
+        "input": "402951476193/500000000000",
+        "exact_image": "233991050395333946429989804004218042551/244341870742096616643338015000000000000",
+        "certified_floor": "478818979499/500000000000"
+      }
+    ],
+    "interpretation": "Conservative existence certificate, not an estimated delivery probability."
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "protocol": "independent available-input/all-success-abort; no retries; rank-2 Bell; same perfect boundary",
+  "record_regimes": {
+    "full_history": "all executed subtree and current herald records",
+    "compressed_children": "child presence only; current module herald records retained",
+    "presence_only": "final output presence only"
+  },
+  "tail_event_definition": "P(present and concurrence of the conditional density matrix given the specified retained records >= h); not a hidden Bell-label event",
+  "arithmetic": "exact Fraction for every distribution/moment/tail; float only for separate paper scalar and display",
+  "edge_c": [
+    "3/5",
+    "49/75",
+    "7/10",
+    "4/5",
+    "9/10"
+  ],
+  "body_branches": [
+    2,
+    3
+  ],
+  "depths": [
+    1,
+    2,
+    3
+  ],
+  "root_degrees": [
+    3,
+    4
+  ],
+  "thresholds_concurrence": [
+    "0",
+    "1/5",
+    "1/2",
+    "7/10",
+    "4/5",
+    "17/20",
+    "9/10",
+    "19/20",
+    "49/50"
+  ],
+  "finite_tree_cases": 60,
+  "tail_rows": 1620,
+  "counterexample_rows": 27,
+  "exact_moment_equality_checks": 180,
+  "maximum_full_support": 35,
+  "maximum_ordered_input_combinations": 256,
+  "maximum_fraction_integer_bits": 324,
+  "tail_rows_differing_from_full": 277,
+  "recursive_compression_tail_rows_differing": 81,
+  "maximum_absolute_recursive_tail_error": 0.307431648240625,
+  "max_error_row": {
+    "branches": 2,
+    "root_degree": 3,
+    "geometry": "cavity",
+    "module_arity": 2,
+    "depth": 3,
+    "raw_edge_copies": 14,
+    "edge_c": "7/10",
+    "threshold_c": "17/20",
+    "fidelity_threshold": "37/40",
+    "model": "compressed_children",
+    "retained_records": "child presence only; current module herald records retained",
+    "tail_event_definition": "P(present and concurrence of the conditional density matrix given the specified retained records >= h); not a hidden Bell-label event",
+    "tail_exact": "0",
+    "tail": 0.0,
+    "difference_from_full_exact": "-98378127437/320000000000",
+    "difference_from_full": -0.307431648240625
+  },
+  "paper_ordering_reversal_interval_check": "passed at depth 1 versus 3, both cavity and root",
+  "runtime_seconds": 0.4525245000004361,
+  "limitations": "finite-depth exact comparison; information compression is not the paper's fractional-count approximation; no global causal attribution or phase claim"
+}

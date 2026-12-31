@@ -1,0 +1,70 @@
+{
+  "figure_width_mm": 179.9999222222222,
+  "figure_height_mm": 78.99999722222222,
+  "vector_pdf": true,
+  "embedded_fonts": true,
+  "type3_fonts": false,
+  "raster_images_in_pdf": 0,
+  "preview_dpi": 600,
+  "palette": [
+    "#0072B2",
+    "#D55E00",
+    "#697780"
+  ],
+  "typography_pt": {
+    "ticks": 8,
+    "axis_labels": 9,
+    "titles": 9,
+    "panel_labels": 10
+  },
+  "source_files": {
+    "experiments\\build_quantum_main_figures.py": "c18bf0ab98f1c51d4d97ccf43478f3e575be1d9bde704650e9830f511cc34fe3",
+    "results\\round8_quality_theory\\finite_depth_endpoint_certificate.json": "f46187eb5bd7b4361a02f8d79c58edb3ccda34bc07c8c62c85b0cbe3254eb647",
+    "results\\round8_quality_theory\\quality_boundaries.csv": "4bcf5d95577b6bf5c85ed28321ad58a10356a971c12483d4f5baf62506614d6d"
+  },
+  "verification": {
+    "boundary_enclosures_checked": 14,
+    "high_precision_spotchecks": [
+      {
+        "b": 3,
+        "c": "0.6533333333333333333333333333333333333333",
+        "depth": 4096,
+        "max_absolute_error": "6.00279843264e-16"
+      },
+      {
+        "b": 5,
+        "c": "0.55",
+        "depth": 4096,
+        "max_absolute_error": "1.81809556177e-17"
+      },
+      {
+        "b": 6,
+        "c": "0.55",
+        "depth": 4096,
+        "max_absolute_error": "6.13441485869e-16"
+      }
+    ],
+    "trajectories_float64": true,
+    "quality_curves_decimal_precision": 80,
+    "data_points": {
+      "b3": 241,
+      "b56_per_b": 61,
+      "quality_boundary": 241,
+      "endpoint_certificates": 10
+    }
+  },
+  "boundary_is_strict": true,
+  "endpoint_points_are_upper_bounds": true,
+  "upper_bound_not_actual_probability": true,
+  "root_depth_includes_root_layer": true,
+  "outputs": [
+    "quantum_quality_boundaries.pdf",
+    "quantum_quality_boundaries.tex",
+    "quantum_quality_boundaries_600dpi.png",
+    "quantum_quality_boundaries_build_stdout.txt",
+    "quantum_quality_boundaries_caption.txt",
+    "quantum_quality_boundaries_checks.txt",
+    "quantum_quality_boundaries_curves.csv",
+    "quantum_quality_boundaries_endpoint.csv"
+  ]
+}

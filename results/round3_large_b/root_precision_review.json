@@ -1,0 +1,23 @@
+{
+  "precision_decimal": 60,
+  "burn": 10000,
+  "measure": 2048,
+  "scope": "Independent finite-window scalar-recursion implementation; no proof of global convergence or chaos.",
+  "rows": [
+    {
+      "b": 11,
+      "period_at_1e-40": 4,
+      "mean_log_derivative": "-0.121118635019088756838716066324661392755789849240388208515986"
+    },
+    {
+      "b": 13,
+      "period_at_1e-40": 16,
+      "mean_log_derivative": "-0.22202500774032821647353389228349698822427821536197991815852"
+    },
+    {
+      "b": 14,
+      "period_at_1e-40": null,
+      "mean_log_derivative": "0.187024054040097224360157590926450289240878389853209264811132"
+    }
+  ]
+}

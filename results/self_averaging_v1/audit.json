@@ -1,0 +1,183 @@
+{
+  "purpose": "Reproduce the published self-averaging approximation, not an exact stochastic model",
+  "paper": "A counter-intuitive low entanglement percolation threshold in mixed-state quantum networks",
+  "doi": "10.1038/s42005-025-02459-6",
+  "source_url": "https://www.nature.com/articles/s42005-025-02459-6",
+  "supplement_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs42005-025-02459-6/MediaObjects/42005_2025_2459_MOESM2_ESM.pdf",
+  "source_files": [
+    {
+      "path": "sources\\commphys_supporting_information.pdf",
+      "sha256": "db1de34ef99c84c609eadb4cdcc4030c1b685b820de39142c893cb8ccd6517b9"
+    },
+    {
+      "path": "sources\\commphys_supporting_information.txt",
+      "sha256": "30a644b91ea5f5e6cd95fc4ac276bc213106ddbe6100e013f621f6613c13aa15"
+    }
+  ],
+  "equations": [
+    "S45",
+    "S46",
+    "S47",
+    "S48"
+  ],
+  "c_grid": {
+    "minimum": 0,
+    "maximum": 1,
+    "points": 1001
+  },
+  "depths": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128,
+    256,
+    512
+  ],
+  "finite_depth_rows": 90090,
+  "thresholds": [
+    {
+      "degree": 3,
+      "threshold": 0.8109426667404013,
+      "table3": 0.8109,
+      "table3_difference": 4.266674040132035e-05,
+      "y_at_minimum": 0.6528632871376091,
+      "critical_cavity": 0.8050671322570866,
+      "cavity_derivative": 0.9999999791010515,
+      "root_s46_at_saddle": 0.8701023451885509,
+      "root_s47_at_saddle": 0.9556447238450674,
+      "root_convention_difference": -0.08554237865651648,
+      "grid_minimum": 0.8109426669905649,
+      "two_thirds_approximation": 0.811216192916069,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 4,
+      "threshold": 0.7501509019190405,
+      "table3": 0.7502,
+      "table3_difference": -4.909808095943102e-05,
+      "y_at_minimum": 0.6449628990663906,
+      "critical_cavity": 0.8597775426470096,
+      "cavity_derivative": 0.9999999991128216,
+      "root_s46_at_saddle": 0.8867135139045806,
+      "root_s47_at_saddle": 0.9679746629822865,
+      "root_convention_difference": -0.08126114907770587,
+      "grid_minimum": 0.7501509023954301,
+      "two_thirds_approximation": 0.7514923616494837,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 5,
+      "threshold": 0.7273492855831224,
+      "table3": 0.7273,
+      "table3_difference": 4.928558312244924e-05,
+      "y_at_minimum": 0.646810688486044,
+      "critical_cavity": 0.8892710851671355,
+      "cavity_derivative": 0.9999999952881032,
+      "root_s46_at_saddle": 0.8971675260303372,
+      "root_s47_at_saddle": 0.9751723486495602,
+      "root_convention_difference": -0.07800482261922292,
+      "grid_minimum": 0.7273492860523757,
+      "two_thirds_approximation": 0.7289372744711962,
+      "fixed_point_residual": -1.1102230246251565e-16
+    },
+    {
+      "degree": 6,
+      "threshold": 0.7205911165148996,
+      "table3": 0.7206,
+      "table3_difference": -8.883485100419364e-06,
+      "y_at_minimum": 0.654988568596248,
+      "critical_cavity": 0.9089600934356021,
+      "cavity_derivative": 0.9999999900089928,
+      "root_s46_at_saddle": 0.9070058126684635,
+      "root_s47_at_saddle": 0.9803117549696553,
+      "root_convention_difference": -0.0733059423011918,
+      "grid_minimum": 0.7205911172029554,
+      "two_thirds_approximation": 0.7212960788448654,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 7,
+      "threshold": 0.7213408042381846,
+      "table3": 0.7213,
+      "table3_difference": 4.080423818453305e-05,
+      "y_at_minimum": 0.666057375591174,
+      "critical_cavity": 0.9233601810375942,
+      "cavity_derivative": 0.9999999858512075,
+      "root_s46_at_saddle": 0.91637792723097,
+      "root_s47_at_saddle": 0.984152860559811,
+      "root_convention_difference": -0.06777493332884099,
+      "grid_minimum": 0.721340804586751,
+      "two_thirds_approximation": 0.7213431807088121,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 8,
+      "threshold": 0.7257127662574476,
+      "table3": 0.7257,
+      "table3_difference": 1.276625744761617e-05,
+      "y_at_minimum": 0.6780578258518678,
+      "critical_cavity": 0.9343336060472799,
+      "cavity_derivative": 0.9999999782739354,
+      "root_s46_at_saddle": 0.9249018352972612,
+      "root_s47_at_saddle": 0.9870582401360578,
+      "root_convention_difference": -0.062156404838796586,
+      "grid_minimum": 0.7257127667210685,
+      "two_thirds_approximation": 0.7267242128657307,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 9,
+      "threshold": 0.7318109367073392,
+      "table3": 0.7318,
+      "table3_difference": 1.0936707339204155e-05,
+      "y_at_minimum": 0.690027644165809,
+      "critical_cavity": 0.9429042523885648,
+      "cavity_derivative": 0.9999999636356448,
+      "root_s46_at_saddle": 0.9324127254666869,
+      "root_s47_at_saddle": 0.9892779705956081,
+      "root_convention_difference": -0.056865245128921216,
+      "grid_minimum": 0.7318109410867188,
+      "two_thirds_approximation": 0.7369377636610226,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 10,
+      "threshold": 0.7386679182364024,
+      "table3": 0.7387,
+      "table3_difference": -3.2081763597591184e-05,
+      "y_at_minimum": 0.7015354815829943,
+      "critical_cavity": 0.9497305409688521,
+      "cavity_derivative": 0.9999999494525457,
+      "root_s46_at_saddle": 0.9389343240994578,
+      "root_s47_at_saddle": 0.9909956652701297,
+      "root_convention_difference": -0.05206134117067196,
+      "grid_minimum": 0.7386679203395482,
+      "two_thirds_approximation": 0.7523300325948719,
+      "fixed_point_residual": 0.0
+    },
+    {
+      "degree": 11,
+      "threshold": 0.7457737128506345,
+      "table3": 0.7458,
+      "table3_difference": -2.6287149365478157e-05,
+      "y_at_minimum": 0.7124092736420022,
+      "critical_cavity": 0.9552619800970182,
+      "cavity_derivative": 0.9999999423193627,
+      "root_s46_at_saddle": 0.9445714777587767,
+      "root_s47_at_saddle": 0.9923439734665785,
+      "root_convention_difference": -0.04777249570780184,
+      "grid_minimum": 0.7457737138141807,
+      "two_thirds_approximation": 0.7737208528542485,
+      "fixed_point_residual": 0.0
+    }
+  ],
+  "maximum_table3_rounding_error": 4.928558312244924e-05,
+  "root_caution": "S46 uses g(y,k*p_k(y)); S47--S48 use g(y,1+(k-1)*p_{k-1}(y)) at a cavity fixed point. Both are reported, not equated.",
+  "elapsed_seconds": 1.8254151000001002,
+  "numpy_version": "2.2.6",
+  "gpu_used": false
+}

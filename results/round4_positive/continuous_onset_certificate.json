@@ -1,0 +1,102 @@
+{
+  "scope": "declared independent available-input/all-success-abort b=3 protocol",
+  "conclusion": "0 < c-c_star <= delta0 implies limsup_n m_n^2 <= kappa*(c-c_star)",
+  "critical_lemma": "V_next <= V - beta*m^4 at c=c_star; see round3_theory/critical_global_certificate.json and its independent audit",
+  "uniform_capture_interval": [
+    "47/100",
+    "73/100"
+  ],
+  "upper_capture_bernstein": [
+    {
+      "interval": [
+        "0",
+        "1/2"
+      ],
+      "coefficients": [
+        "73/100",
+        "23/100",
+        "1011/20000",
+        "1099/80000"
+      ]
+    },
+    {
+      "interval": [
+        "1/2",
+        "5/8"
+      ],
+      "coefficients": [
+        "1099/80000",
+        "1451/320000",
+        "1087/256000",
+        "2067/204800"
+      ]
+    },
+    {
+      "interval": [
+        "5/8",
+        "3/4"
+      ],
+      "coefficients": [
+        "2067/204800",
+        "8161/512000",
+        "35739/1280000",
+        "5537/128000"
+      ]
+    },
+    {
+      "interval": [
+        "3/4",
+        "1"
+      ],
+      "coefficients": [
+        "5537/128000",
+        "11829/160000",
+        "4721/40000",
+        "1533/10000"
+      ]
+    }
+  ],
+  "constants_exact": {
+    "c_star": "49/75",
+    "c_bar": "33/50",
+    "h_min": "17599/20000",
+    "H": "31387/24500",
+    "H_prime_absolute_bound": "627/175",
+    "k_bound": "70227/40000",
+    "ell_bound": "5329/40000",
+    "e_bound": "2446011/4000000",
+    "x_bound": "1089/2500",
+    "beta_from_critical_certificate": "998634299780224591492890651755014045849/18020324707031250000000000000000000000000",
+    "derivative_bound_L": "933859422689831275985490918591/122500000000000000000000000000",
+    "parameter_bound_D": "30817360948764432107521200313503/3062500000000000000000000000000",
+    "logistic_alpha": "2397720953772319244174430454863788724083449/71010442401954345703125000000000000000000000",
+    "logistic_eta": "30817360948764432107521200313503/2694846875000000000000000000000",
+    "delta0": "42197491065439046378225801575147817755144618951/22310938257316456716900268190606623833355078125000",
+    "kappa": "14005468381647832539466974353971402045150316742187500000/36389048617772427083309398214130295788966717297013801"
+  },
+  "constants_decimal": {
+    "c_star": 0.6533333333333333,
+    "c_bar": 0.66,
+    "h_min": 0.87995,
+    "H": 1.2811020408163265,
+    "H_prime_absolute_bound": 3.5828571428571427,
+    "k_bound": 1.755675,
+    "ell_bound": 0.133225,
+    "e_bound": 0.61150275,
+    "x_bound": 0.4356,
+    "beta_from_critical_certificate": 0.05541710907076902,
+    "derivative_bound_L": 7.623342226039439,
+    "parameter_bound_D": 10.06281173837206,
+    "logistic_alpha": 0.033765751524262144,
+    "logistic_eta": 11.435663092643967,
+    "delta0": 0.0018913364637007663,
+    "kappa": 384.88141112893936
+  },
+  "checks": {
+    "capture_bernstein_reconstruction": "passed",
+    "derivative_identity": "passed",
+    "logistic_comparison_monotonicity": "passed",
+    "positive_delta0": "passed"
+  },
+  "limitation": "An upper bound proving continuous disappearance at onset, not an exact exponent or global fixed-point convergence theorem. Original-model uniqueness and novelty are separate questions."
+}

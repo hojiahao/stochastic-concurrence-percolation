@@ -1,0 +1,56 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\usepackage{graphicx}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{pgfplots}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\definecolor{navy}{HTML}{0072B2}
+\definecolor{orange}{HTML}{D55E00}
+\definecolor{muted}{HTML}{697780}
+\begin{document}
+\resizebox{180mm}{!}{%
+\begin{tikzpicture}
+\begin{groupplot}[
+group style={group size=2 by 1,horizontal sep=1.5cm},
+width=8.1cm,height=6.05cm,
+tick label style={font=\fontsize{8}{9}\selectfont},
+label style={font=\fontsize{9}{10}\selectfont},
+title style={font=\fontsize{9}{10}\selectfont},
+axis line style={black!65,line width=.45pt},tick style={black!65},
+tick align=outside,axis x line*=bottom,axis y line*=left,
+ymajorgrids=true,grid style={black!7},
+every axis plot/.append style={line width=1.15pt},
+scaled ticks=false]
+\nextgroupplot[title={Zero-quality boundary dynamics},
+xlabel={Branching factor $b$},ylabel={Existence probability $q_n$},
+xmin=1,xmax=65,ymin=0,ymax=.72,
+xtick={2,10,20,30,40,50,64},ytick={0,.2,.4,.6}]
+\addplot[only marks,mark=*,mark size=.35pt,navy,opacity=.62]
+table[col sep=comma,x=b,y=q]{round3_global_diagnostics_orbits.csv};
+\node[anchor=north east,font=\fontsize{8}{9}\selectfont,text=muted]
+at (rel axis cs:.97,.96) {$m=0,\quad q_0=1$};
+\node[anchor=north east,font=\fontsize{7}{8}\selectfont,text=muted]
+at (rel axis cs:.97,.87) {64 terminal tree-depth iterates};
+\nextgroupplot[title={Physical positive fixed-point branch},
+xlabel={Edge concurrence $c$},ylabel={Fixed-point mean $m_\star$},
+xmin=.60,xmax=1.01,ymin=-.025,ymax=1.06,
+xtick={.6,.7,.8,.9,1},ytick={0,.25,.5,.75,1}]
+\addplot[orange,densely dashed,line width=.85pt]
+coordinates {(.6533333333333333,0) (.6533333333333333,1.015)};
+\addplot[navy] table[col sep=comma,x=c,y=m]{round3_global_diagnostics_branch.csv};
+\addplot[only marks,mark=o,mark size=2.1pt,orange,line width=.9pt,
+mark options={fill=white}] coordinates {(.6533333333333333,0)};
+\node[anchor=north west,font=\fontsize{8}{9}\selectfont,text=orange,align=left]
+at (axis cs:.666,1.015) {$c_0=49/75$};
+\node[anchor=south east,font=\fontsize{8}{9}\selectfont,text=muted,align=right]
+at (rel axis cs:.97,.09) {$b=3$\\Locally stable branch};
+\end{groupplot}
+\node[anchor=south west,font=\bfseries\fontsize{11}{12}\selectfont]
+at ([xshift=-30pt,yshift=11pt]group c1r1.north west) {a};
+\node[anchor=south west,font=\bfseries\fontsize{11}{12}\selectfont]
+at ([xshift=-30pt,yshift=11pt]group c2r1.north west) {b};
+\end{tikzpicture}%
+}
+\end{document}

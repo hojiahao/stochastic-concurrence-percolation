@@ -1,0 +1,8 @@
+F_min,concurrence_threshold,cavity_support_threshold,cavity_nonvanishing_threshold,root_degree3_support_threshold,root_degree3_nonvanishing_threshold,condition
+0.85,0.7,0.5833819533586021,0.75,0.5395666466141297,0.75,c strictly greater; independent declared b=2 protocol; 0<c<1
+0.95,0.8999999999999999,0.6964322291925092,0.75,0.6034230795068902,0.75,c strictly greater; independent declared b=2 protocol; 0<c<1
+0.97,0.94,0.7456151627607066,0.75,0.6363425958664979,0.75,c strictly greater; independent declared b=2 protocol; 0<c<1
+0.98,0.96,0.78125,0.78125,0.6628786357920897,0.75,c strictly greater; independent declared b=2 protocol; 0<c<1
+0.99,0.98,0.8340301047258182,0.8340301047258182,0.7076976984596125,0.75,c strictly greater; independent declared b=2 protocol; 0<c<1
+0.995,0.99,0.8763724519981033,0.8763724519981033,0.7502982688791708,0.7502982688791708,c strictly greater; independent declared b=2 protocol; 0<c<1
+0.999,0.998,0.9405444932780226,0.9405444932780226,0.8346656377251633,0.8346656377251633,c strictly greater; independent declared b=2 protocol; 0<c<1

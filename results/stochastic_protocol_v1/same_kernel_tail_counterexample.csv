@@ -1,0 +1,13 @@
+model,c_min,availability,unconditional_mean_c,conditional_mean_c,failure_probability,qualified_probability
+full_distribution,0.0,0.625,0.5,0.8,0.375,0.625
+full_distribution,0.5,0.625,0.5,0.8,0.375,0.495
+full_distribution,0.8,0.625,0.5,0.8,0.375,0.495
+full_distribution,0.85,0.625,0.5,0.8,0.375,0.495
+full_distribution,0.9,0.625,0.5,0.8,0.375,0.205
+full_distribution,1.0,0.625,0.5,0.8,0.375,0.0
+conditional_mean_input,0.0,0.625,0.5,0.8,0.375,0.625
+conditional_mean_input,0.5,0.625,0.5,0.8,0.375,0.625
+conditional_mean_input,0.8,0.625,0.5,0.8,0.375,0.625
+conditional_mean_input,0.85,0.625,0.5,0.8,0.375,0.0
+conditional_mean_input,0.9,0.625,0.5,0.8,0.375,0.0
+conditional_mean_input,1.0,0.625,0.5,0.8,0.375,0.0

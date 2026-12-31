@@ -1,0 +1,46 @@
+{
+  "precision_decimal_digits": 80,
+  "cases": 11,
+  "protocols": [
+    "required",
+    "available_abort",
+    "sequential_recovery"
+  ],
+  "max_depth": 4096,
+  "checkpoints": [
+    1,
+    2,
+    4,
+    8,
+    31,
+    32,
+    127,
+    128,
+    511,
+    512,
+    1023,
+    1024,
+    2047,
+    2048,
+    4095,
+    4096
+  ],
+  "window_length": 32,
+  "shallow_cases": 27,
+  "exact_totals": {
+    "configurations": 3135,
+    "terminal_paths": 10746
+  },
+  "common_input_tail_order_checks": 27,
+  "trace_rows": 528,
+  "window_rows": 264,
+  "source_kernel_rational_checks": 18,
+  "all_assertions_passed": true,
+  "additional_discriminating_case": "b=6,c=.534 selected from existing round2 evidence to test whether single-module ordering survives recursion; not a new grid scan.",
+  "logarithmic_reporting": "Positive values below 1e-1000 have blank linear field and a finite log10 field; never replaced by zero.",
+  "new_resource_generation": false,
+  "retries": false,
+  "required_presence_check_before_gates": true,
+  "statistical_claim": "Deterministic finite-depth results; no sampling uncertainty or inferred phase boundary.",
+  "runtime_seconds": 22.180378900000505
+}

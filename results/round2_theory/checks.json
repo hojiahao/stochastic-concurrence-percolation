@@ -1,0 +1,19 @@
+{
+  "exact_checks": {
+    "support": 12,
+    "maximum_atom": 12,
+    "moment_tail_bounds": 27,
+    "root_support": 12,
+    "forbidden_tail": 9
+  },
+  "cavity_F95_asymptotic_lower_example_c0.8": {
+    "amplification_layers": 2,
+    "seed_quality": 0.6040164788735536,
+    "seed_tail_lower": 0.2423020449879756,
+    "final_tail_lower": 0.0009131076067354284
+  },
+  "cavity_crossover_F": 0.9714045207910318,
+  "root_degree3_crossover_F": 0.9949747468305833,
+  "cavity_F99_threshold": 0.8340301047258182,
+  "note": "Exact finite checks do not establish originality or replace the written asymptotic proof."
+}

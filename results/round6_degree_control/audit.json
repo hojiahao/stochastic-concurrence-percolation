@@ -1,0 +1,20 @@
+{
+  "scope": "local mechanism diagnostic, not originality, optimality, whole-tree causality or equal gate budget",
+  "protocol": "six fixed labelled independent inputs; fixed first five versus all six; skip absent; abort entire module at first failed purification; discard unvisited selected inputs; no retry",
+  "cost_scope": "parallel module only; supplied input quality is c*C; no preceding swapping, generation, time or classical communication costs claimed",
+  "resource_semantics": "six allocated input positions, not six guaranteed present pairs; unused sixth is ignored, not counted as destroyed; later selected pairs discarded after abort are never counted as executed operations",
+  "information_semantics": "qualities are conditional density-matrix concurrences given retained herald records, not hidden Bell-error labels",
+  "arithmetic": "exact Fraction for all enumerations and checks",
+  "cases": 12,
+  "policy_cases": 24,
+  "total_six_input_configurations": 4695,
+  "max_configurations_per_case": 729,
+  "positive_input_configuration_and_terminal_paths_both_policies": 34584,
+  "quality_tail_rows": 168,
+  "same_moment_tail_rows": 112,
+  "same_moment_tail_rows_differing": 91,
+  "max_same_moment_tail_difference": "3798819/20000000",
+  "same_moment_resource_comparisons": 16,
+  "checks": "empty/perfect/separable first-failure cost/sixth-only bypass; analytic moment and prefix-cost formulas; resource conservation; signed branch effect; exact spectrum-independent mean costs",
+  "runtime_seconds": 1.9465739999977814
+}

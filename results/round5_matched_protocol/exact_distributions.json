@@ -1,0 +1,4397 @@
+{
+  "record_regimes": {
+    "full_history": "all executed subtree and current herald records",
+    "compressed_children": "child presence only; current module herald records retained",
+    "presence_only": "final output presence only"
+  },
+  "tail_event_definition": "P(present and concurrence of the conditional density matrix given the specified retained records >= h); not a hidden Bell-label event",
+  "finite_tree_cases": [
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 1,
+      "raw_edge_copies": 2,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "8/25"
+          },
+          {
+            "concurrence": "15/17",
+            "probability": "17/25"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "8/25"
+          },
+          {
+            "concurrence": "15/17",
+            "probability": "17/25"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "8/25"
+          },
+          {
+            "concurrence": "15/17",
+            "probability": "17/25"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "12/25"
+          },
+          {
+            "concurrence": "63/65",
+            "probability": "13/25"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "12/25"
+          },
+          {
+            "concurrence": "63/65",
+            "probability": "13/25"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "12/25"
+          },
+          {
+            "concurrence": "63/65",
+            "probability": "13/25"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 2,
+      "raw_edge_copies": 6,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "168/625"
+          },
+          {
+            "concurrence": "9/17",
+            "probability": "272/625"
+          },
+          {
+            "concurrence": "153/185",
+            "probability": "37/125"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "168/625"
+          },
+          {
+            "concurrence": "9/17",
+            "probability": "272/625"
+          },
+          {
+            "concurrence": "153/185",
+            "probability": "37/125"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "168/625"
+          },
+          {
+            "concurrence": "297/457",
+            "probability": "457/625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 9,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "1132/3125"
+          },
+          {
+            "concurrence": "9/17",
+            "probability": "3264/15625"
+          },
+          {
+            "concurrence": "153/185",
+            "probability": "888/3125"
+          },
+          {
+            "concurrence": "2133/2261",
+            "probability": "2261/15625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "1132/3125"
+          },
+          {
+            "concurrence": "9/17",
+            "probability": "3264/15625"
+          },
+          {
+            "concurrence": "153/185",
+            "probability": "888/3125"
+          },
+          {
+            "concurrence": "2133/2261",
+            "probability": "2261/15625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "1132/3125"
+          },
+          {
+            "concurrence": "7533/9965",
+            "probability": "1993/3125"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 3,
+      "raw_edge_copies": 14,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "2919272/9765625"
+          },
+          {
+            "concurrence": "27/85",
+            "probability": "91392/390625"
+          },
+          {
+            "concurrence": "459/925",
+            "probability": "12432/78125"
+          },
+          {
+            "concurrence": "2295/3977",
+            "probability": "1018112/9765625"
+          },
+          {
+            "concurrence": "31995/45509",
+            "probability": "1456288/9765625"
+          },
+          {
+            "concurrence": "424575/533153",
+            "probability": "533153/9765625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "2919272/9765625"
+          },
+          {
+            "concurrence": "891/2285",
+            "probability": "153552/390625"
+          },
+          {
+            "concurrence": "2035935/3007553",
+            "probability": "3007553/9765625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "2919272/9765625"
+          },
+          {
+            "concurrence": "3532815/6846353",
+            "probability": "6846353/9765625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 21,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "2751703644/6103515625"
+          },
+          {
+            "concurrence": "27/85",
+            "probability": "23030784/244140625"
+          },
+          {
+            "concurrence": "459/925",
+            "probability": "3132864/48828125"
+          },
+          {
+            "concurrence": "2295/3977",
+            "probability": "513128448/6103515625"
+          },
+          {
+            "concurrence": "31995/45509",
+            "probability": "733969152/6103515625"
+          },
+          {
+            "concurrence": "151227/200005",
+            "probability": "163844096/6103515625"
+          },
+          {
+            "concurrence": "424575/533153",
+            "probability": "268709112/6103515625"
+          },
+          {
+            "concurrence": "1974159/2366065",
+            "probability": "363427584/6103515625"
+          },
+          {
+            "concurrence": "25242003/28390765",
+            "probability": "272551344/6103515625"
+          },
+          {
+            "concurrence": "318724551/344023225",
+            "probability": "13760929/1220703125"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "2751703644/6103515625"
+          },
+          {
+            "concurrence": "891/2285",
+            "probability": "38695104/244140625"
+          },
+          {
+            "concurrence": "2035935/3007553",
+            "probability": "1515806712/6103515625"
+          },
+          {
+            "concurrence": "3665920599/4343138345",
+            "probability": "868627669/6103515625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "2751703644/6103515625"
+          },
+          {
+            "concurrence": "10682545599/16759059905",
+            "probability": "3351811981/6103515625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 1,
+      "raw_edge_copies": 2,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "1612/5625"
+          },
+          {
+            "concurrence": "3675/4013",
+            "probability": "4013/5625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "1612/5625"
+          },
+          {
+            "concurrence": "3675/4013",
+            "probability": "4013/5625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "1612/5625"
+          },
+          {
+            "concurrence": "3675/4013",
+            "probability": "4013/5625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "806/1875"
+          },
+          {
+            "concurrence": "236131/240525",
+            "probability": "1069/1875"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "806/1875"
+          },
+          {
+            "concurrence": "236131/240525",
+            "probability": "1069/1875"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "806/1875"
+          },
+          {
+            "concurrence": "236131/240525",
+            "probability": "1069/1875"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 2,
+      "raw_edge_copies": 6,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "7768228/31640625"
+          },
+          {
+            "concurrence": "2401/4013",
+            "probability": "12937912/31640625"
+          },
+          {
+            "concurrence": "9635213/10934485",
+            "probability": "2186897/6328125"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "7768228/31640625"
+          },
+          {
+            "concurrence": "2401/4013",
+            "probability": "12937912/31640625"
+          },
+          {
+            "concurrence": "9635213/10934485",
+            "probability": "2186897/6328125"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "7768228/31640625"
+          },
+          {
+            "concurrence": "17376037/23872397",
+            "probability": "23872397/31640625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 9,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "12061671518/35595703125"
+          },
+          {
+            "concurrence": "2401/4013",
+            "probability": "10427957072/59326171875"
+          },
+          {
+            "concurrence": "9635213/10934485",
+            "probability": "3525277964/11865234375"
+          },
+          {
+            "concurrence": "32459904127/33507117359",
+            "probability": "33507117359/177978515625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "12061671518/35595703125"
+          },
+          {
+            "concurrence": "2401/4013",
+            "probability": "10427957072/59326171875"
+          },
+          {
+            "concurrence": "9635213/10934485",
+            "probability": "3525277964/11865234375"
+          },
+          {
+            "concurrence": "32459904127/33507117359",
+            "probability": "33507117359/177978515625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "12061671518/35595703125"
+          },
+          {
+            "concurrence": "97773106627/117670158035",
+            "probability": "23534031607/35595703125"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 3,
+      "raw_edge_copies": 14,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "1579799117294329828/5631351470947265625"
+          },
+          {
+            "concurrence": "117649/300975",
+            "probability": "201009300519872/1001129150390625"
+          },
+          {
+            "concurrence": "472125437/820086375",
+            "probability": "33976629017032/200225830078125"
+          },
+          {
+            "concurrence": "35409407775/52213618913",
+            "probability": "542717544578650688/5631351470947265625"
+          },
+          {
+            "concurrence": "119290147666725/151185291126619",
+            "probability": "974842757184439312/5631351470947265625"
+          },
+          {
+            "concurrence": "387183638174620875/447722045361540797",
+            "probability": "447722045361540797/5631351470947265625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "1579799117294329828/5631351470947265625"
+          },
+          {
+            "concurrence": "851425813/1790429775",
+            "probability": "370892445605032/1001129150390625"
+          },
+          {
+            "concurrence": "1524418126798782075/1965282347124630797",
+            "probability": "1965282347124630797/5631351470947265625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "1579799117294329828/5631351470947265625"
+          },
+          {
+            "concurrence": "2516528602869186675/4051552353652935797",
+            "probability": "4051552353652935797/5631351470947265625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 21,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "25319468206981174332878642/59393160045146942138671875"
+          },
+          {
+            "concurrence": "117649/300975",
+            "probability": "780743038279442113408/10558784008026123046875"
+          },
+          {
+            "concurrence": "472125437/820086375",
+            "probability": "131969100437860229648/2111756801605224609375"
+          },
+          {
+            "concurrence": "35409407775/52213618913",
+            "probability": "4215953625887122476740864/59393160045146942138671875"
+          },
+          {
+            "concurrence": "119290147666725/151185291126619",
+            "probability": "7572800801957362627779136/59393160045146942138671875"
+          },
+          {
+            "concurrence": "8400113278288081/9940437683830575",
+            "probability": "1480498897689430838921728/59393160045146942138671875"
+          },
+          {
+            "concurrence": "387183638174620875/447722045361540797",
+            "probability": "3478006928994791342397716/59393160045146942138671875"
+          },
+          {
+            "concurrence": "26845075254874077803/29768679789838341525",
+            "probability": "458401328923292938309568/6599240005016326904296875"
+          },
+          {
+            "concurrence": "84603323207173215539689/90152455225147856349975",
+            "probability": "1291784513981674172765864/19797720015048980712890625"
+          },
+          {
+            "concurrence": "264452496305393861077515707/274984996780287159772519125",
+            "probability": "244431108249144142020017/11878632009029388427734375"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "25319468206981174332878642/59393160045146942138671875"
+          },
+          {
+            "concurrence": "851425813/1790429775",
+            "probability": "1440588540468743261648/10558784008026123046875"
+          },
+          {
+            "concurrence": "1524418126798782075/1965282347124630797",
+            "probability": "15266761356839276446917716/59393160045146942138671875"
+          },
+          {
+            "concurrence": "2201327861972700924738423043/2408314486767707365223741325",
+            "probability": "10703619941189810512105517/59393160045146942138671875"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "25319468206981174332878642/59393160045146942138671875"
+          },
+          {
+            "concurrence": "5732814859313154798761860543/7666580663587297756303477425",
+            "probability": "34073691838165767805793233/59393160045146942138671875"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 1,
+      "raw_edge_copies": 2,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "51/200"
+          },
+          {
+            "concurrence": "140/149",
+            "probability": "149/200"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "51/200"
+          },
+          {
+            "concurrence": "140/149",
+            "probability": "149/200"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "51/200"
+          },
+          {
+            "concurrence": "140/149",
+            "probability": "149/200"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "153/400"
+          },
+          {
+            "concurrence": "2443/2470",
+            "probability": "247/400"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "153/400"
+          },
+          {
+            "concurrence": "2443/2470",
+            "probability": "247/400"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "153/400"
+          },
+          {
+            "concurrence": "2443/2470",
+            "probability": "247/400"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 2,
+      "raw_edge_copies": 6,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "17799/80000"
+          },
+          {
+            "concurrence": "98/149",
+            "probability": "7599/20000"
+          },
+          {
+            "concurrence": "29204/31805",
+            "probability": "6361/16000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "17799/80000"
+          },
+          {
+            "concurrence": "98/149",
+            "probability": "7599/20000"
+          },
+          {
+            "concurrence": "29204/31805",
+            "probability": "6361/16000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "17799/80000"
+          },
+          {
+            "concurrence": "49196/62201",
+            "probability": "62201/80000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 9,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "2003229/6400000"
+          },
+          {
+            "concurrence": "98/149",
+            "probability": "1162647/8000000"
+          },
+          {
+            "concurrence": "29204/31805",
+            "probability": "973233/3200000"
+          },
+          {
+            "concurrence": "7468286/7600937",
+            "probability": "7600937/32000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "2003229/6400000"
+          },
+          {
+            "concurrence": "98/149",
+            "probability": "1162647/8000000"
+          },
+          {
+            "concurrence": "29204/31805",
+            "probability": "973233/3200000"
+          },
+          {
+            "concurrence": "7468286/7600937",
+            "probability": "7600937/32000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "2003229/6400000"
+          },
+          {
+            "concurrence": "1024394/1157045",
+            "probability": "4396771/6400000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 3,
+      "raw_edge_copies": 14,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "82916311479/320000000000"
+          },
+          {
+            "concurrence": "343/745",
+            "probability": "135254601/800000000"
+          },
+          {
+            "concurrence": "102214/159025",
+            "probability": "113219439/640000000"
+          },
+          {
+            "concurrence": "255535/336337",
+            "probability": "874812537/10000000000"
+          },
+          {
+            "concurrence": "130695005/153533027",
+            "probability": "7830184377/40000000000"
+          },
+          {
+            "concurrence": "32509162700/35736652421",
+            "probability": "35736652421/320000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "82916311479/320000000000"
+          },
+          {
+            "concurrence": "172186/311005",
+            "probability": "1107115599/3200000000"
+          },
+          {
+            "concurrence": "107101413860/126372128621",
+            "probability": "126372128621/320000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "82916311479/320000000000"
+          },
+          {
+            "concurrence": "168396186140/237083688521",
+            "probability": "237083688521/320000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 21,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "20243804150334213/51200000000000000"
+          },
+          {
+            "concurrence": "343/745",
+            "probability": "7222189929597/128000000000000"
+          },
+          {
+            "concurrence": "102214/159025",
+            "probability": "6045578384283/102400000000000"
+          },
+          {
+            "concurrence": "255535/336337",
+            "probability": "46712365038189/800000000000000"
+          },
+          {
+            "concurrence": "130695005/153533027",
+            "probability": "418108355178669/3200000000000000"
+          },
+          {
+            "concurrence": "152868583/169109785",
+            "probability": "4486516418007/200000000000000"
+          },
+          {
+            "concurrence": "32509162700/35736652421",
+            "probability": "1908230029324137/25600000000000000"
+          },
+          {
+            "concurrence": "75014803493/79605245915",
+            "probability": "124231946774949/1600000000000000"
+          },
+          {
+            "concurrence": "36476997991903/37774448859745",
+            "probability": "1155898135108197/12800000000000000"
+          },
+          {
+            "concurrence": "8822555788927594/9005912707467325",
+            "probability": "360236508298693/10240000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "20243804150334213/51200000000000000"
+          },
+          {
+            "concurrence": "172186/311005",
+            "probability": "59116651639803/512000000000000"
+          },
+          {
+            "concurrence": "107101413860/126372128621",
+            "probability": "6747892551975537/25600000000000000"
+          },
+          {
+            "concurrence": "55068586556264806/57743727908672065",
+            "probability": "11548745581734413/51200000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "20243804150334213/51200000000000000"
+          },
+          {
+            "concurrence": "128622313292264806/154780979248328935",
+            "probability": "30956195849665787/51200000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 1,
+      "raw_edge_copies": 2,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "9/50"
+          },
+          {
+            "concurrence": "40/41",
+            "probability": "41/50"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "9/50"
+          },
+          {
+            "concurrence": "40/41",
+            "probability": "41/50"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "9/50"
+          },
+          {
+            "concurrence": "40/41",
+            "probability": "41/50"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "27/100"
+          },
+          {
+            "concurrence": "364/365",
+            "probability": "73/100"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "27/100"
+          },
+          {
+            "concurrence": "364/365",
+            "probability": "73/100"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "27/100"
+          },
+          {
+            "concurrence": "364/365",
+            "probability": "73/100"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 2,
+      "raw_edge_copies": 6,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "819/5000"
+          },
+          {
+            "concurrence": "32/41",
+            "probability": "369/1250"
+          },
+          {
+            "concurrence": "2624/2705",
+            "probability": "541/1000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "819/5000"
+          },
+          {
+            "concurrence": "32/41",
+            "probability": "369/1250"
+          },
+          {
+            "concurrence": "2624/2705",
+            "probability": "541/1000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "819/5000"
+          },
+          {
+            "concurrence": "3776/4181",
+            "probability": "4181/5000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 9,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "23841/100000"
+          },
+          {
+            "concurrence": "32/41",
+            "probability": "9963/125000"
+          },
+          {
+            "concurrence": "2624/2705",
+            "probability": "14607/50000"
+          },
+          {
+            "concurrence": "194144/194873",
+            "probability": "194873/500000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "23841/100000"
+          },
+          {
+            "concurrence": "32/41",
+            "probability": "9963/125000"
+          },
+          {
+            "concurrence": "2624/2705",
+            "probability": "14607/50000"
+          },
+          {
+            "concurrence": "194144/194873",
+            "probability": "194873/500000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "23841/100000"
+          },
+          {
+            "concurrence": "366944/380795",
+            "probability": "76159/100000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 3,
+      "raw_edge_copies": 14,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "242426259/1250000000"
+          },
+          {
+            "concurrence": "128/205",
+            "probability": "302211/3125000"
+          },
+          {
+            "concurrence": "10496/13525",
+            "probability": "443079/2500000"
+          },
+          {
+            "concurrence": "52480/58409",
+            "probability": "4731129/78125000"
+          },
+          {
+            "concurrence": "3882880/4116113",
+            "probability": "37045017/156250000"
+          },
+          {
+            "concurrence": "283916800/293091641",
+            "probability": "293091641/1250000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "242426259/1250000000"
+          },
+          {
+            "concurrence": "15104/20905",
+            "probability": "3424239/12500000"
+          },
+          {
+            "concurrence": "631498240/665149841",
+            "probability": "665149841/1250000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "242426259/1250000000"
+          },
+          {
+            "concurrence": "878901760/1007573741",
+            "probability": "1007573741/1250000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 21,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "3701496790413/12500000000000"
+          },
+          {
+            "concurrence": "128/205",
+            "probability": "742532427/31250000000"
+          },
+          {
+            "concurrence": "10496/13525",
+            "probability": "1088645103/25000000000"
+          },
+          {
+            "concurrence": "52480/58409",
+            "probability": "11624383953/390625000000"
+          },
+          {
+            "concurrence": "3882880/4116113",
+            "probability": "91019606769/781250000000"
+          },
+          {
+            "concurrence": "283916800/293091641",
+            "probability": "720126161937/6250000000000"
+          },
+          {
+            "concurrence": "18234752/18691285",
+            "probability": "2725189353/195312500000"
+          },
+          {
+            "concurrence": "1322852864/1340811805",
+            "probability": "65163453723/781250000000"
+          },
+          {
+            "concurrence": "95718674048/96425136805",
+            "probability": "520695738747/3125000000000"
+          },
+          {
+            "concurrence": "6916264583936/6944055177325",
+            "probability": "277762207093/2500000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "3701496790413/12500000000000"
+          },
+          {
+            "concurrence": "15104/20905",
+            "probability": "8413355223/125000000000"
+          },
+          {
+            "concurrence": "631498240/665149841",
+            "probability": "1634273159337/6250000000000"
+          },
+          {
+            "concurrence": "23247893905664/23443106843065",
+            "probability": "4688621368613/12500000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "3701496790413/12500000000000"
+          },
+          {
+            "concurrence": "41803157905664/43992516047935",
+            "probability": "8798503209587/12500000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 1,
+      "raw_edge_copies": 2,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "19/200"
+          },
+          {
+            "concurrence": "180/181",
+            "probability": "181/200"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "19/200"
+          },
+          {
+            "concurrence": "180/181",
+            "probability": "181/200"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "19/200"
+          },
+          {
+            "concurrence": "180/181",
+            "probability": "181/200"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "57/400"
+          },
+          {
+            "concurrence": "3429/3430",
+            "probability": "343/400"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "57/400"
+          },
+          {
+            "concurrence": "3429/3430",
+            "probability": "343/400"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "57/400"
+          },
+          {
+            "concurrence": "3429/3430",
+            "probability": "343/400"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 2,
+      "raw_edge_copies": 6,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "7239/80000"
+          },
+          {
+            "concurrence": "162/181",
+            "probability": "3439/20000"
+          },
+          {
+            "concurrence": "58644/59005",
+            "probability": "11801/16000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "7239/80000"
+          },
+          {
+            "concurrence": "162/181",
+            "probability": "3439/20000"
+          },
+          {
+            "concurrence": "58644/59005",
+            "probability": "11801/16000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "7239/80000"
+          },
+          {
+            "concurrence": "70956/72761",
+            "probability": "72761/80000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 9,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "861821/6400000"
+          },
+          {
+            "concurrence": "162/181",
+            "probability": "196023/8000000"
+          },
+          {
+            "concurrence": "58644/59005",
+            "probability": "672657/3200000"
+          },
+          {
+            "concurrence": "20173374/20180233",
+            "probability": "20180233/32000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "861821/6400000"
+          },
+          {
+            "concurrence": "162/181",
+            "probability": "196023/8000000"
+          },
+          {
+            "concurrence": "58644/59005",
+            "probability": "672657/3200000"
+          },
+          {
+            "concurrence": "20173374/20180233",
+            "probability": "20180233/32000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "861821/6400000"
+          },
+          {
+            "concurrence": "27560574/27690895",
+            "probability": "5538179/6400000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "cavity",
+      "module_arity": 2,
+      "depth": 3,
+      "raw_edge_copies": 14,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "33020466871/320000000000"
+          },
+          {
+            "concurrence": "729/905",
+            "probability": "24894921/800000000"
+          },
+          {
+            "concurrence": "263898/295025",
+            "probability": "85427439/640000000"
+          },
+          {
+            "concurrence": "659745/675233",
+            "probability": "243759113/10000000000"
+          },
+          {
+            "concurrence": "453900915/459379267",
+            "probability": "8728206073/40000000000"
+          },
+          {
+            "concurrence": "155713014900/156681905029",
+            "probability": "156681905029/320000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "33020466871/320000000000"
+          },
+          {
+            "concurrence": "319302/363805",
+            "probability": "526716879/3200000000"
+          },
+          {
+            "concurrence": "232327328220/234307845229",
+            "probability": "234307845229/320000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "33020466871/320000000000"
+          },
+          {
+            "concurrence": "278555871780/286979533129",
+            "probability": "286979533129/320000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 2,
+      "root_degree": 3,
+      "geometry": "root",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 21,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "7994212766431557/51200000000000000"
+          },
+          {
+            "concurrence": "729/905",
+            "probability": "540642999357/128000000000000"
+          },
+          {
+            "concurrence": "263898/295025",
+            "probability": "1855227692763/102400000000000"
+          },
+          {
+            "concurrence": "659745/675233",
+            "probability": "5293716657021/800000000000000"
+          },
+          {
+            "concurrence": "453900915/459379267",
+            "probability": "189550451287341/3200000000000000"
+          },
+          {
+            "concurrence": "155713014900/156681905029",
+            "probability": "3402660931514793/25600000000000000"
+          },
+          {
+            "concurrence": "544657041/546019985",
+            "probability": "749030215423/200000000000000"
+          },
+          {
+            "concurrence": "372833906859/373316001835",
+            "probability": "80860245997461/1600000000000000"
+          },
+          {
+            "concurrence": "255141387250641/255311911913345",
+            "probability": "2910555795812133/12800000000000000"
+          },
+          {
+            "concurrence": "87287273594215542/87317432237260925",
+            "probability": "3492697289490437/10240000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "7994212766431557/51200000000000000"
+          },
+          {
+            "concurrence": "319302/363805",
+            "probability": "11438710461243/512000000000000"
+          },
+          {
+            "concurrence": "232327328220/234307845229",
+            "probability": "5088463474838193/25600000000000000"
+          },
+          {
+            "concurrence": "159336807240387258/159424946188838785",
+            "probability": "31884989237767757/51200000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "7994212766431557/51200000000000000"
+          },
+          {
+            "concurrence": "214811059512387258/216028936167842215",
+            "probability": "43205787233568443/51200000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "12/25"
+          },
+          {
+            "concurrence": "63/65",
+            "probability": "13/25"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "12/25"
+          },
+          {
+            "concurrence": "63/65",
+            "probability": "13/25"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "12/25"
+          },
+          {
+            "concurrence": "63/65",
+            "probability": "13/25"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 1,
+      "raw_edge_copies": 4,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "368/625"
+          },
+          {
+            "concurrence": "255/257",
+            "probability": "257/625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "368/625"
+          },
+          {
+            "concurrence": "255/257",
+            "probability": "257/625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "368/625"
+          },
+          {
+            "concurrence": "255/257",
+            "probability": "257/625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 12,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "3019836/9765625"
+          },
+          {
+            "concurrence": "189/325",
+            "probability": "5616/15625"
+          },
+          {
+            "concurrence": "61425/70673",
+            "probability": "2544228/9765625"
+          },
+          {
+            "concurrence": "16660161/17289025",
+            "probability": "691561/9765625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "3019836/9765625"
+          },
+          {
+            "concurrence": "189/325",
+            "probability": "5616/15625"
+          },
+          {
+            "concurrence": "61425/70673",
+            "probability": "2544228/9765625"
+          },
+          {
+            "concurrence": "16660161/17289025",
+            "probability": "691561/9765625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "3019836/9765625"
+          },
+          {
+            "concurrence": "122972661/168644725",
+            "probability": "6745789/9765625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 2,
+      "raw_edge_copies": 16,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "54193788848/152587890625"
+          },
+          {
+            "concurrence": "189/325",
+            "probability": "89856/390625"
+          },
+          {
+            "concurrence": "61425/70673",
+            "probability": "61061472/244140625"
+          },
+          {
+            "concurrence": "16660161/17289025",
+            "probability": "33194928/244140625"
+          },
+          {
+            "concurrence": "4341089025/4383851777",
+            "probability": "4383851777/152587890625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "54193788848/152587890625"
+          },
+          {
+            "concurrence": "189/325",
+            "probability": "89856/390625"
+          },
+          {
+            "concurrence": "61425/70673",
+            "probability": "61061472/244140625"
+          },
+          {
+            "concurrence": "16660161/17289025",
+            "probability": "33194928/244140625"
+          },
+          {
+            "concurrence": "4341089025/4383851777",
+            "probability": "4383851777/152587890625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "54193788848/152587890625"
+          },
+          {
+            "concurrence": "77914782225/98394101777",
+            "probability": "98394101777/152587890625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 39,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "5943315427562170160390172/14551915228366851806640625"
+          },
+          {
+            "concurrence": "567/1625",
+            "probability": "153643810698263808/1490116119384765625"
+          },
+          {
+            "concurrence": "36855/70673",
+            "probability": "69605570727425628864/931322574615478515625"
+          },
+          {
+            "concurrence": "49980483/86445125",
+            "probability": "18919883791008193968/931322574615478515625"
+          },
+          {
+            "concurrence": "921375/1481057",
+            "probability": "2504055091821548544/37252902984619140625"
+          },
+          {
+            "concurrence": "49980483/67870205",
+            "probability": "3824987433821978112/37252902984619140625"
+          },
+          {
+            "concurrence": "65116335375/84406130993",
+            "probability": "660681808398833567616/23283064365386962890625"
+          },
+          {
+            "concurrence": "1168496847/1464568625",
+            "probability": "944606551928832/59604644775390625"
+          },
+          {
+            "concurrence": "2604653415/3176481977",
+            "probability": "37295463591703561536/931322574615478515625"
+          },
+          {
+            "concurrence": "3359102878467/3975683510045",
+            "probability": "518655406531978913184/23283064365386962890625"
+          },
+          {
+            "concurrence": "59850345555/69314008493",
+            "probability": "1397051012267744256/37252902984619140625"
+          },
+          {
+            "concurrence": "4320569100495375/4985404158589457",
+            "probability": "45165308857974454407156/14551915228366851806640625"
+          },
+          {
+            "concurrence": "76836160628703/87040462510625",
+            "probability": "77970428522797824/7450580596923828125"
+          },
+          {
+            "concurrence": "3016813540167/3319310849465",
+            "probability": "1115033522347001088/37252902984619140625"
+          },
+          {
+            "concurrence": "3856377363852195/4182548517956957",
+            "probability": "390281967307599571584/23283064365386962890625"
+          },
+          {
+            "concurrence": "4923824473112603247/5275522218844372625",
+            "probability": "54696614364978455376/23283064365386962890625"
+          },
+          {
+            "concurrence": "150573957030315/160243006185173",
+            "probability": "7476297696575431488/931322574615478515625"
+          },
+          {
+            "concurrence": "191960846746303383/202386608645655785",
+            "probability": "157375826882861938416/23283064365386962890625"
+          },
+          {
+            "concurrence": "244542325152062037555/255784021149374870093",
+            "probability": "27624674284132485970044/14551915228366851806640625"
+          },
+          {
+            "concurrence": "311332521879984956682303/323454008071209907906625",
+            "probability": "2587632064569679263253/14551915228366851806640625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "5943315427562170160390172/14551915228366851806640625"
+          },
+          {
+            "concurrence": "368917983/843223625",
+            "probability": "184552836204848702832/931322574615478515625"
+          },
+          {
+            "concurrence": "311080358952948375/423563279969464457",
+            "probability": "3837274923389603003907156/14551915228366851806640625"
+          },
+          {
+            "concurrence": "209285209430902731135994803/235960851464289707574162125",
+            "probability": "1887686811714317660593297/14551915228366851806640625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "5943315427562170160390172/14551915228366851806640625"
+          },
+          {
+            "concurrence": "719266810128590109065682303/1076074975100585205781306625",
+            "probability": "8608599800804681646250453/14551915228366851806640625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 3,
+      "raw_edge_copies": 52,
+      "edge_c": "3/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "1182533893998802812197494875499667888/2220446049250313080847263336181640625"
+          },
+          {
+            "concurrence": "567/1625",
+            "probability": "618638814298402913193984/14551915228366851806640625"
+          },
+          {
+            "concurrence": "36855/70673",
+            "probability": "280263211044301468488195072/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "49980483/86445125",
+            "probability": "76179928250537360586065664/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "921375/1481057",
+            "probability": "15123671424532035737837568/363797880709171295166015625"
+          },
+          {
+            "concurrence": "49980483/67870205",
+            "probability": "23101669504406454187659264/363797880709171295166015625"
+          },
+          {
+            "concurrence": "65116335375/84406130993",
+            "probability": "3990301419095799930990461952/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "1168496847/1464568625",
+            "probability": "11410227485402225246208/582076609134674072265625"
+          },
+          {
+            "concurrence": "2604653415/3176481977",
+            "probability": "225252367181831432909256192/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "3359102878467/3975683510045",
+            "probability": "3132508536479810146547835648/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "59850345555/69314008493",
+            "probability": "16875459762730302972248064/363797880709171295166015625"
+          },
+          {
+            "concurrence": "4320569100495375/4985404158589457",
+            "probability": "272783651280860288998176692832/142108547152020037174224853515625"
+          },
+          {
+            "concurrence": "76836160628703/87040462510625",
+            "probability": "941831627954286758547456/72759576141834259033203125"
+          },
+          {
+            "concurrence": "1364608893375/1521230863937",
+            "probability": "52982215577537296269312/14551915228366851806640625"
+          },
+          {
+            "concurrence": "3016813540167/3319310849465",
+            "probability": "13468873487961113510326272/363797880709171295166015625"
+          },
+          {
+            "concurrence": "3856377363852195/4182548517956957",
+            "probability": "4714350140105249039415760896/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "68278927171203/73285204865405",
+            "probability": "170161002070565185585152/14551915228366851806640625"
+          },
+          {
+            "concurrence": "4923824473112603247/5275522218844372625",
+            "probability": "660699220549916315075353344/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "150573957030315/160243006185173",
+            "probability": "90308771723342258891983872/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "87105351632583375/92503427328120113",
+            "probability": "29831085426268376009588736/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "191960846746303383/202386608645655785",
+            "probability": "1900996750202537058633679104/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "3392185627209015/3552206703827657",
+            "probability": "5154920537808551563911168/363797880709171295166015625"
+          },
+          {
+            "concurrence": "244542325152062037555/255784021149374870093",
+            "probability": "333687943565990039607335171136/142108547152020037174224853515625"
+          },
+          {
+            "concurrence": "4319059112970705747/4491603653492124845",
+            "probability": "72424025875812756131131392/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "311332521879984956682303/323454008071209907906625",
+            "probability": "31256897853367367790499546032/142108547152020037174224853515625"
+          },
+          {
+            "concurrence": "5496217933446369777375/5682266040938475778337",
+            "probability": "6362683305744612621938185728/5684341886080801486968994140625"
+          },
+          {
+            "concurrence": "167770232340627483/172885159343547365",
+            "probability": "2787654526041327849713664/363797880709171295166015625"
+          },
+          {
+            "concurrence": "213344791532414913735/218860019577172334393",
+            "probability": "1470403162568527550415332352/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "271205409181898181184803/277152266364476669597405",
+            "probability": "10344652911600818797389222144/5684341886080801486968994140625"
+          },
+          {
+            "concurrence": "8273634629079001455/8437128581238495377",
+            "probability": "14171136159105476651135232/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "344656885315675786195899375/351069151510833785393565713",
+            "probability": "606647493810720781160081552064/3552713678800500929355621337890625"
+          },
+          {
+            "concurrence": "10512703691868571471467/10688992899824721236885",
+            "probability": "398964522187377755222485248/227373675443232059478759765625"
+          },
+          {
+            "concurrence": "13354729922465945608701015/13544815760084508294086057",
+            "probability": "105324487350417136494813179232/142108547152020037174224853515625"
+          },
+          {
+            "concurrence": "16961850393144308999753532147/17166812603151731700005592845",
+            "probability": "494404202970769872960161073936/3552713678800500929355621337890625"
+          },
+          {
+            "concurrence": "21539783161082752085039952261375/21760785988318232778971133972737",
+            "probability": "21760785988318232778971133972737/2220446049250313080847263336181640625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "1182533893998802812197494875499667888/2220446049250313080847263336181640625"
+          },
+          {
+            "concurrence": "368917983/843223625",
+            "probability": "743092398231340649820500736/9094947017729282379150390625"
+          },
+          {
+            "concurrence": "311080358952948375/423563279969464457",
+            "probability": "23175881911098330353813940692832/142108547152020037174224853515625"
+          },
+          {
+            "concurrence": "209285209430902731135994803/235960851464289707574162125",
+            "probability": "22802018362960472747581678557168/142108547152020037174224853515625"
+          },
+          {
+            "concurrence": "131762217172189171708406809918407375/138088420932393069355378722400722737",
+            "probability": "138088420932393069355378722400722737/2220446049250313080847263336181640625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "1182533893998802812197494875499667888/2220446049250313080847263336181640625"
+          },
+          {
+            "concurrence": "21434991435715082622939934917217875/28051679871662439693236985423837101",
+            "probability": "1037912155251510268649768460681972737/2220446049250313080847263336181640625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "806/1875"
+          },
+          {
+            "concurrence": "236131/240525",
+            "probability": "1069/1875"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "806/1875"
+          },
+          {
+            "concurrence": "236131/240525",
+            "probability": "1069/1875"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "806/1875"
+          },
+          {
+            "concurrence": "236131/240525",
+            "probability": "1069/1875"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 1,
+      "raw_edge_copies": 4,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "16835728/31640625"
+          },
+          {
+            "concurrence": "14747775/14804897",
+            "probability": "14804897/31640625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "16835728/31640625"
+          },
+          {
+            "concurrence": "14747775/14804897",
+            "probability": "14804897/31640625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "16835728/31640625"
+          },
+          {
+            "concurrence": "14747775/14804897",
+            "probability": "14804897/31640625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 12,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "178084392418656646/625705718994140625"
+          },
+          {
+            "concurrence": "11570419/18039375",
+            "probability": "694460884/2197265625"
+          },
+          {
+            "concurrence": "208723127248125/229646823113093",
+            "probability": "185095339429152958/625705718994140625"
+          },
+          {
+            "concurrence": "3211172364519507658921/3278849598473437625625",
+            "probability": "64767399476018521/625705718994140625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "178084392418656646/625705718994140625"
+          },
+          {
+            "concurrence": "11570419/18039375",
+            "probability": "694460884/2197265625"
+          },
+          {
+            "concurrence": "208723127248125/229646823113093",
+            "probability": "185095339429152958/625705718994140625"
+          },
+          {
+            "concurrence": "3211172364519507658921/3278849598473437625625",
+            "probability": "64767399476018521/625705718994140625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "178084392418656646/625705718994140625"
+          },
+          {
+            "concurrence": "18149232999664527190171/22660829657883876436875",
+            "probability": "447621326575483979/625705718994140625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 2,
+      "raw_edge_copies": 16,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "339263481864798988535933369488/1002259575761854648590087890625"
+          },
+          {
+            "concurrence": "11570419/18039375",
+            "probability": "2238941890016/12359619140625"
+          },
+          {
+            "concurrence": "208723127248125/229646823113093",
+            "probability": "298373687159794568296/1173198223114013671875"
+          },
+          {
+            "concurrence": "3211172364519507658921/3278849598473437625625",
+            "probability": "208810095910683711704/1173198223114013671875"
+          },
+          {
+            "concurrence": "47932603082761763586747200625/48151503607086603077592021137",
+            "probability": "48151503607086603077592021137/1002259575761854648590087890625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "339263481864798988535933369488/1002259575761854648590087890625"
+          },
+          {
+            "concurrence": "11570419/18039375",
+            "probability": "2238941890016/12359619140625"
+          },
+          {
+            "concurrence": "208723127248125/229646823113093",
+            "probability": "298373687159794568296/1173198223114013671875"
+          },
+          {
+            "concurrence": "3211172364519507658921/3278849598473437625625",
+            "probability": "208810095910683711704/1173198223114013671875"
+          },
+          {
+            "concurrence": "47932603082761763586747200625/48151503607086603077592021137",
+            "probability": "48151503607086603077592021137/1002259575761854648590087890625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "339263481864798988535933369488/1002259575761854648590087890625"
+          },
+          {
+            "concurrence": "570763218249339552119953580625/662996093897055660054154521137",
+            "probability": "662996093897055660054154521137/1002259575761854648590087890625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 39,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "448654546017814844188647083373209597640122234243335010882432876666/1177176863913671318198172870139739387695954064838588237762451171875"
+          },
+          {
+            "concurrence": "566950531/1352953125",
+            "probability": "22024167769846296132630088248985587322235344/286748764732891459061647765338420867919921875"
+          },
+          {
+            "concurrence": "136365776468775/229646823113093",
+            "probability": "5870123001779191506603784953722557516106923790636728/81656191207139794396852039426448754966259002685546875"
+          },
+          {
+            "concurrence": "157347445861455875287129/245913719885507821921875",
+            "probability": "2054036598663902571008322086301775533451293887701636/81656191207139794396852039426448754966259002685546875"
+          },
+          {
+            "concurrence": "767057492636859375/1075957531524223793",
+            "probability": "80865105228885435588729515047284882874249121888/1612961801622514457221768680028617382049560546875"
+          },
+          {
+            "concurrence": "157347445861455875287129/194007018178190346967575",
+            "probability": "160803650107541088672439332766442056102218816224/1612961801622514457221768680028617382049560546875"
+          },
+          {
+            "concurrence": "176152316329149481181295962296875/210958976891059305404125925562437",
+            "probability": "48811701723485710284604937902167269506376009984524012144/1377948226620484030446878165321322740055620670318603515625"
+          },
+          {
+            "concurrence": "823903762774405650197990479/945301878700490303383640625",
+            "probability": "68258143525861432280649020399384118976/5664173130526251043193042278289794921875"
+          },
+          {
+            "concurrence": "31315967347404352210008171075/35666644178934067414209013637",
+            "probability": "4126275218994037337179785091509212143429513552233272/81656191207139794396852039426448754966259002685546875"
+          },
+          {
+            "concurrence": "34834278211777421969479120958220616561/38965055580952941613006315446281753175",
+            "probability": "49714568963970771911130574331953395850634122520246692856/1377948226620484030446878165321322740055620670318603515625"
+          },
+          {
+            "concurrence": "38693895726274167116006021889433985166231046875/42615888173525896412181562114298319883398289133",
+            "probability": "7589224552763774567857752668802417140869298459909150946560027918/1177176863913671318198172870139739387695954064838588237762451171875"
+          },
+          {
+            "concurrence": "161438050281438356675836169430225/175845309749380298850861216968687",
+            "probability": "59814434073875983629137558827197433505570718112/1612961801622514457221768680028617382049560546875"
+          },
+          {
+            "concurrence": "178964565410557060753861713413964669894211/192643628155626370470475905987792891328125",
+            "probability": "12847533741103258110916112266635806459032220944/967777080973508674333061208017170429229736328125"
+          },
+          {
+            "concurrence": "31295129370651703747803404278969625311/33004951008270732317094955254328428225",
+            "probability": "61906569916450042156796081546402684845892693776/1612961801622514457221768680028617382049560546875"
+          },
+          {
+            "concurrence": "34610202257904729295778179185650259776904444525/36233603121608956336333344274229537481500632883",
+            "probability": "37944308631985404205118520486784608255867417971451907856/1377948226620484030446878165321322740055620670318603515625"
+          },
+          {
+            "concurrence": "38256063785151953059754958171619514931078228724999306999/39797411903746086758644842619666870123967083098306515625",
+            "probability": "20427718699853426423734519292894741206797811354588801252/4133844679861452091340634495963968220166862010955810546875"
+          },
+          {
+            "concurrence": "6027661020770310778688074359400308248034825/6230578864998449283221834974002787412966183",
+            "probability": "3262372315222958874435410588048047491870617603066728/244968573621419383190556118279346264898777008056640625"
+          },
+          {
+            "concurrence": "6656540693108970898363670089526207831271473768171899/6849202311334648319810768238011173948002170600601525",
+            "probability": "19775503967671980426171503266971675550597058223521654644/1377948226620484030446878165321322740055620670318603515625"
+          },
+          {
+            "concurrence": "7348639454048746676710368209328171930860938300623170552778225/7531563234254122408552587163549997969418744766151873085373247",
+            "probability": "6070439966808822661293385253821298363351508281518409706810837082/1177176863913671318198172870139739387695954064838588237762451171875"
+          },
+          {
+            "concurrence": "8110430496065878732412163261227323267948080067230029457160564724179891/8284108624967658110843206014734740540562005453810717197231250935328125",
+            "probability": "727274282576035828661131940936931954178283057673368862308367709/1177176863913671318198172870139739387695954064838588237762451171875"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "448654546017814844188647083373209597640122234243335010882432876666/1177176863913671318198172870139739387695954064838588237762451171875"
+          },
+          {
+            "concurrence": "889312416983561832318379/1699562224341290732765625",
+            "probability": "14195885500528230749755597014051869439366641809588364/81656191207139794396852039426448754966259002685546875"
+          },
+          {
+            "concurrence": "1511441789542911805626428158287136353832186921875/1839694164704530202736116426576256173541601414133",
+            "probability": "327620817557554309460868225951247748517323247393936301645778777918/1177176863913671318198172870139739387695954064838588237762451171875"
+          },
+          {
+            "concurrence": "2102426116960936425987219426344966710206500035217910077666379681423398641/2235409328830645556637987881550351059862059656591475249192014506525609375",
+            "probability": "196249927359617716906490019779454688382951739398977250957872329791/1177176863913671318198172870139739387695954064838588237762451171875"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "448654546017814844188647083373209597640122234243335010882432876666/1177176863913671318198172870139739387695954064838588237762451171875"
+          },
+          {
+            "concurrence": "6388150061813880034962776653708803953784877501295779835676290264919492391/8298324527282490149264754664887503389854709445374056287430208393865015625",
+            "probability": "728522317895856474009525786766529790055831830595253226880018295209/1177176863913671318198172870139739387695954064838588237762451171875"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 3,
+      "raw_edge_copies": 52,
+      "edge_c": "49/75",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "15826869157888786469902558290429894619897523001386275764669154874159997255429000466603365287561968/31855593174015241387412701658164476876640257457362270993896091741959253340610302984714508056640625"
+          },
+          {
+            "concurrence": "566950531/1352953125",
+            "probability": "15688642143278551158786123604546507360190032831272073366784896/538261026023626574393311783328641695334226824343204498291015625"
+          },
+          {
+            "concurrence": "136365776468775/229646823113093",
+            "probability": "4181509152778512980949709508515429006286731497925170761259818995577152/153278237488759286223720425799445232772910685525857843458652496337890625"
+          },
+          {
+            "concurrence": "157347445861455875287129/245913719885507821921875",
+            "probability": "1463167438714980699452525589313376748535892889136966511403118305891424/153278237488759286223720425799445232772910685525857843458652496337890625"
+          },
+          {
+            "concurrence": "767057492636859375/1075957531524223793",
+            "probability": "28801626265113594736072593042954227576709375597188698468150535296/1009239423794299826987459593741203178751675295643508434295654296875"
+          },
+          {
+            "concurrence": "157347445861455875287129/194007018178190346967575",
+            "probability": "57273240656207412419660274446779110517340120598619077132860449408/1009239423794299826987459593741203178751675295643508434295654296875"
+          },
+          {
+            "concurrence": "176152316329149481181295962296875/210958976891059305404125925562437",
+            "probability": "17385204488695296331657928446371244819005474087994688134096382557340618048/862190085874270985008427395121879434347622606082950369454920291900634765625"
+          },
+          {
+            "concurrence": "823903762774405650197990479/945301878700490303383640625",
+            "probability": "48622840069713979498689262650370270343553433232628457984/3544105521143220242918925322328504989854991436004638671875"
+          },
+          {
+            "concurrence": "31315967347404352210008171075/35666644178934067414209013637",
+            "probability": "1469650430653425068947840376589084664747423099751787134960302930251424/51092745829586428741240141933148410924303561841952614486217498779296875"
+          },
+          {
+            "concurrence": "34834278211777421969479120958220616561/38965055580952941613006315446281753175",
+            "probability": "17706777616608279042712129145723325980529599717216877389502102151370241952/862190085874270985008427395121879434347622606082950369454920291900634765625"
+          },
+          {
+            "concurrence": "38693895726274167116006021889433985166231046875/42615888173525896412181562114298319883398289133",
+            "probability": "2703044886815376021085885034778963924160912329177415078305795326549204763632486056/736566296018371345395871372317011844889941656056020491405433858744800090789794921875"
+          },
+          {
+            "concurrence": "161438050281438356675836169430225/175845309749380298850861216968687",
+            "probability": "42608068599647991919015804696925305044088644156916668258325489408/1009239423794299826987459593741203178751675295643508434295654296875"
+          },
+          {
+            "concurrence": "178964565410557060753861713413964669894211/192643628155626370470475905987792891328125",
+            "probability": "9151780961450258061294747185584060110382521643461888297383975296/605543654276579896192475756244721907251005177386105060577392578125"
+          },
+          {
+            "concurrence": "825321286314715680958367118170109375/873030903327023305792122807336348737",
+            "probability": "155492680910057840252228838635423389322682465414674463809792/59806780669291841599256864814293521703802980482578277587890625"
+          },
+          {
+            "concurrence": "31295129370651703747803404278969625311/33004951008270732317094955254328428225",
+            "probability": "44098375561176373929811494904385582096431421885270424976660941184/1009239423794299826987459593741203178751675295643508434295654296875"
+          },
+          {
+            "concurrence": "34610202257904729295778179185650259776904444525/36233603121608956336333344274229537481500632883",
+            "probability": "27029156593892437789594530617191187262735443915524997585535852181176043904/862190085874270985008427395121879434347622606082950369454920291900634765625"
+          },
+          {
+            "concurrence": "38256063785151953059754958171619514931078228724999306999/39797411903746086758644842619666870123967083098306515625",
+            "probability": "14551431492650512520398449743423594197582153946754428731296492101291683168/2586570257622812955025282185365638303042867818248851108364760875701904296875"
+          },
+          {
+            "concurrence": "159056853179224895756935807093177844112961/164718924836341608952419651783280067498175",
+            "probability": "647092348724596666326275187732010292745342435111064046520832/59806780669291841599256864814293521703802980482578277587890625"
+          },
+          {
+            "concurrence": "6027661020770310778688074359400308248034825/6230578864998449283221834974002787412966183",
+            "probability": "2323910366399707308357332569639852579207948513207602491831406634697152/153278237488759286223720425799445232772910685525857843458652496337890625"
+          },
+          {
+            "concurrence": "175675037656539502356795547851881589014735977921875/181050927057096121430319627982003848293467379708333",
+            "probability": "198550504582911793818433181099366493447589164439117146691103329371392/51092745829586428741240141933148410924303561841952614486217498779296875"
+          },
+          {
+            "concurrence": "6656540693108970898363670089526207831271473768171899/6849202311334648319810768238011173948002170600601525",
+            "probability": "14086834435422393814783587201693106800710986454950486637748042758509456096/862190085874270985008427395121879434347622606082950369454920291900634765625"
+          },
+          {
+            "concurrence": "7348639454048746676710368209328171930860938300623170552778225/7531563234254122408552587163549997969418744766151873085373247",
+            "probability": "4324202452812317600483149860537657152154927563052810422504109503465170212810187888/736566296018371345395871372317011844889941656056020491405433858744800090789794921875"
+          },
+          {
+            "concurrence": "30526508789535291475550336481866534387577842175/31198470910758233695161970386324158973147221633",
+            "probability": "17106988188999600138512824913179134604725658709882446581265415296/1009239423794299826987459593741203178751675295643508434295654296875"
+          },
+          {
+            "concurrence": "8110430496065878732412163261227323267948080067230029457160564724179891/8284108624967658110843206014734740540562005453810717197231250935328125",
+            "probability": "518064794937070984730693022946534425445349709584673997600298205538219883138576056/736566296018371345395871372317011844889941656056020491405433858744800090789794921875"
+          },
+          {
+            "concurrence": "33684320915776857411121070482657860006622928768170400749/34322319560763538862441721962518636031852413654120701075",
+            "probability": "207553142253216968442462555926654961047285278893014510909885635988608/17030915276528809580413380644382803641434520613984204828739166259765625"
+          },
+          {
+            "concurrence": "37160912429787614134517272378084236048438811381029291130742484375/37766664239523618494772404426346975756663816326583146300210072297",
+            "probability": "31877098919225062635381941303443093483062617870049296347940096663810597326624/14549457699128322872017212292681715454616131477649787484551779925823211669921875"
+          },
+          {
+            "concurrence": "5843786405220065005273201167044135844701642664735649/5923533381186167401450609468870427295935143274706975",
+            "probability": "11940218320913326156508488227593557430735354073760072483195969408/1009239423794299826987459593741203178751675295643508434295654296875"
+          },
+          {
+            "concurrence": "6444573209884527163045078853075941054235705084583659903697075/6520289475729337228377404042316831323111922339442294582921997",
+            "probability": "11006951065712016931389001725514251600974294455202430616936672409410058048/862190085874270985008427395121879434347622606082950369454920291900634765625"
+          },
+          {
+            "concurrence": "7106194244386998903528272811254829779103234760391791659593123832773641/7178083527259854492514589059621991037964824710819557545630152254517175",
+            "probability": "66817636001313354017385978811365208294597144779829459788171904169822377166752/14549457699128322872017212292681715454616131477649787484551779925823211669921875"
+          },
+          {
+            "concurrence": "7834856034267362230328543790041976662187211647585980268184264558961236859296875/7903111764186294711659797417232842949444686904773416945184043111622508680556373",
+            "probability": "20536583656155711005215296619765900649221794488277533962406324123448000196807679720912/37288668735930049360665988223548724647553296337836037377400089098955504596233367919921875"
+          },
+          {
+            "concurrence": "1116935464498988766806593255317178494789937645686103949775/1126399658945193487753178594021131345978659527201459311697",
+            "probability": "475370992829180594619669505208388187746885365342817544730240442205712/153278237488759286223720425799445232772910685525857843458652496337890625"
+          },
+          {
+            "concurrence": "1231325107236189521764218465270150528993994567380315226398060727741/1240310945934329122995768552163796698733361516999120904571154610275",
+            "probability": "3848503805561084624130738689882696694137759467973547684843621906363801952/862190085874270985008427395121879434347622606082950369454920291900634765625"
+          },
+          {
+            "concurrence": "1357319586644285290896908937887996377854451390405248458879165402272519331175/1365851247481131604548721423787972818380954904446032989639083054747305023673",
+            "probability": "1774612282017304822105226381727847019683460040609406174514350718707640492717666056/736566296018371345395871372317011844889941656056020491405433858744800090789794921875"
+          },
+          {
+            "concurrence": "1496101751248233329775170288210278438254955666729069804201843775285634116223205604869/1504202190069825707944677384445190766656098764970199850713876418795908379606891522075",
+            "probability": "21553546047933858144060621722005755696441166303395219194229055885324482737122747854088/37288668735930049360665988223548724647553296337836037377400089098955504596233367919921875"
+          },
+          {
+            "concurrence": "1648974733268971504690201611367805898378348907327658656318074397055193559017310540162526109375/1656665745647121308993022389935145017163998900558487461250178239026275433143563396134956578657",
+            "probability": "1656665745647121308993022389935145017163998900558487461250178239026275433143563396134956578657/31855593174015241387412701658164476876640257457362270993896091741959253340610302984714508056640625"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "15826869157888786469902558290429894619897523001386275764669154874159997255429000466603365287561968/31855593174015241387412701658164476876640257457362270993896091741959253340610302984714508056640625"
+          },
+          {
+            "concurrence": "889312416983561832318379/1699562224341290732765625",
+            "probability": "10112262576825549850228439827404744764814239205029848790001292451468576/153278237488759286223720425799445232772910685525857843458652496337890625"
+          },
+          {
+            "concurrence": "1511441789542911805626428158287136353832186921875/1839694164704530202736116426576256173541601414133",
+            "probability": "116688308476881233691484329944759473321591907777857508834181451633392158154257486056/736566296018371345395871372317011844889941656056020491405433858744800090789794921875"
+          },
+          {
+            "concurrence": "2102426116960936425987219426344966710206500035217910077666379681423398641/2235409328830645556637987881550351059862059656591475249192014506525609375",
+            "probability": "139796196304172091335366340914963078342270332894364191821223932723107355834023763944/736566296018371345395871372317011844889941656056020491405433858744800090789794921875"
+          },
+          {
+            "concurrence": "2780590640512667466788148518148635227477639238904543221995730156279119950868843375034488391859375/2834465451412289401996157080866328441553435591750148375103230100729401550362087697249326362828657",
+            "probability": "2834465451412289401996157080866328441553435591750148375103230100729401550362087697249326362828657/31855593174015241387412701658164476876640257457362270993896091741959253340610302984714508056640625"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "15826869157888786469902558290429894619897523001386275764669154874159997255429000466603365287561968/31855593174015241387412701658164476876640257457362270993896091741959253340610302984714508056640625"
+          },
+          {
+            "concurrence": "187846463888782775840838385314686881605185115581685068234379918179274048653489577465577795734375/219571561864745957774111552982665510366338828164054729167492285860263781988784966001522503686009",
+            "probability": "16028724016126454917510143367734582256742734455975995229226936867799256085181302518111142769078657/31855593174015241387412701658164476876640257457362270993896091741959253340610302984714508056640625"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "153/400"
+          },
+          {
+            "concurrence": "2443/2470",
+            "probability": "247/400"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "153/400"
+          },
+          {
+            "concurrence": "2443/2470",
+            "probability": "247/400"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "153/400"
+          },
+          {
+            "concurrence": "2443/2470",
+            "probability": "247/400"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 1,
+      "raw_edge_copies": 4,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "38199/80000"
+          },
+          {
+            "concurrence": "41720/41801",
+            "probability": "41801/80000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "38199/80000"
+          },
+          {
+            "concurrence": "41720/41801",
+            "probability": "41801/80000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "38199/80000"
+          },
+          {
+            "concurrence": "41720/41801",
+            "probability": "41801/80000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 12,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "670237460541/2560000000000"
+          },
+          {
+            "concurrence": "17101/24700",
+            "probability": "17346069/64000000"
+          },
+          {
+            "concurrence": "844789400/902534201",
+            "probability": "414263198259/1280000000000"
+          },
+          {
+            "concurrence": "36300535551301/36739338294100",
+            "probability": "367393382941/2560000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "670237460541/2560000000000"
+          },
+          {
+            "concurrence": "17101/24700",
+            "probability": "17346069/64000000"
+          },
+          {
+            "concurrence": "844789400/902534201",
+            "probability": "414263198259/1280000000000"
+          },
+          {
+            "concurrence": "36300535551301/36739338294100",
+            "probability": "367393382941/2560000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "670237460541/2560000000000"
+          },
+          {
+            "concurrence": "161890279551301/188976253945900",
+            "probability": "1889762539459/2560000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 2,
+      "raw_edge_copies": 16,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "6553407870984931599/20480000000000000000"
+          },
+          {
+            "concurrence": "17101/24700",
+            "probability": "884649519/6400000000"
+          },
+          {
+            "concurrence": "844789400/902534201",
+            "probability": "63382269333627/256000000000000"
+          },
+          {
+            "concurrence": "36300535551301/36739338294100",
+            "probability": "56211187589973/256000000000000"
+          },
+          {
+            "concurrence": "1524902652284538800/1528237114327068401",
+            "probability": "1528237114327068401/20480000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "6553407870984931599/20480000000000000000"
+          },
+          {
+            "concurrence": "17101/24700",
+            "probability": "884649519/6400000000"
+          },
+          {
+            "concurrence": "844789400/902534201",
+            "probability": "63382269333627/256000000000000"
+          },
+          {
+            "concurrence": "36300535551301/36739338294100",
+            "probability": "56211187589973/256000000000000"
+          },
+          {
+            "concurrence": "1524902652284538800/1528237114327068401",
+            "probability": "1528237114327068401/20480000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "6553407870984931599/20480000000000000000"
+          },
+          {
+            "concurrence": "12674203764131781200/13926592129015068401",
+            "probability": "13926592129015068401/20480000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 39,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "23366872474757599554500037976446725965200273/67108864000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "119707/247000",
+            "probability": "23376512464459273785722020502967/419430400000000000000000000000000"
+          },
+          {
+            "concurrence": "591352580/902534201",
+            "probability": "558283771249167568025108332215367137/8388608000000000000000000000000000000"
+          },
+          {
+            "concurrence": "254103748859107/367393382941000",
+            "probability": "495119441510358665496864624303224463/16777216000000000000000000000000000000"
+          },
+          {
+            "concurrence": "59135258000/75338765849",
+            "probability": "747096473710659136157746055995383/20971520000000000000000000000000000"
+          },
+          {
+            "concurrence": "254103748859107/293714990941060",
+            "probability": "951837632904278673726288534800667/10485760000000000000000000000000000"
+          },
+          {
+            "concurrence": "106743185659917716000/121164163051104121649",
+            "probability": "17109142966117291045183900276963676229/419430400000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1067431856599177160/1164265857847364801",
+            "probability": "493205016505040825286279600561657663/8388608000000000000000000000000000000"
+          },
+          {
+            "concurrence": "23624986369486243/25687579494109000",
+            "probability": "8896834918572616641749794047/1048576000000000000000000000000"
+          },
+          {
+            "concurrence": "446596348824747135598507/481850000800847446087060",
+            "probability": "22235377453857511968401498135208157821/419430400000000000000000000000000000000"
+          },
+          {
+            "concurrence": "186712071822675179812587374000/199546613013084391813617837449",
+            "probability": "401230845496342041524648006261033668799727/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "97923366388780898420/102965600227118941649",
+            "probability": "699252984190662820743783294469017/20971520000000000000000000000000000"
+          },
+          {
+            "concurrence": "40869765324358196942236843/42705454799414488076515000",
+            "probability": "126369665064022045821090744864861/8388608000000000000000000000000000"
+          },
+          {
+            "concurrence": "403026441625331256753307/415352732146216806139120",
+            "probability": "230450591256187936790991687335379/5242880000000000000000000000000000"
+          },
+          {
+            "concurrence": "167990116205579587721574920420/172477659326573324544594297449",
+            "probability": "16679034476763043716066269072011420971/419430400000000000000000000000000000000"
+          },
+          {
+            "concurrence": "70005008144158062704541831845507443/71638755395908822527789002629321000",
+            "probability": "15092924625565466638977114862947977601/1677721600000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1651885376661637356630585740/1682018338137964410069131801",
+            "probability": "162655511223235216263898613447614779/8388608000000000000000000000000000000"
+          },
+          {
+            "concurrence": "688011720002643648484431007652707/698982008570736396360862232137120",
+            "probability": "2761166785269212151031927798666510851/104857600000000000000000000000000000000"
+          },
+          {
+            "concurrence": "286516434995081785951398662645264942420/290510308327504594195211975931706013249",
+            "probability": "400032694566973826206806890857959180243873/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "119302322141617807249914648241271025263298043/120756342616688250269445978666659000672527000",
+            "probability": "120756342616688250269445978666659000672527/67108864000000000000000000000000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "23366872474757599554500037976446725965200273/67108864000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1133231956859107/1889762539459000",
+            "probability": "2546747482587064752975962108852638737/16777216000000000000000000000000000000"
+          },
+          {
+            "concurrence": "4283078601180315955582006226000/4855417123589249480797329837449",
+            "probability": "9762847328345235957533115282436158244799727/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "13596315342401277123475960216940552636639298043/14029306938203669518529883023270402597200273000",
+            "probability": "14029306938203669518529883023270402597200273/67108864000000000000000000000000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "23366872474757599554500037976446725965200273/67108864000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "36929215457933747668136344585580552636639298043/43741991525242400445499962023553274034799727000",
+            "probability": "43741991525242400445499962023553274034799727/67108864000000000000000000000000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 3,
+      "raw_edge_copies": 52,
+      "edge_c": "7/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "155899195450180297267424883284578578531808154634346788161172399/343597383680000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "119707/247000",
+            "probability": "5222604783494739059619792802017379211975049/268435456000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "591352580/902534201",
+            "probability": "124727565701098206051108493036815816866288547039/5368709120000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "254103748859107/367393382941000",
+            "probability": "110615865714126991169570740596883731879676138161/10737418240000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "59135258000/75338765849",
+            "probability": "500732043318968146621628468556703889940682203/26843545600000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "254103748859107/293714990941060",
+            "probability": "637957237925120320811691125277842753712980847/13421772800000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "106743185659917716000/121164163051104121649",
+            "probability": "11467188533643365556874257009969920917824687179889/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1067431856599177160/1164265857847364801",
+            "probability": "330564477788420553865406898810137269342512775683/10737418240000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "23624986369486243/25687579494109000",
+            "probability": "5962992042676605094467897520771039199427/671088640000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "446596348824747135598507/481850000800847446087060",
+            "probability": "14902982918844065226157934345241862760373788041161/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "186712071822675179812587374000/199546613013084391813617837449",
+            "probability": "268919942976186616616215651575293874538029487994072307/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "97923366388780898420/102965600227118941649",
+            "probability": "468665544399665869138897212097732765084558197/13421772800000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "40869765324358196942236843/42705454799414488076515000",
+            "probability": "84697683401926862174767402056942572864949801/5368709120000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "403026441625331256753307/415352732146216806139120",
+            "probability": "154456619063719381907032493204705091945780039/3355443200000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "8910354711764408084000/9172908378377012690801",
+            "probability": "223112304030536745440024955054922023040641/134217728000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "167990116205579587721574920420/172477659326573324544594297449",
+            "probability": "11178913711981449094054024024893343450551952405311/268435456000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "70005008144158062704541831845507443/71638755395908822527789002629321000",
+            "probability": "10115843473175721646253675915557119760285989342141/1073741824000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1651885376661637356630585740/1682018338137964410069131801",
+            "probability": "109017816785259295903036348373420322410580935439/5368709120000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "36512774604416609057716843/37154615676400173594465940",
+            "probability": "295330167903117255022421927585350599646809/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "688011720002643648484431007652707/698982008570736396360862232137120",
+            "probability": "1850637414288993399139419440389906558915260830391/67108864000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "15206973912789984768907881326000/15440644333138325236263550765001",
+            "probability": "5347832157554180051517757403658985654501282083/1342177280000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "286516434995081785951398662645264942420/290510308327504594195211975931706013249",
+            "probability": "268116897339942024924064525217018309704491536594515293/21474836480000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "119302322141617807249914648241271025263298043/120756342616688250269445978666659000672527000",
+            "probability": "80935424419628067828066131744525989755555307625257107/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "149268160588483995630562466840/150837211087759079868530761049",
+            "probability": "470179134721548134005132504095460990800570603/26843545600000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "62140341867784271128488754908467443/62711574694284926869901360468619940",
+            "probability": "21294129132228815812037312115258378324214576701/1342177280000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "25866897503785098906355870603588467368000/26074862092702208376536472714172446479201",
+            "probability": "385790480949347016237991439850611630067565603584987/107374182400000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "609365057238905732723900238282307/613200772304111832337253082025180",
+            "probability": "208216369834134755756675605295032575932730147/13421772800000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "253611934140630122974824194112656852840/255008375083328353130258753970951236849",
+            "probability": "11318925099555150968047103700859721340121003309089/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "105545676922745793587321709676237172505738043/106054069040849890117101437764408115734773940",
+            "probability": "512785099484712036309516051821312960004155998999563/53687091200000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "43923053074595498765733487883843692233540806210000/44108139702928640669018689527682603787307787833401",
+            "probability": "3097582326917569648263175509460566216171264016176252027/2147483648000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "2485548932434092568860896821894290320/2494925756231826574476057209039435201",
+            "probability": "110740981563884614799349770392335872957798270961/21474836480000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1034298922133108783660519292430305623501707/1037712674312565653823051468560380150075180",
+            "probability": "5017474593350607541575514332976308886633847494461/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "430384902077719905352490242437124995976656038840/431627722055371906679172232486980565718200072649",
+            "probability": "272807280331043426013224055337768657698228328517291907/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "179084000749272184366196299023785360038382090433528643/179536465197671794914202193085844209780134095632927940",
+            "probability": "4120361876286567693280940331320124614454077494775696223/2147483648000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "74515523081741165269656044137829619048327588686483537852000/74680248529309475982321547203453366332966434917403262827601",
+            "probability": "74680248529309475982321547203453366332966434917403262827601/343597383680000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "155899195450180297267424883284578578531808154634346788161172399/343597383680000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1133231956859107/1889762539459000",
+            "probability": "568975188456112965656579438751210534091255192239/10737418240000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "4283078601180315955582006226000/4855417123589249480797329837449",
+            "probability": "6543426000999597355912435705812608681950588843610072307/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "13596315342401277123475960216940552636639298043/14029306938203669518529883023270402597200273000",
+            "probability": "9402967055411859474347076941138542245514201891911927693/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "41592266363699191886485270776671599368859849216731771914948000/41919837747932433189488473499773476957553353329829211838827601",
+            "probability": "41919837747932433189488473499773476957553353329829211838827601/343597383680000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "155899195450180297267424883284578578531808154634346788161172399/343597383680000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "171589531938484746681832730401144518629512974703908228085052000/187698188229819702732575116715421421468191845365653211838827601",
+            "probability": "187698188229819702732575116715421421468191845365653211838827601/343597383680000000000000000000000000000000000000000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "27/100"
+          },
+          {
+            "concurrence": "364/365",
+            "probability": "73/100"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "27/100"
+          },
+          {
+            "concurrence": "364/365",
+            "probability": "73/100"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "27/100"
+          },
+          {
+            "concurrence": "364/365",
+            "probability": "73/100"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 1,
+      "raw_edge_copies": 4,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "1719/5000"
+          },
+          {
+            "concurrence": "3280/3281",
+            "probability": "3281/5000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "1719/5000"
+          },
+          {
+            "concurrence": "3280/3281",
+            "probability": "3281/5000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "1719/5000"
+          },
+          {
+            "concurrence": "3280/3281",
+            "probability": "3281/5000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 12,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "510480009/2500000000"
+          },
+          {
+            "concurrence": "1456/1825",
+            "probability": "159651/1000000"
+          },
+          {
+            "concurrence": "5314400/5450561",
+            "probability": "441495441/1250000000"
+          },
+          {
+            "concurrence": "17634796816/17685040225",
+            "probability": "707401609/2500000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "510480009/2500000000"
+          },
+          {
+            "concurrence": "1456/1825",
+            "probability": "159651/1000000"
+          },
+          {
+            "concurrence": "5314400/5450561",
+            "probability": "441495441/1250000000"
+          },
+          {
+            "concurrence": "17634796816/17685040225",
+            "probability": "707401609/2500000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "510480009/2500000000"
+          },
+          {
+            "concurrence": "47118796816/49737999775",
+            "probability": "1989519991/2500000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 2,
+      "raw_edge_copies": 16,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "81486698175279/312500000000000"
+          },
+          {
+            "concurrence": "1456/1825",
+            "probability": "1436859/25000000"
+          },
+          {
+            "concurrence": "5314400/5450561",
+            "probability": "11920376907/62500000000"
+          },
+          {
+            "concurrence": "17634796816/17685040225",
+            "probability": "19099843443/62500000000"
+          },
+          {
+            "concurrence": "57932922756800/57951462574721",
+            "probability": "57951462574721/312500000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "81486698175279/312500000000000"
+          },
+          {
+            "concurrence": "1456/1825",
+            "probability": "1436859/25000000"
+          },
+          {
+            "concurrence": "5314400/5450561",
+            "probability": "11920376907/62500000000"
+          },
+          {
+            "concurrence": "17634796816/17685040225",
+            "probability": "19099843443/62500000000"
+          },
+          {
+            "concurrence": "57932922756800/57951462574721",
+            "probability": "57951462574721/312500000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "81486698175279/312500000000000"
+          },
+          {
+            "concurrence": "17354077966400/17770253986517",
+            "probability": "231013301824721/312500000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 39,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "246056114505246395096942316740583/976562500000000000000000000000000"
+          },
+          {
+            "concurrence": "5824/9125",
+            "probability": "124810285440497932715193/6250000000000000000000000"
+          },
+          {
+            "concurrence": "4251520/5450561",
+            "probability": "345147678447917733454112163/7812500000000000000000000000"
+          },
+          {
+            "concurrence": "70539187264/88425201125",
+            "probability": "553025015442167674263870987/15625000000000000000000000000"
+          },
+          {
+            "concurrence": "106288000/117184601",
+            "probability": "858357301391561975589963/78125000000000000000000000"
+          },
+          {
+            "concurrence": "70539187264/74497221605",
+            "probability": "4042070346138736763849049/78125000000000000000000000"
+          },
+          {
+            "concurrence": "1158658455136000/1217700186891161",
+            "probability": "4078393723106933664960245889/97656250000000000000000000000"
+          },
+          {
+            "concurrence": "46346338205440/47784037525121",
+            "probability": "480123401815438122581249787/7812500000000000000000000000"
+          },
+          {
+            "concurrence": "760419654159815104/781865718105722405",
+            "probability": "19397563394428470922036819947/195312500000000000000000000000"
+          },
+          {
+            "concurrence": "12474883642026476944000/12794793133862361071321",
+            "probability": "19594458342381588853347581165667/488281250000000000000000000000000"
+          },
+          {
+            "concurrence": "1652361116224/1688330796125",
+            "probability": "141284291607757469907/62500000000000000000000"
+          },
+          {
+            "concurrence": "1077541902411520/1090607373771161",
+            "probability": "1267570926160286906153187/78125000000000000000000000"
+          },
+          {
+            "concurrence": "17664644291570121664/17859541048093908125",
+            "probability": "410023829698851223923471/31250000000000000000000000"
+          },
+          {
+            "concurrence": "701204570670944704/705950416125211685",
+            "probability": "6077770120555177694026977/156250000000000000000000000"
+          },
+          {
+            "concurrence": "11492415286456040110720/11563208743541480111321",
+            "probability": "6145163217876427731840543561/97656250000000000000000000000"
+          },
+          {
+            "concurrence": "188350188445105992993373504/189406209677656246497660125",
+            "probability": "9941553133560821066169184641/390625000000000000000000000000"
+          },
+          {
+            "concurrence": "455768334734183685760/457492195164153311681",
+            "probability": "243130109690232800113062321/7812500000000000000000000000"
+          },
+          {
+            "concurrence": "7468831448437816892378944/7494546158397581528477285",
+            "probability": "29503030407147919445003680131/390625000000000000000000000000"
+          },
+          {
+            "concurrence": "122392433163245981540308241920/122776017760246371880215341081",
+            "probability": "29834572315739868366892327882683/488281250000000000000000000000000"
+          },
+          {
+            "concurrence": "2005628403930822233559471040855744/2011350309536064323397924335652125",
+            "probability": "16090802476288514587183394685217/976562500000000000000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "246056114505246395096942316740583/976562500000000000000000000000000"
+          },
+          {
+            "concurrence": "188475187264/248689998875",
+            "probability": "1555346085939247972960077813/15625000000000000000000000000"
+          },
+          {
+            "concurrence": "93743788217299148656000/97369611754647369071321",
+            "probability": "149115720854516684266062797165667/488281250000000000000000000000000"
+          },
+          {
+            "concurrence": "41664898395578502042801245008855744/41883226676814654757615903201947875",
+            "probability": "335065813414517238060927225615583/976562500000000000000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "246056114505246395096942316740583/976562500000000000000000000000000"
+          },
+          {
+            "concurrence": "86764655563142598312801245008855744/91313298186844200612882210407427125",
+            "probability": "730506385494753604903057683259417/976562500000000000000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 3,
+      "raw_edge_copies": 52,
+      "edge_c": "4/5",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "25061943704059209898012092658405005508585564959/76293945312500000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "5824/9125",
+            "probability": "21237718544985984552311039025579/3906250000000000000000000000000000"
+          },
+          {
+            "concurrence": "4251520/5450561",
+            "probability": "58730330000140716868304926018416489/4882812500000000000000000000000000000"
+          },
+          {
+            "concurrence": "70539187264/88425201125",
+            "probability": "94102738286714297779243309939532961/9765625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "106288000/117184601",
+            "probability": "438174242939580269823222092549667/97656250000000000000000000000000000"
+          },
+          {
+            "concurrence": "70539187264/74497221605",
+            "probability": "2063396106675535458458293408161441/97656250000000000000000000000000000"
+          },
+          {
+            "concurrence": "1158658455136000/1217700186891161",
+            "probability": "2081938464477171005251309306058933001/122070312500000000000000000000000000000"
+          },
+          {
+            "concurrence": "46346338205440/47784037525121",
+            "probability": "245093398479855469154219494499008083/9765625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "760419654159815104/781865718105722405",
+            "probability": "9902068336165916386137594144875939523/244140625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "12474883642026476944000/12794793133862361071321",
+            "probability": "10002579270969078559291172913577920651003/610351562500000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1652361116224/1688330796125",
+            "probability": "72122806451486657707942589163/39062500000000000000000000000000"
+          },
+          {
+            "concurrence": "1077541902411520/1090607373771161",
+            "probability": "647069617794441595295661055138683/48828125000000000000000000000000000"
+          },
+          {
+            "concurrence": "17664644291570121664/17859541048093908125",
+            "probability": "209308968274884040078114491391239/19531250000000000000000000000000000"
+          },
+          {
+            "concurrence": "701204570670944704/705950416125211685",
+            "probability": "3102580145840938194243490465202793/97656250000000000000000000000000000"
+          },
+          {
+            "concurrence": "11492415286456040110720/11563208743541480111321",
+            "probability": "3136982974768027789437810263584172049/61035156250000000000000000000000000000"
+          },
+          {
+            "concurrence": "188350188445105992993373504/189406209677656246497660125",
+            "probability": "5074964133094106139905434971060341769/244140625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "24910633742176000/25029369655529201",
+            "probability": "572591694888040229052412816161/1953125000000000000000000000000000"
+          },
+          {
+            "concurrence": "455768334734183685760/457492195164153311681",
+            "probability": "124113060582841027013811254641640889/4882812500000000000000000000000000000"
+          },
+          {
+            "concurrence": "7468831448437816892378944/7494546158397581528477285",
+            "probability": "15060707227768143582616753638306001179/244140625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "122392433163245981540308241920/122776017760246371880215341081",
+            "probability": "15229952744250038845590010839582968784147/305175781250000000000000000000000000000000"
+          },
+          {
+            "concurrence": "2005628403930822233559471040855744/2011350309536064323397924335652125",
+            "probability": "8214032992912983213062010603560126326953/610351562500000000000000000000000000000000"
+          },
+          {
+            "concurrence": "16184267204348361664/16227396325306536605",
+            "probability": "2749857613469884694153765632203/976562500000000000000000000000000"
+          },
+          {
+            "concurrence": "265203846224676281104000/265847200417961300211761",
+            "probability": "2780855614400604425400138754620483/1220703125000000000000000000000000000"
+          },
+          {
+            "concurrence": "10509946930885603277440/10525612966730138581721",
+            "probability": "990914663790665437949452256421267/97656250000000000000000000000000000"
+          },
+          {
+            "concurrence": "172212417211296946178653504/172446106413135983620637405",
+            "probability": "40085492923633907278682000362074627/2441406250000000000000000000000000000"
+          },
+          {
+            "concurrence": "2821797234724262165666905792000/2825283160812910552484555927921",
+            "probability": "40539725323170497916919511946037132347/6103515625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "6823320599085455019790144/6829011062364784754955365",
+            "probability": "1587419283100664643686731608884091/97656250000000000000000000000000000"
+          },
+          {
+            "concurrence": "111801323793502593964809571840/111886208051079777028570195481",
+            "probability": "4816334381722784910491070233786067801/122070312500000000000000000000000000000"
+          },
+          {
+            "concurrence": "1831878480050294451385686853975744/1833144692804992739897720188306205",
+            "probability": "194841649737795629336796862918727578281/6103515625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "30015463388606791500699684578646640000/30034351399009695639256418904769493681",
+            "probability": "65685126509634204363053788144730882680347/7629394531250000000000000000000000000000000"
+          },
+          {
+            "concurrence": "4429230327921388052117716480/4431297307255199262351658241",
+            "probability": "190752818853465838445857636187677761/19531250000000000000000000000000000000"
+          },
+          {
+            "concurrence": "72572534291779161498693616110784/72603367283324027647725607001765",
+            "probability": "7716881222483400915426988862124998673/244140625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1189092117922737835366497158300410240/1189552051581509780400049706385514841",
+            "probability": "23413953031278857007614178370786088615403/610351562500000000000000000000000000000000"
+          },
+          {
+            "concurrence": "19483096026956354556384887307429447352384/19489956826375169637026876184475394823005",
+            "probability": "315737300587277748119835394188501396132681/15258789062500000000000000000000000000000000"
+          },
+          {
+            "concurrence": "319227111137464502858833592937750292246048000/319329453220431196471944775819279481984685041",
+            "probability": "319329453220431196471944775819279481984685041/76293945312500000000000000000000000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "25061943704059209898012092658405005508585564959/76293945312500000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "188475187264/248689998875",
+            "probability": "264657694649460692896630759540313439/9765625000000000000000000000000000000"
+          },
+          {
+            "concurrence": "93743788217299148656000/97369611754647369071321",
+            "probability": "76120594523855164674789895091694864651003/610351562500000000000000000000000000000000"
+          },
+          {
+            "concurrence": "41664898395578502042801245008855744/41883226676814654757615903201947875",
+            "probability": "171044399447435080415997272680587840380247/610351562500000000000000000000000000000000"
+          },
+          {
+            "concurrence": "18255592526256609440459592709272557290589152000/18268739122580597802384583561150957620320685041",
+            "probability": "18268739122580597802384583561150957620320685041/76293945312500000000000000000000000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "25061943704059209898012092658405005508585564959/76293945312500000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "50252449890894766004043519812866802709410848000/51232001608440790101987907341594994491414435041",
+            "probability": "51232001608440790101987907341594994491414435041/76293945312500000000000000000000000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 1,
+      "raw_edge_copies": 3,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "57/400"
+          },
+          {
+            "concurrence": "3429/3430",
+            "probability": "343/400"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "57/400"
+          },
+          {
+            "concurrence": "3429/3430",
+            "probability": "343/400"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "57/400"
+          },
+          {
+            "concurrence": "3429/3430",
+            "probability": "343/400"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 1,
+      "raw_edge_copies": 4,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "14839/80000"
+          },
+          {
+            "concurrence": "65160/65161",
+            "probability": "65161/80000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "14839/80000"
+          },
+          {
+            "concurrence": "65160/65161",
+            "probability": "65161/80000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "14839/80000"
+          },
+          {
+            "concurrence": "65160/65161",
+            "probability": "65161/80000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 2,
+      "raw_edge_copies": 12,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "314633298909/2560000000000"
+          },
+          {
+            "concurrence": "30861/34300",
+            "probability": "3343221/64000000"
+          },
+          {
+            "concurrence": "2117064600/2128891321",
+            "probability": "364040415891/1280000000000"
+          },
+          {
+            "concurrence": "138315030837381/138355702930900",
+            "probability": "1383557029309/2560000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "314633298909/2560000000000"
+          },
+          {
+            "concurrence": "30861/34300",
+            "probability": "3343221/64000000"
+          },
+          {
+            "concurrence": "2117064600/2128891321",
+            "probability": "364040415891/1280000000000"
+          },
+          {
+            "concurrence": "138315030837381/138355702930900",
+            "probability": "1383557029309/2560000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "314633298909/2560000000000"
+          },
+          {
+            "concurrence": "222750726837381/224536670109100",
+            "probability": "2245366701091/2560000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 2,
+      "raw_edge_copies": 16,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "3293547035885714959/20480000000000000000"
+          },
+          {
+            "concurrence": "30861/34300",
+            "probability": "63521199/6400000000"
+          },
+          {
+            "concurrence": "2117064600/2128891321",
+            "probability": "20750303705787/256000000000000"
+          },
+          {
+            "concurrence": "138315030837381/138355702930900",
+            "probability": "78862750670613/256000000000000"
+          },
+          {
+            "concurrence": "9014000905872673200/9014140777202285041",
+            "probability": "9014140777202285041/20480000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "3293547035885714959/20480000000000000000"
+          },
+          {
+            "concurrence": "30861/34300",
+            "probability": "63521199/6400000000"
+          },
+          {
+            "concurrence": "2117064600/2128891321",
+            "probability": "20750303705787/256000000000000"
+          },
+          {
+            "concurrence": "138315030837381/138355702930900",
+            "probability": "78862750670613/256000000000000"
+          },
+          {
+            "concurrence": "9014000905872673200/9014140777202285041",
+            "probability": "9014140777202285041/20480000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "3293547035885714959/20480000000000000000"
+          },
+          {
+            "concurrence": "17154856322089246800/17186452964114285041",
+            "probability": "17186452964114285041/20480000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "cavity",
+      "module_arity": 3,
+      "depth": 3,
+      "raw_edge_copies": 39,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "8943584308376014086777927783786031524890193/67108864000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "277749/343000",
+            "probability": "992877590191064554753139505303/419430400000000000000000000000000"
+          },
+          {
+            "concurrence": "1905358140/2128891321",
+            "probability": "108113573964152834247081376417666113/8388608000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1244835277536429/1383557029309000",
+            "probability": "410892001800726901718582310232637487/16777216000000000000000000000000000000"
+          },
+          {
+            "concurrence": "190535814000/194793507001",
+            "probability": "17467966375501440499356471279543/20971520000000000000000000000000000"
+          },
+          {
+            "concurrence": "1244835277536429/1259421041129860",
+            "probability": "99068129720180954420948794154907/10485760000000000000000000000000000"
+          },
+          {
+            "concurrence": "811260081528540588000/820311814553452618321",
+            "probability": "7547026434438060719325013130375422149/419430400000000000000000000000000000000"
+          },
+          {
+            "concurrence": "8112600815285405880/8162567898293384641",
+            "probability": "225291582816651811403155563430974687/8388608000000000000000000000000000000"
+          },
+          {
+            "concurrence": "480571878760913789517519/483390870983424260806460",
+            "probability": "42912437390462703063215329522425626301/419430400000000000000000000000000000000"
+          },
+          {
+            "concurrence": "3444601197134692494536395122000/3463844921549543299916903072041",
+            "probability": "3269522863728957337605579597381168941109807/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "119457485978020749/119735304704029000",
+            "probability": "110875380163866148219187967/1048576000000000000000000000000"
+          },
+          {
+            "concurrence": "776781434947772632140/777733170608007598321",
+            "probability": "37904425568841386632936771140057/20971520000000000000000000000000000"
+          },
+          {
+            "concurrence": "506102994144696332970039429/506693628776304867860515000",
+            "probability": "28882755641104035991778506682781/8388608000000000000000000000000000"
+          },
+          {
+            "concurrence": "5049767150825983507493109/5053027552959337129627120",
+            "probability": "54006510950842144645927020951459/5242880000000000000000000000000000"
+          },
+          {
+            "concurrence": "299097485439768534819242475540/299281427501279565581317164731",
+            "probability": "16461173144763606576844158297344340651/419430400000000000000000000000000000000"
+          },
+          {
+            "concurrence": "2143577673732663627634603438202315709/2144833345994457057536486962450441000",
+            "probability": "62717071870223918819424415269013345281/1677721600000000000000000000000000000000"
+          },
+          {
+            "concurrence": "32823460654714617249774695220/32834629955724681790601463961",
+            "probability": "164180077885544066860865136713895771/8388608000000000000000000000000000000"
+          },
+          {
+            "concurrence": "176738002967339165539467136557909/176795288267222076944287695817120",
+            "probability": "11728691136203301205936460589749945931/104857600000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1266640609987121878127409462341532902340/1267031665526461783960783722111392339651",
+            "probability": "7149859688565823846890702543874586972650593/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "9077718553722176100881445623673592219086881589/9080388076883632798422495609336324668349007000",
+            "probability": "9080388076883632798422495609336324668349007/67108864000000000000000000000000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "8943584308376014086777927783786031524890193/67108864000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "2004756541536429/2245366701091000",
+            "probability": "666834253336675152402870643280089713/16777216000000000000000000000000000000"
+          },
+          {
+            "concurrence": "9002827164320507800661088078000/9060720413201383914942215072041",
+            "probability": "8552413062293007044767435758672122765109807/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "38379186849840911123234117641440968152158881589/38393116553691271214075718125749364092890193000",
+            "probability": "38393116553691271214075718125749364092890193/67108864000000000000000000000000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "8943584308376014086777927783786031524890193/67108864000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "8250890179033657776839972109051566878879840227/8309325670231997987603153173744852639301401000",
+            "probability": "58165279691623985913222072216213968475109807/67108864000000000000000000000000000000000000"
+          }
+        ]
+      }
+    },
+    {
+      "branches": 3,
+      "root_degree": 4,
+      "geometry": "root",
+      "module_arity": 4,
+      "depth": 3,
+      "raw_edge_copies": 52,
+      "edge_c": "9/10",
+      "models": {
+        "full_history": [
+          {
+            "concurrence": null,
+            "probability": "60046862722813221855910719309575375037307298597573039096094319/343597383680000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "277749/343000",
+            "probability": "104130783871544273492186512892725063204809/268435456000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1905358140/2128891321",
+            "probability": "11338710144394526249540495555755561919896390239/5368709120000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1244835277536429/1383557029309000",
+            "probability": "43093435340628491173966724605048399924903200561/10737418240000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "190535814000/194793507001",
+            "probability": "5496003885955506063394102850239926415918587/26843545600000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1244835277536429/1259421041129860",
+            "probability": "31170132470605280761895286962723966180096463/13421772800000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "811260081528540588000/820311814553452618321",
+            "probability": "2374545824020674849749678408969759984393376135441/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "8112600815285405880/8162567898293384641",
+            "probability": "70884233918033337519785339094804168284083716483/10737418240000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "480571878760913789517519/483390870983424260806460",
+            "probability": "13501681740387199598704738696260274298684065005609/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "3444601197134692494536395122000/3463844921549543299916903072041",
+            "probability": "1028700764473442708361765151809021201056028924022300563/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "119457485978020749/119735304704029000",
+            "probability": "34885086628746707213714265670367028003/671088640000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "776781434947772632140/777733170608007598321",
+            "probability": "11925994459975214357290832178606878784297813/13421772800000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "506102994144696332970039429/506693628776304867860515000",
+            "probability": "9087476688943092082967541159645088416385929/5368709120000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "5049767150825983507493109/5053027552959337129627120",
+            "probability": "16992246703028498301656570352420305126658231/3355443200000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "299097485439768534819242475540/299281427501279565581317164731",
+            "probability": "5179233210449211356237086335478854432945602649759/268435456000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "2143577673732663627634603438202315709/2144833345994457057536486962450441000",
+            "probability": "19732879220441397906673312444668019511306897598429/1073741824000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "32823460654714617249774695220/32834629955724681790601463961",
+            "probability": "51656519520265287078726061874040318130914013839/5368709120000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "176738002967339165539467136557909/176795288267222076944287695817120",
+            "probability": "3690236784068392099719966569996293159674911289279/67108864000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1266640609987121878127409462341532902340/1267031665526461783960783722111392339651",
+            "probability": "2249583940549940503940602663739899609974891435385103037/21474836480000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "9077718553722176100881445623673592219086881589/9080388076883632798422495609336324668349007000",
+            "probability": "2856992456003847711475861204722055930488123410964333363/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "74230278836700467628000/74248406786391232014001",
+            "probability": "670148428194440538983525988320527206081/134217728000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "482450642590289515250079429/482512744293855507028355860",
+            "probability": "3820214964727619239852897997103443226969/33554432000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "314326975690620742952113704882000/314365515190967831462252126365321",
+            "probability": "291103748333596882611028419838910472045202083/1342177280000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "3135543482540215271486939339880/3135756227039818728684805691641",
+            "probability": "26133507420413841739559145616936865569182987/26843545600000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "185715554712893505503645430297090519/185727557116349161771901565841492460",
+            "probability": "4978497956584135694489712259792274198939234301/1342177280000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "1330972459106918077552370696637041825496000/1331054392977672360646898498477756248859041",
+            "probability": "379366510589820965249847572314401722899231712686107/107374182400000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "20378232640139688359330486474163789/20378961448199896080683973961282780",
+            "probability": "49660529894828932400890561951779630740357763/13421772800000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "109725849538729998429236191064872049880/109729587461832658281312137377094826841",
+            "probability": "11352553528406568118974504383158018368807772264641/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "786374507293892038231025163615862896448345599/786400024058889506426558667440105994592325660",
+            "probability": "2162691327884738176800257137593647909429568004392843/53687091200000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "5635726171893058528731385581917596971456068730270000/5635900360948866739702636634532075926502871675463161",
+            "probability": "54933120818168604111881599276784144055623490220739430267/2147483648000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "132439309973034788443514512713286178160/132441806682419114683340824699913273281",
+            "probability": "113242523346295251418333294738721846226068251761/21474836480000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "713114342221638675473858757709847827364589/713127147386946041587719476055258265744780",
+            "probability": "21573006550915114563997902953968720878718731498909/536870912000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "464608118088757366689387494754236828610476745480/464616064805907941215857913322407465696385646961",
+            "probability": "4931659321409208141600723151376167563707368611111536163/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "3329715234558998957422310109685033528784433964376706279/3329769482468456556712774271628233072196750691280502860",
+            "probability": "313164819826158339158836420246635320440104402514931293983/2147483648000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "23863128726916963717735652346791702416019347546887213968004000/23863499047846318442707593957457348085298951112941618119905681",
+            "probability": "23863499047846318442707593957457348085298951112941618119905681/343597383680000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "compressed_children": [
+          {
+            "concurrence": null,
+            "probability": "60046862722813221855910719309575375037307298597573039096094319/343597383680000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "2004756541536429/2245366701091000",
+            "probability": "69936086984279314612735176232268526292888341039/10737418240000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "9002827164320507800661088078000/9060720413201383914942215072041",
+            "probability": "2690873935421671722456755359447741190880337502038300563/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "38379186849840911123234117641440968152158881589/38393116553691271214075718125749364092890193000",
+            "probability": "12079752916685621683202472749217728922254991735883699437/42949672960000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "163144199728565509767749280199386233841719933725676432454396000/163147551356831492831207930181668271216237640585802960903905681",
+            "probability": "163147551356831492831207930181668271216237640585802960903905681/343597383680000000000000000000000000000000000000000000000000000"
+          }
+        ],
+        "presence_only": [
+          {
+            "concurrence": null,
+            "probability": "60046862722813221855910719309575375037307298597573039096094319/343597383680000000000000000000000000000000000000000000000000000"
+          },
+          {
+            "concurrence": "283134745250623750351433285225785593914493961217043567545604000/283550520957186778144089280690424624962692701402426960903905681",
+            "probability": "283550520957186778144089280690424624962692701402426960903905681/343597383680000000000000000000000000000000000000000000000000000"
+          }
+        ]
+      }
+    }
+  ],
+  "counterexamples": [
+    {
+      "example": "two_present_inputs",
+      "input_full": [
+        {
+          "concurrence": "1/5",
+          "probability": "1/2"
+        },
+        {
+          "concurrence": "4/5",
+          "probability": "1/2"
+        }
+      ],
+      "input_compressed": [
+        {
+          "concurrence": "1/2",
+          "probability": "1"
+        }
+      ],
+      "output_full": [
+        {
+          "concurrence": null,
+          "probability": "3/8"
+        },
+        {
+          "concurrence": "5/13",
+          "probability": "13/100"
+        },
+        {
+          "concurrence": "25/29",
+          "probability": "29/100"
+        },
+        {
+          "concurrence": "40/41",
+          "probability": "41/200"
+        }
+      ],
+      "output_compressed": [
+        {
+          "concurrence": null,
+          "probability": "3/8"
+        },
+        {
+          "concurrence": "4/5",
+          "probability": "5/8"
+        }
+      ]
+    },
+    {
+      "example": "three_present_inputs",
+      "input_full": [
+        {
+          "concurrence": "1/5",
+          "probability": "1/2"
+        },
+        {
+          "concurrence": "4/5",
+          "probability": "1/2"
+        }
+      ],
+      "input_compressed": [
+        {
+          "concurrence": "1/2",
+          "probability": "1"
+        }
+      ],
+      "output_full": [
+        {
+          "concurrence": null,
+          "probability": "9/16"
+        },
+        {
+          "concurrence": "19/35",
+          "probability": "7/200"
+        },
+        {
+          "concurrence": "77/85",
+          "probability": "51/400"
+        },
+        {
+          "concurrence": "241/245",
+          "probability": "147/800"
+        },
+        {
+          "concurrence": "364/365",
+          "probability": "73/800"
+        }
+      ],
+      "output_compressed": [
+        {
+          "concurrence": null,
+          "probability": "9/16"
+        },
+        {
+          "concurrence": "13/14",
+          "probability": "7/16"
+        }
+      ]
+    },
+    {
+      "example": "three_inputs_with_absence",
+      "input_full": [
+        {
+          "concurrence": null,
+          "probability": "1/5"
+        },
+        {
+          "concurrence": "1/5",
+          "probability": "2/5"
+        },
+        {
+          "concurrence": "4/5",
+          "probability": "2/5"
+        }
+      ],
+      "input_compressed": [
+        {
+          "concurrence": null,
+          "probability": "1/5"
+        },
+        {
+          "concurrence": "1/2",
+          "probability": "4/5"
+        }
+      ],
+      "output_full": [
+        {
+          "concurrence": null,
+          "probability": "1537/3125"
+        },
+        {
+          "concurrence": "4/25",
+          "probability": "6/125"
+        },
+        {
+          "concurrence": "200/641",
+          "probability": "3846/78125"
+        },
+        {
+          "concurrence": "7564/16825",
+          "probability": "1346/78125"
+        },
+        {
+          "concurrence": "16/25",
+          "probability": "6/125"
+        },
+        {
+          "concurrence": "500/689",
+          "probability": "8268/78125"
+        },
+        {
+          "concurrence": "15256/19225",
+          "probability": "4614/78125"
+        },
+        {
+          "concurrence": "800/881",
+          "probability": "5286/78125"
+        },
+        {
+          "concurrence": "23524/25225",
+          "probability": "6054/78125"
+        },
+        {
+          "concurrence": "34096/34825",
+          "probability": "2786/78125"
+        }
+      ],
+      "output_compressed": [
+        {
+          "concurrence": null,
+          "probability": "1537/3125"
+        },
+        {
+          "concurrence": "2/5",
+          "probability": "12/125"
+        },
+        {
+          "concurrence": "20/29",
+          "probability": "696/3125"
+        },
+        {
+          "concurrence": "158/185",
+          "probability": "592/3125"
+        }
+      ]
+    }
+  ]
+}

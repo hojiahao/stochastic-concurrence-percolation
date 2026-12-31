@@ -1,0 +1,23 @@
+{
+  "b": 6,
+  "c_exact": "267/500",
+  "depth": 256,
+  "perfect_boundary": true,
+  "interval_precision_decimal_digits": 1500,
+  "available_abort_mean_outer_rational_interval": [
+    "6201451/100000000",
+    "6201452/100000000"
+  ],
+  "sequential_mean_outer_rational_interval": [
+    "4732051/100000000",
+    "4732052/100000000"
+  ],
+  "strict_separation": "M_available_abort > 3/50 > 1/20 > M_sequential",
+  "interval_widths": {
+    "available_abort": "5.5911574153436316519e-1390",
+    "sequential_recovery": "1.9109094250435739347e-1186"
+  },
+  "all_assertions_passed": true,
+  "runtime_seconds": 1.9149139000001014,
+  "scope": "Finite-depth mean counterexample only; no infinite-depth phase boundary or quality-tail inference."
+}

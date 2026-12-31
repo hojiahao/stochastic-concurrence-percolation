@@ -1,0 +1,1370 @@
+[
+  {
+    "group": "sparse",
+    "spectrum": "point_half",
+    "input_q": "1/10",
+    "input_m": "1/20",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "9/10"
+      },
+      {
+        "conditional_concurrence": "1/2",
+        "probability": "1/10"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "15941049/25600000"
+        },
+        {
+          "conditional_concurrence": "1/2",
+          "probability": "6561/20000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "729/16000"
+        },
+        {
+          "conditional_concurrence": "13/14",
+          "probability": "567/160000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "369/2560000"
+        },
+        {
+          "conditional_concurrence": "121/122",
+          "probability": "61/25600000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1182547251/2048000000"
+        },
+        {
+          "conditional_concurrence": "1/2",
+          "probability": "177147/500000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "19683/320000"
+        },
+        {
+          "conditional_concurrence": "13/14",
+          "probability": "5103/800000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "9963/25600000"
+        },
+        {
+          "conditional_concurrence": "121/122",
+          "probability": "1647/128000000"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "73/409600000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "sparse",
+    "spectrum": "low_high",
+    "input_q": "1/10",
+    "input_m": "1/20",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "9/10"
+      },
+      {
+        "conditional_concurrence": "1/5",
+        "probability": "1/20"
+      },
+      {
+        "conditional_concurrence": "4/5",
+        "probability": "1/20"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "15941049/25600000"
+        },
+        {
+          "conditional_concurrence": "1/5",
+          "probability": "6561/40000"
+        },
+        {
+          "conditional_concurrence": "5/13",
+          "probability": "9477/1000000"
+        },
+        {
+          "conditional_concurrence": "19/35",
+          "probability": "567/2000000"
+        },
+        {
+          "conditional_concurrence": "65/97",
+          "probability": "873/200000000"
+        },
+        {
+          "conditional_concurrence": "211/275",
+          "probability": "11/400000000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "6561/40000"
+        },
+        {
+          "conditional_concurrence": "25/29",
+          "probability": "21141/1000000"
+        },
+        {
+          "conditional_concurrence": "77/85",
+          "probability": "4131/4000000"
+        },
+        {
+          "conditional_concurrence": "235/251",
+          "probability": "2259/100000000"
+        },
+        {
+          "conditional_concurrence": "713/745",
+          "probability": "149/800000000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "29889/2000000"
+        },
+        {
+          "conditional_concurrence": "241/245",
+          "probability": "11907/8000000"
+        },
+        {
+          "conditional_concurrence": "725/733",
+          "probability": "19791/400000000"
+        },
+        {
+          "conditional_concurrence": "2179/2195",
+          "probability": "439/800000000"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "5913/8000000"
+        },
+        {
+          "conditional_concurrence": "2185/2189",
+          "probability": "19701/400000000"
+        },
+        {
+          "conditional_concurrence": "6557/6565",
+          "probability": "1313/1600000000"
+        },
+        {
+          "conditional_concurrence": "3280/3281",
+          "probability": "29529/1600000000"
+        },
+        {
+          "conditional_concurrence": "19681/19685",
+          "probability": "3937/6400000000"
+        },
+        {
+          "conditional_concurrence": "29524/29525",
+          "probability": "1181/6400000000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1182547251/2048000000"
+        },
+        {
+          "conditional_concurrence": "1/5",
+          "probability": "177147/1000000"
+        },
+        {
+          "conditional_concurrence": "5/13",
+          "probability": "255879/20000000"
+        },
+        {
+          "conditional_concurrence": "19/35",
+          "probability": "5103/10000000"
+        },
+        {
+          "conditional_concurrence": "65/97",
+          "probability": "23571/2000000000"
+        },
+        {
+          "conditional_concurrence": "211/275",
+          "probability": "297/2000000000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "177147/1000000"
+        },
+        {
+          "conditional_concurrence": "665/793",
+          "probability": "793/1000000000000"
+        },
+        {
+          "conditional_concurrence": "25/29",
+          "probability": "570807/20000000"
+        },
+        {
+          "conditional_concurrence": "77/85",
+          "probability": "37179/20000000"
+        },
+        {
+          "conditional_concurrence": "235/251",
+          "probability": "60993/1000000000"
+        },
+        {
+          "conditional_concurrence": "713/745",
+          "probability": "4023/4000000000"
+        },
+        {
+          "conditional_concurrence": "2155/2219",
+          "probability": "6657/1000000000000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "807003/40000000"
+        },
+        {
+          "conditional_concurrence": "241/245",
+          "probability": "107163/40000000"
+        },
+        {
+          "conditional_concurrence": "725/733",
+          "probability": "534357/4000000000"
+        },
+        {
+          "conditional_concurrence": "2179/2195",
+          "probability": "11853/4000000000"
+        },
+        {
+          "conditional_concurrence": "6545/6577",
+          "probability": "19731/800000000000"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "53217/40000000"
+        },
+        {
+          "conditional_concurrence": "2185/2189",
+          "probability": "531927/4000000000"
+        },
+        {
+          "conditional_concurrence": "6557/6565",
+          "probability": "35451/8000000000"
+        },
+        {
+          "conditional_concurrence": "19675/19691",
+          "probability": "19691/400000000000"
+        },
+        {
+          "conditional_concurrence": "3280/3281",
+          "probability": "797283/16000000000"
+        },
+        {
+          "conditional_concurrence": "19681/19685",
+          "probability": "106299/32000000000"
+        },
+        {
+          "conditional_concurrence": "59045/59053",
+          "probability": "177159/3200000000000"
+        },
+        {
+          "conditional_concurrence": "29524/29525",
+          "probability": "31887/32000000000"
+        },
+        {
+          "conditional_concurrence": "177145/177149",
+          "probability": "531447/16000000000000"
+        },
+        {
+          "conditional_concurrence": "265720/265721",
+          "probability": "265721/32000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "sparse",
+    "spectrum": "zero_two_thirds",
+    "input_q": "1/10",
+    "input_m": "1/20",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "9/10"
+      },
+      {
+        "conditional_concurrence": "0",
+        "probability": "1/40"
+      },
+      {
+        "conditional_concurrence": "2/3",
+        "probability": "3/40"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "15941049/25600000"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "138153961/1638400000"
+        },
+        {
+          "conditional_concurrence": "2/3",
+          "probability": "85194723/327680000"
+        },
+        {
+          "conditional_concurrence": "12/13",
+          "probability": "5057221/163840000"
+        },
+        {
+          "conditional_concurrence": "62/63",
+          "probability": "335727/163840000"
+        },
+        {
+          "conditional_concurrence": "312/313",
+          "probability": "22849/327680000"
+        },
+        {
+          "conditional_concurrence": "1562/1563",
+          "probability": "1563/1638400000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1182547251/2048000000"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "2404031357/26214400000"
+        },
+        {
+          "conditional_concurrence": "2/3",
+          "probability": "18657644337/65536000000"
+        },
+        {
+          "conditional_concurrence": "12/13",
+          "probability": "1107531399/26214400000"
+        },
+        {
+          "conditional_concurrence": "62/63",
+          "probability": "24508071/6553600000"
+        },
+        {
+          "conditional_concurrence": "312/313",
+          "probability": "5003931/26214400000"
+        },
+        {
+          "conditional_concurrence": "1562/1563",
+          "probability": "342297/65536000000"
+        },
+        {
+          "conditional_concurrence": "7812/7813",
+          "probability": "7813/131072000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "mid",
+    "spectrum": "point_half",
+    "input_q": "1/2",
+    "input_m": "1/4",
+    "series_quality_factor_c": "4/5",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "1/2"
+      },
+      {
+        "conditional_concurrence": "1/2",
+        "probability": "1/2"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "32177/64000"
+        },
+        {
+          "conditional_concurrence": "2/5",
+          "probability": "5/32"
+        },
+        {
+          "conditional_concurrence": "20/29",
+          "probability": "29/160"
+        },
+        {
+          "conditional_concurrence": "158/185",
+          "probability": "37/320"
+        },
+        {
+          "conditional_concurrence": "1160/1241",
+          "probability": "1241/32000"
+        },
+        {
+          "conditional_concurrence": "8282/8525",
+          "probability": "341/64000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "18517811/32000000"
+        },
+        {
+          "conditional_concurrence": "2/5",
+          "probability": "3/32"
+        },
+        {
+          "conditional_concurrence": "20/29",
+          "probability": "87/640"
+        },
+        {
+          "conditional_concurrence": "158/185",
+          "probability": "37/320"
+        },
+        {
+          "conditional_concurrence": "1160/1241",
+          "probability": "3723/64000"
+        },
+        {
+          "conditional_concurrence": "8282/8525",
+          "probability": "1023/64000"
+        },
+        {
+          "conditional_concurrence": "58460/59189",
+          "probability": "59189/32000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "mid",
+    "spectrum": "low_high",
+    "input_q": "1/2",
+    "input_m": "1/4",
+    "series_quality_factor_c": "4/5",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "1/2"
+      },
+      {
+        "conditional_concurrence": "1/5",
+        "probability": "1/4"
+      },
+      {
+        "conditional_concurrence": "4/5",
+        "probability": "1/4"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "32177/64000"
+        },
+        {
+          "conditional_concurrence": "4/25",
+          "probability": "5/64"
+        },
+        {
+          "conditional_concurrence": "200/641",
+          "probability": "641/16000"
+        },
+        {
+          "conditional_concurrence": "7564/16825",
+          "probability": "673/64000"
+        },
+        {
+          "conditional_concurrence": "256400/450881",
+          "probability": "450881/320000000"
+        },
+        {
+          "conditional_concurrence": "16/25",
+          "probability": "5/64"
+        },
+        {
+          "conditional_concurrence": "8213524/12297625",
+          "probability": "98381/1280000000"
+        },
+        {
+          "conditional_concurrence": "500/689",
+          "probability": "689/8000"
+        },
+        {
+          "conditional_concurrence": "15256/19225",
+          "probability": "2307/64000"
+        },
+        {
+          "conditional_concurrence": "458300/541649",
+          "probability": "541649/80000000"
+        },
+        {
+          "conditional_concurrence": "13624096/15374425",
+          "probability": "614977/1280000000"
+        },
+        {
+          "conditional_concurrence": "800/881",
+          "probability": "881/16000"
+        },
+        {
+          "conditional_concurrence": "23524/25225",
+          "probability": "3027/64000"
+        },
+        {
+          "conditional_concurrence": "689000/724721",
+          "probability": "2174163/160000000"
+        },
+        {
+          "conditional_concurrence": "20123884/20874025",
+          "probability": "834961/640000000"
+        },
+        {
+          "conditional_concurrence": "34096/34825",
+          "probability": "1393/64000"
+        },
+        {
+          "conditional_concurrence": "991700/1007009",
+          "probability": "1007009/80000000"
+        },
+        {
+          "conditional_concurrence": "28820536/29142025",
+          "probability": "1165681/640000000"
+        },
+        {
+          "conditional_concurrence": "1409600/1416161",
+          "probability": "1416161/320000000"
+        },
+        {
+          "conditional_concurrence": "40904644/41042425",
+          "probability": "1641697/1280000000"
+        },
+        {
+          "conditional_concurrence": "57898576/57957625",
+          "probability": "463661/1280000000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "18517811/32000000"
+        },
+        {
+          "conditional_concurrence": "4/25",
+          "probability": "3/64"
+        },
+        {
+          "conditional_concurrence": "200/641",
+          "probability": "1923/64000"
+        },
+        {
+          "conditional_concurrence": "7564/16825",
+          "probability": "673/64000"
+        },
+        {
+          "conditional_concurrence": "256400/450881",
+          "probability": "1352643/640000000"
+        },
+        {
+          "conditional_concurrence": "16/25",
+          "probability": "3/64"
+        },
+        {
+          "conditional_concurrence": "8213524/12297625",
+          "probability": "295143/1280000000"
+        },
+        {
+          "conditional_concurrence": "500/689",
+          "probability": "2067/32000"
+        },
+        {
+          "conditional_concurrence": "254528600/340294721",
+          "probability": "340294721/32000000000000"
+        },
+        {
+          "conditional_concurrence": "15256/19225",
+          "probability": "2307/64000"
+        },
+        {
+          "conditional_concurrence": "458300/541649",
+          "probability": "1624947/160000000"
+        },
+        {
+          "conditional_concurrence": "13624096/15374425",
+          "probability": "1844931/1280000000"
+        },
+        {
+          "conditional_concurrence": "800/881",
+          "probability": "2643/64000"
+        },
+        {
+          "conditional_concurrence": "402100100/438857009",
+          "probability": "1316571027/16000000000000"
+        },
+        {
+          "conditional_concurrence": "23524/25225",
+          "probability": "3027/64000"
+        },
+        {
+          "conditional_concurrence": "689000/724721",
+          "probability": "6522489/320000000"
+        },
+        {
+          "conditional_concurrence": "20123884/20874025",
+          "probability": "2504883/640000000"
+        },
+        {
+          "conditional_concurrence": "586593200/602346161",
+          "probability": "1807038483/6400000000000"
+        },
+        {
+          "conditional_concurrence": "34096/34825",
+          "probability": "1393/64000"
+        },
+        {
+          "conditional_concurrence": "991700/1007009",
+          "probability": "3021027/160000000"
+        },
+        {
+          "conditional_concurrence": "28820536/29142025",
+          "probability": "3497043/640000000"
+        },
+        {
+          "conditional_concurrence": "837081500/843832769",
+          "probability": "843832769/1600000000000"
+        },
+        {
+          "conditional_concurrence": "1409600/1416161",
+          "probability": "4248483/640000000"
+        },
+        {
+          "conditional_concurrence": "40904644/41042425",
+          "probability": "4925091/1280000000"
+        },
+        {
+          "conditional_concurrence": "1186785800/1189679201",
+          "probability": "3569037603/6400000000000"
+        },
+        {
+          "conditional_concurrence": "57898576/57957625",
+          "probability": "1390983/1280000000"
+        },
+        {
+          "conditional_concurrence": "1679294900/1680534929",
+          "probability": "5041604787/16000000000000"
+        },
+        {
+          "conditional_concurrence": "2374786400/2375317841",
+          "probability": "2375317841/32000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "mid",
+    "spectrum": "zero_two_thirds",
+    "input_q": "1/2",
+    "input_m": "1/4",
+    "series_quality_factor_c": "4/5",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "1/2"
+      },
+      {
+        "conditional_concurrence": "0",
+        "probability": "1/8"
+      },
+      {
+        "conditional_concurrence": "2/3",
+        "probability": "3/8"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "32177/64000"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "26281/524288"
+        },
+        {
+          "conditional_concurrence": "8/15",
+          "probability": "98415/524288"
+        },
+        {
+          "conditional_concurrence": "240/289",
+          "probability": "210681/1310720"
+        },
+        {
+          "conditional_concurrence": "5912/6255",
+          "probability": "101331/1310720"
+        },
+        {
+          "conditional_concurrence": "138720/141121",
+          "probability": "1270089/65536000"
+        },
+        {
+          "conditional_concurrence": "3209768/3226575",
+          "probability": "129063/65536000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "18517811/32000000"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "269297/8388608"
+        },
+        {
+          "conditional_concurrence": "8/15",
+          "probability": "531441/4194304"
+        },
+        {
+          "conditional_concurrence": "240/289",
+          "probability": "5688387/41943040"
+        },
+        {
+          "conditional_concurrence": "5912/6255",
+          "probability": "911979/10485760"
+        },
+        {
+          "conditional_concurrence": "138720/141121",
+          "probability": "34292403/1048576000"
+        },
+        {
+          "conditional_concurrence": "3209768/3226575",
+          "probability": "3484701/524288000"
+        },
+        {
+          "conditional_concurrence": "73959120/74076769",
+          "probability": "74076769/131072000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "dense",
+    "spectrum": "point_half",
+    "input_q": "9/10",
+    "input_m": "9/20",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "1/10"
+      },
+      {
+        "conditional_concurrence": "1/2",
+        "probability": "9/10"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "18350401/25600000"
+        },
+        {
+          "conditional_concurrence": "1/2",
+          "probability": "9/20000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "81/16000"
+        },
+        {
+          "conditional_concurrence": "13/14",
+          "probability": "5103/160000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "269001/2560000"
+        },
+        {
+          "conditional_concurrence": "121/122",
+          "probability": "3601989/25600000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1601838851/2048000000"
+        },
+        {
+          "conditional_concurrence": "1/2",
+          "probability": "27/500000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "243/320000"
+        },
+        {
+          "conditional_concurrence": "13/14",
+          "probability": "5103/800000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "807003/25600000"
+        },
+        {
+          "conditional_concurrence": "121/122",
+          "probability": "10805967/128000000"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "38795193/409600000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "dense",
+    "spectrum": "low_high",
+    "input_q": "9/10",
+    "input_m": "9/20",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "1/10"
+      },
+      {
+        "conditional_concurrence": "1/5",
+        "probability": "9/20"
+      },
+      {
+        "conditional_concurrence": "4/5",
+        "probability": "9/20"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "18350401/25600000"
+        },
+        {
+          "conditional_concurrence": "1/5",
+          "probability": "9/40000"
+        },
+        {
+          "conditional_concurrence": "5/13",
+          "probability": "1053/1000000"
+        },
+        {
+          "conditional_concurrence": "19/35",
+          "probability": "5103/2000000"
+        },
+        {
+          "conditional_concurrence": "65/97",
+          "probability": "636417/200000000"
+        },
+        {
+          "conditional_concurrence": "211/275",
+          "probability": "649539/400000000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "9/40000"
+        },
+        {
+          "conditional_concurrence": "25/29",
+          "probability": "2349/1000000"
+        },
+        {
+          "conditional_concurrence": "77/85",
+          "probability": "37179/4000000"
+        },
+        {
+          "conditional_concurrence": "235/251",
+          "probability": "1646811/100000000"
+        },
+        {
+          "conditional_concurrence": "713/745",
+          "probability": "8798301/800000000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "3321/2000000"
+        },
+        {
+          "conditional_concurrence": "241/245",
+          "probability": "107163/8000000"
+        },
+        {
+          "conditional_concurrence": "725/733",
+          "probability": "14427639/400000000"
+        },
+        {
+          "conditional_concurrence": "2179/2195",
+          "probability": "25922511/800000000"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "53217/8000000"
+        },
+        {
+          "conditional_concurrence": "2185/2189",
+          "probability": "14362029/400000000"
+        },
+        {
+          "conditional_concurrence": "6557/6565",
+          "probability": "77531337/1600000000"
+        },
+        {
+          "conditional_concurrence": "3280/3281",
+          "probability": "21526641/1600000000"
+        },
+        {
+          "conditional_concurrence": "19681/19685",
+          "probability": "232475913/6400000000"
+        },
+        {
+          "conditional_concurrence": "29524/29525",
+          "probability": "69736869/6400000000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1601838851/2048000000"
+        },
+        {
+          "conditional_concurrence": "1/5",
+          "probability": "27/1000000"
+        },
+        {
+          "conditional_concurrence": "5/13",
+          "probability": "3159/20000000"
+        },
+        {
+          "conditional_concurrence": "19/35",
+          "probability": "5103/10000000"
+        },
+        {
+          "conditional_concurrence": "65/97",
+          "probability": "1909251/2000000000"
+        },
+        {
+          "conditional_concurrence": "211/275",
+          "probability": "1948617/2000000000"
+        },
+        {
+          "conditional_concurrence": "4/5",
+          "probability": "27/1000000"
+        },
+        {
+          "conditional_concurrence": "665/793",
+          "probability": "421432713/1000000000000"
+        },
+        {
+          "conditional_concurrence": "25/29",
+          "probability": "7047/20000000"
+        },
+        {
+          "conditional_concurrence": "77/85",
+          "probability": "37179/20000000"
+        },
+        {
+          "conditional_concurrence": "235/251",
+          "probability": "4940433/1000000000"
+        },
+        {
+          "conditional_concurrence": "713/745",
+          "probability": "26394903/4000000000"
+        },
+        {
+          "conditional_concurrence": "2155/2219",
+          "probability": "3537802737/1000000000000"
+        },
+        {
+          "conditional_concurrence": "40/41",
+          "probability": "9963/40000000"
+        },
+        {
+          "conditional_concurrence": "241/245",
+          "probability": "107163/40000000"
+        },
+        {
+          "conditional_concurrence": "725/733",
+          "probability": "43282917/4000000000"
+        },
+        {
+          "conditional_concurrence": "2179/2195",
+          "probability": "77767533/4000000000"
+        },
+        {
+          "conditional_concurrence": "6545/6577",
+          "probability": "10485862371/800000000000"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "53217/40000000"
+        },
+        {
+          "conditional_concurrence": "2185/2189",
+          "probability": "43086087/4000000000"
+        },
+        {
+          "conditional_concurrence": "6557/6565",
+          "probability": "232594011/8000000000"
+        },
+        {
+          "conditional_concurrence": "19675/19691",
+          "probability": "10464604731/400000000000"
+        },
+        {
+          "conditional_concurrence": "3280/3281",
+          "probability": "64579923/16000000000"
+        },
+        {
+          "conditional_concurrence": "19681/19685",
+          "probability": "697427739/32000000000"
+        },
+        {
+          "conditional_concurrence": "59045/59053",
+          "probability": "94149556119/3200000000000"
+        },
+        {
+          "conditional_concurrence": "29524/29525",
+          "probability": "209210607/32000000000"
+        },
+        {
+          "conditional_concurrence": "177145/177149",
+          "probability": "282432725127/16000000000000"
+        },
+        {
+          "conditional_concurrence": "265720/265721",
+          "probability": "141215033961/32000000000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "dense",
+    "spectrum": "zero_two_thirds",
+    "input_q": "9/10",
+    "input_m": "9/20",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": null,
+        "probability": "1/10"
+      },
+      {
+        "conditional_concurrence": "0",
+        "probability": "9/40"
+      },
+      {
+        "conditional_concurrence": "2/3",
+        "probability": "27/40"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "18350401/25600000"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "1387089/1638400000"
+        },
+        {
+          "conditional_concurrence": "2/3",
+          "probability": "2255067/327680000"
+        },
+        {
+          "conditional_concurrence": "12/13",
+          "probability": "5173389/163840000"
+        },
+        {
+          "conditional_concurrence": "62/63",
+          "probability": "13272903/163840000"
+        },
+        {
+          "conditional_concurrence": "312/313",
+          "probability": "34911081/327680000"
+        },
+        {
+          "conditional_concurrence": "1562/1563",
+          "probability": "92293587/1638400000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1601838851/2048000000"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "955017/5242880000"
+        },
+        {
+          "conditional_concurrence": "2/3",
+          "probability": "115008417/65536000000"
+        },
+        {
+          "conditional_concurrence": "12/13",
+          "probability": "263842839/26214400000"
+        },
+        {
+          "conditional_concurrence": "62/63",
+          "probability": "225639351/6553600000"
+        },
+        {
+          "conditional_concurrence": "312/313",
+          "probability": "1780465131/26214400000"
+        },
+        {
+          "conditional_concurrence": "1562/1563",
+          "probability": "4706972937/65536000000"
+        },
+        {
+          "conditional_concurrence": "7812/7813",
+          "probability": "4152148533/131072000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "all_present",
+    "spectrum": "point_half",
+    "input_q": "1",
+    "input_m": "1/2",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": "1/2",
+        "probability": "1"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "195/256"
+        },
+        {
+          "conditional_concurrence": "121/122",
+          "probability": "61/256"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1683/2048"
+        },
+        {
+          "conditional_concurrence": "364/365",
+          "probability": "365/2048"
+        }
+      ]
+    }
+  },
+  {
+    "group": "all_present",
+    "spectrum": "low_high",
+    "input_q": "1",
+    "input_m": "1/2",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": "1/5",
+        "probability": "1/2"
+      },
+      {
+        "conditional_concurrence": "4/5",
+        "probability": "1/2"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "195/256"
+        },
+        {
+          "conditional_concurrence": "211/275",
+          "probability": "11/4000"
+        },
+        {
+          "conditional_concurrence": "713/745",
+          "probability": "149/8000"
+        },
+        {
+          "conditional_concurrence": "2179/2195",
+          "probability": "439/8000"
+        },
+        {
+          "conditional_concurrence": "6557/6565",
+          "probability": "1313/16000"
+        },
+        {
+          "conditional_concurrence": "19681/19685",
+          "probability": "3937/64000"
+        },
+        {
+          "conditional_concurrence": "29524/29525",
+          "probability": "1181/64000"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1683/2048"
+        },
+        {
+          "conditional_concurrence": "665/793",
+          "probability": "793/1000000"
+        },
+        {
+          "conditional_concurrence": "2155/2219",
+          "probability": "6657/1000000"
+        },
+        {
+          "conditional_concurrence": "6545/6577",
+          "probability": "19731/800000"
+        },
+        {
+          "conditional_concurrence": "19675/19691",
+          "probability": "19691/400000"
+        },
+        {
+          "conditional_concurrence": "59045/59053",
+          "probability": "177159/3200000"
+        },
+        {
+          "conditional_concurrence": "177145/177149",
+          "probability": "531447/16000000"
+        },
+        {
+          "conditional_concurrence": "265720/265721",
+          "probability": "265721/32000000"
+        }
+      ]
+    }
+  },
+  {
+    "group": "all_present",
+    "spectrum": "zero_two_thirds",
+    "input_q": "1",
+    "input_m": "1/2",
+    "series_quality_factor_c": "1",
+    "allocated_input_slots": 6,
+    "input_distribution": [
+      {
+        "conditional_concurrence": "0",
+        "probability": "1/4"
+      },
+      {
+        "conditional_concurrence": "2/3",
+        "probability": "3/4"
+      }
+    ],
+    "output_distributions": {
+      "fixed_first_five": [
+        {
+          "conditional_concurrence": null,
+          "probability": "195/256"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "1/16384"
+        },
+        {
+          "conditional_concurrence": "2/3",
+          "probability": "15/16384"
+        },
+        {
+          "conditional_concurrence": "12/13",
+          "probability": "65/8192"
+        },
+        {
+          "conditional_concurrence": "62/63",
+          "probability": "315/8192"
+        },
+        {
+          "conditional_concurrence": "312/313",
+          "probability": "1565/16384"
+        },
+        {
+          "conditional_concurrence": "1562/1563",
+          "probability": "1563/16384"
+        }
+      ],
+      "all_six": [
+        {
+          "conditional_concurrence": null,
+          "probability": "1683/2048"
+        },
+        {
+          "conditional_concurrence": "0",
+          "probability": "1/131072"
+        },
+        {
+          "conditional_concurrence": "2/3",
+          "probability": "9/65536"
+        },
+        {
+          "conditional_concurrence": "12/13",
+          "probability": "195/131072"
+        },
+        {
+          "conditional_concurrence": "62/63",
+          "probability": "315/32768"
+        },
+        {
+          "conditional_concurrence": "312/313",
+          "probability": "4695/131072"
+        },
+        {
+          "conditional_concurrence": "1562/1563",
+          "probability": "4689/65536"
+        },
+        {
+          "conditional_concurrence": "7812/7813",
+          "probability": "7813/131072"
+        }
+      ]
+    }
+  }
+]

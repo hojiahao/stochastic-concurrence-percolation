@@ -1,0 +1,86 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{helvet}
+\renewcommand{\familydefault}{\sfdefault}
+\usepackage{amsmath,amssymb,pgfplots}
+\pgfplotsset{compat=1.18}
+\definecolor{blue}{HTML}{0072B2}
+\definecolor{red}{HTML}{D55E00}
+\definecolor{ink}{HTML}{263238}
+\definecolor{muted}{HTML}{697780}
+\begin{document}
+\begin{tikzpicture}[font=\fontsize{8}{9}\selectfont,text=ink]
+\path[use as bounding box] (0,0) rectangle (180mm,90mm);
+\pgfplotsset{base/.style={scale only axis,width=43mm,height=44mm,
+ tick label style={font=\fontsize{7}{8}\selectfont,text=ink},
+ label style={font=\fontsize{8}{9}\selectfont,text=ink},
+ axis line style={black!55,line width=.45pt},
+ tick style={black!55,line width=.4pt},tick align=outside,
+ axis x line*=bottom,axis y line*=left,
+ ymajorgrids=true,grid style={black!8,line width=.3pt},
+ scaled ticks=false,
+ legend style={draw=none,fill=none,font=\fontsize{7}{8}\selectfont,
+ cells={anchor=west},row sep=0pt},
+ every axis plot/.append style={line width=.85pt},clip=false}}
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (2mm,85mm) {a};
+\node[anchor=west] at (10mm,85mm) {Quality across depth};
+\node[anchor=west,text=muted] at (15mm,78mm) {$b=3$, $c=0.70$; $N=2^{17}$};
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (63mm,85mm) {b};
+\node[anchor=west] at (71mm,85mm) {Population check};
+\node[anchor=west,text=muted] at (76mm,78mm) {$b=3$, $c=0.70$; $n=512$};
+\node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (124mm,85mm) {c};
+\node[anchor=west] at (132mm,85mm) {Odd and even depths};
+\node[anchor=west,text=muted] at (137mm,78mm) {$c=0.55$, $h=0.90$};
+\begin{axis}[base,ymode=log,log basis y=10,at={(15mm,27mm)},anchor=south west,
+ xmin=1,xmax=512,xmode=log,log basis x=2,
+ xtick={1,8,64,512},xticklabels={1,8,64,512},
+ ymin=1e-4,ymax=1,ytick={1e-4,1e-3,1e-2,1e-1,1},
+ xlabel={Tree depth $n$},ylabel={Tail probability $\widehat P_h$},
+ legend pos=north east]
+\addplot[blue,,mark=*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_a_h9_10.csv};
+\addlegendentry{$h=0.90$}
+\addplot[red,,mark=*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_a_h49_50.csv};
+\addlegendentry{$h=0.98$}
+
+\end{axis}
+\begin{axis}[base,ymode=log,log basis y=10,at={(76mm,27mm)},anchor=south west,
+ xmin=.7,xmax=3.3,xtick={1,2,3},xticklabels={$2^{13}$,$2^{15}$,$2^{17}$},
+ ymin=1e-4,ymax=.2,ytick={1e-4,1e-3,1e-2,1e-1},
+ xlabel={Population size $N$}]
+\addplot[blue,,mark=*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_b_h9_10.csv};
+\addplot[red,,mark=*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_b_h49_50.csv};
+
+\end{axis}
+\begin{axis}[base,ymode=log,log basis y=10,width=39mm,at={(137mm,27mm)},anchor=south west,
+ xmin=100,xmax=540,xtick={128,256,512},xticklabels={127/128,255/256,511/512},
+ xticklabel style={font=\fontsize{6.5}{7.5}\selectfont},
+ ymin=0.0001,ymax=.03,
+ xlabel={Adjacent tree depths},legend pos=north west]
+\addplot[blue,solid,mark=triangle*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_c_b5_odd.csv};
+\addplot[blue,densely dashed,mark=o,mark size=1.65pt,mark options={solid,fill=white},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_c_b5_even.csv};
+\addplot[red,solid,mark=triangle*,mark size=1.65pt,mark options={solid},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_c_b6_odd.csv};
+\addlegendentry{$b=6$, odd}
+\addplot[red,densely dashed,mark=o,mark size=1.65pt,mark options={solid,fill=white},unbounded coords=jump,error bars/.cd,y dir=both,y explicit,error bar style={line width=.45pt},error mark options={rotate=90,mark size=1.8pt,line width=.45pt}]
+table[col sep=comma,x=plot_x,y=plot_y,y error minus=error_minus,y error plus=error_plus]{round8_quality_convergence_c_b6_even.csv};
+\addlegendentry{$b=6$, even}
+
+\node[anchor=north west,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (rel axis cs:0,-.32) {$b=5$: no sampled tail};
+\node[text=blue,font=\fontsize{7}{8}\selectfont] at (rel axis cs:0.05227272727272727,-.43) {$\blacktriangle$};
+\node[text=blue,font=\fontsize{7}{8}\selectfont] at (rel axis cs:0.3431818181818182,-.43) {$\blacktriangle$};
+\node[text=blue,font=\fontsize{7}{8}\selectfont] at (rel axis cs:0.925,-.43) {$\blacktriangle$};
+\node[text=blue,font=\fontsize{7}{8}\selectfont] at (rel axis cs:0.075,-.43) {$\circ$};
+\node[text=blue,font=\fontsize{7}{8}\selectfont] at (rel axis cs:0.3659090909090909,-.43) {$\circ$};
+\node[text=blue,font=\fontsize{7}{8}\selectfont] at (rel axis cs:0.9477272727272728,-.43) {$\circ$};
+
+\end{axis}
+\node[anchor=west,text=muted,font=\fontsize{7}{8}\selectfont] at (15mm,7mm)
+ {Eight independent population runs; intervals do not bound particle bias.};
+\end{tikzpicture}
+\end{document}

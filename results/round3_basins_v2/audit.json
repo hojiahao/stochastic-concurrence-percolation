@@ -1,0 +1,53 @@
+{
+  "branches": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "offsets": [
+    -0.02,
+    -0.005,
+    -0.001,
+    -0.00025,
+    0.0,
+    0.00025,
+    0.001,
+    0.005,
+    0.02
+  ],
+  "starts_per_c": 42,
+  "runs": 3402,
+  "checkpoints": [
+    8192,
+    32768,
+    65536
+  ],
+  "q_initial": [
+    0.001,
+    0.01,
+    0.1,
+    0.3,
+    0.6,
+    0.9,
+    1.0
+  ],
+  "conditional_quality_initial": [
+    1e-05,
+    0.001,
+    0.01,
+    0.1,
+    0.5,
+    1.0
+  ],
+  "window": 64,
+  "seconds": 107.01017049999973,
+  "arithmetic": "NumPy float64, odd polynomial mean update",
+  "orbit_distance": "maximum over initial-state pairs of minimum direct/swapped L-infinity distance between paired last-two (q,m) points; full-window F^2 residual reported separately",
+  "scope": "numerical basin audit; zero initial quality and exact empty state excluded; no proof of global attraction or absence of other attractors"
+}

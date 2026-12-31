@@ -1,0 +1,10 @@
+{
+  "all_assertions_passed": true,
+  "certificate_rows": 10,
+  "canonical_defect_positions": 30,
+  "all_labelled_shallow_positions": 126,
+  "additional_monotonicity_examples": 60,
+  "author_implementation_imported": false,
+  "arithmetic": "Exact Fraction",
+  "limitation": "All future depths follow analytic monotonicity, not the finite examples."
+}

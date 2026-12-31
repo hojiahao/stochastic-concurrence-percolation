@@ -1,0 +1,23 @@
+{
+  "mpmath_digits": 80,
+  "normal_forms_checked": 9,
+  "continuation_points_checked": 12,
+  "maximum_direct_Taylor_relative_error": "1.68991402409e-23",
+  "b3_Bernstein_positive_certificates": {
+    "P": [
+      "3/8",
+      "81/224",
+      "33/98",
+      "939/2744",
+      "225/343"
+    ],
+    "R": [
+      "3/2",
+      "45/28",
+      "411/196",
+      "3993/1372",
+      "1125/343"
+    ]
+  },
+  "scope": "Local bifurcation and physical fixed-point classification; global convergence not proved."
+}

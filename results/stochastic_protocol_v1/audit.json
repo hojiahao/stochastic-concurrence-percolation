@@ -1,0 +1,23 @@
+{
+  "protocol": "independent subtrees; available inputs only; singleton bypass; all-success purification; abort/discard on failure; no replenishment",
+  "scope": "rank-2 Bell mixture; ideal swapping; ideal joint boundary; no finite-time or finite-memory claim",
+  "known_prior_art": "binary moment dynamics and c=3/4 limit coincide with Fitch parsimony (Zhang et al. 2010; Roch and Wang 2021); not claimed new",
+  "seed": 2026123107,
+  "samples_per_tree": 200000,
+  "small_tree_cases": 12,
+  "monte_carlo_comparisons": 48,
+  "max_abs_mc_z": 1.7867370987778322,
+  "float_boundary_tolerance": 1e-13,
+  "exact_small_trees": "Python Fraction, no probability truncation",
+  "elapsed_seconds": 3.1175576999999066,
+  "sha256": {
+    "experiments\\validate_stochastic_tree.py": "567998477560feffd29303eb877c7c9b0a6cb22783c1044b49f25ef6e400eb19",
+    "src\\stochastic_tree.py": "f8a7853a8bc30eece6607e71524ecfa7ec24a73e1f626f799c184d78a554509a",
+    "results\\stochastic_protocol_v1\\exact_output_distributions.csv": "f82d51561a65d223a5e9cec48951a181d6f6a93713495fd7f1fbb80f7ad6a518",
+    "results\\stochastic_protocol_v1\\exact_small_trees.csv": "583662cc5c34b5247a87c7802a5cfebf8a8e7bc932a011bb2dd6b1c3e723b23c",
+    "results\\stochastic_protocol_v1\\finite_depth_moments.csv": "89cfe514c10a5f17abfebddf3edb065d6e9cae26bf07a4719a21ba189f7513b2",
+    "results\\stochastic_protocol_v1\\known_fitch_fixedpoint_checks.csv": "27b19ffbcd911043e3cda3a37f1fd98c1b089b1c97907a40631bb19762062cbd",
+    "results\\stochastic_protocol_v1\\monte_carlo_checks.csv": "aaa5a88f18716209f3589f1c33e2362d3a76059730e27de44aff27755a5cfaa1",
+    "results\\stochastic_protocol_v1\\same_kernel_tail_counterexample.csv": "94b84e15ca9f444b053be1e09f035a1c0d79cbe5379fb759007b5754fd116b22"
+  }
+}

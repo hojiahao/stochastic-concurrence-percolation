@@ -1,0 +1,38 @@
+{
+  "figure_width_mm": 179.9999222222222,
+  "figure_height_mm": 78.99999722222222,
+  "vector_pdf": true,
+  "raster_images_in_pdf": 0,
+  "fonts_all_embedded": true,
+  "type3_fonts": false,
+  "preview_dpi": 600,
+  "palette": [
+    "#0072B2",
+    "#D55E00"
+  ],
+  "typography_pt": {
+    "ticks": 8,
+    "axis_labels": 9,
+    "titles": 9,
+    "panel_labels": 10
+  },
+  "panel_a": "Two-step local certificate bounds near m=0; no global claim",
+  "panel_b": "Actual perfect-boundary depth-128 input backgrounds at c=.55",
+  "source_files": {
+    "results\\round7_mechanism\\mechanism_certificate.json": "8b50220503f04ab7def65f2883e5da8f19cbbb7248dad965ce3f0415639c4e85",
+    "results\\round7_cross_background\\local_probes.csv": "03c2c204a88d9ab240eaf9ce00b3b5f931df8614415dec753fbe23e6bbfa1e47"
+  },
+  "new_simulations_performed": false,
+  "tail_probabilities_inferred": false,
+  "sources_verified": true,
+  "outputs": [
+    "round7_mechanism.pdf",
+    "round7_mechanism.tex",
+    "round7_mechanism_600dpi.png",
+    "round7_mechanism_multipliers.csv",
+    "round7_mechanism_band_polygons.csv",
+    "round7_mechanism_cross_bars.csv",
+    "round7_mechanism_caption.txt",
+    "round7_mechanism_checks.txt"
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "cases": [
+    [
+      3,
+      "16/25"
+    ],
+    [
+      3,
+      "67/100"
+    ],
+    [
+      3,
+      "21/31"
+    ],
+    [
+      3,
+      "7/10"
+    ],
+    [
+      5,
+      "11/20"
+    ],
+    [
+      6,
+      "11/20"
+    ]
+  ],
+  "population_sizes": [
+    8192
+  ],
+  "replicates": 4,
+  "maximum_depth": 128,
+  "selected_depths": [
+    1,
+    2,
+    3,
+    8,
+    16,
+    32,
+    64,
+    127,
+    128
+  ],
+  "root_degree": "b+1; applied to depth-(n-1) bulk children",
+  "workers": 4,
+  "raw_rows": 6696,
+  "summary_rows": 1674,
+  "exact_shallow_rows": 210,
+  "comparison_buffer": 2e-12,
+  "elapsed_seconds": 4.742382699998416,
+  "uncertainty": "approximate between-run t intervals; no population-bias or simultaneous-coverage guarantee",
+  "zero_tail_certified_from_absent_samples": false,
+  "threshold_buffer_is_rigorous_roundoff_bound": false,
+  "primary_metric": "full-herald conditional quality; absent outputs count zero probability",
+  "gpu_used": false
+}

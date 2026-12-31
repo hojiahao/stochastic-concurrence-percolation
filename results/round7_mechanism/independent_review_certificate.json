@@ -1,0 +1,8 @@
+{
+  "all_checks_passed": true,
+  "independent_capture_transitions": 199,
+  "bernstein_nonnegative_coefficients": 2548,
+  "b5_axis_capture_depth": 129,
+  "b6_axis_capture_depth": 70,
+  "full_perfect_boundary_proof_claimed": false
+}
