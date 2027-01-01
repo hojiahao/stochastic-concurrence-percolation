@@ -1,5 +1,5 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "repository": "https://github.com/hojiahao/stochastic-concurrence-percolation",
   "files": {
     ".gitattributes": {
@@ -16,7 +16,7 @@
     },
     "CITATION.cff": {
       "bytes": 406,
-      "sha256": "aed041c3223a54fcff14cb5a47ff849e23fe201ca3cfeae75df502eb292601d1"
+      "sha256": "55205e39d2e48e43172b3c71a0fb3094b9115a9ad6cca85f8389d4c5888d8157"
     },
     "DATA_LICENSE.md": {
       "bytes": 415,
@@ -31,8 +31,8 @@
       "sha256": "d5627cd2eded8c9a07f849d3e70e3dab734eab7a522ec72ed1f0d47104576759"
     },
     "experiments/build_quantum_recovery_figure.py": {
-      "bytes": 12068,
-      "sha256": "7420c013848dca32c3ef49b77810ce16cd7cbded7a79ddb5ca226d074537fcc0"
+      "bytes": 12395,
+      "sha256": "b00e443050420a39b28cecfdabea4f61b8ddfe0158ce16fde51ff48b8c1719f3"
     },
     "experiments/build_round2_figure.py": {
       "bytes": 5430,
@@ -51,8 +51,8 @@
       "sha256": "c9615e8845814c8deb84683a46f8d62012c27dd375d94d76585242d2a49a375d"
     },
     "experiments/build_round9_figures.py": {
-      "bytes": 15574,
-      "sha256": "3a82bb74b11835f77b8e03173b0e8fa36c69753b706da7b1ef5c2dcc84e027bd"
+      "bytes": 16096,
+      "sha256": "7b5ae08a177c5e309f6778b6004f497c3524eec7bbf57c6253249320bd56cfc7"
     },
     "experiments/build_validation_figure.py": {
       "bytes": 4449,
@@ -69,6 +69,10 @@
     "experiments/reproduce_self_averaging.py": {
       "bytes": 6098,
       "sha256": "e316d722e76d5254ed480b701ee856dd68c35d179bf138e58e8bd3c103d56625"
+    },
+    "experiments/round10_rank4_extensions.py": {
+      "bytes": 17320,
+      "sha256": "75a1789df72c814c8f0e22886fa5cbef7ff2c1d085237490a6bc9676b0978008"
     },
     "experiments/round2_protocol_scan.py": {
       "bytes": 5207,
@@ -103,8 +107,8 @@
       "sha256": "9a602bf895abd888d67ae53f67fa35637f7a94d179c3581eb79d65775ccd36ea"
     },
     "experiments/round9_rank4_audit.py": {
-      "bytes": 19697,
-      "sha256": "3cfbb96a24aadf5c8e8c9df5922d8f804c5a4fd29161d80c10aa9ad7c3e08297"
+      "bytes": 20164,
+      "sha256": "6d83145a78f221be5a1498881f974c8674d75ce9a239fb64a77ad542980ee45a"
     },
     "experiments/validate_stochastic_tree.py": {
       "bytes": 7428,
@@ -123,8 +127,12 @@
       "sha256": "3ad2e89323162695e464c7b060eef0481df4296e9b05f911fedc9a7b92976491"
     },
     "README.md": {
-      "bytes": 11122,
-      "sha256": "b9f86a63b98d15f3f70617d6578b7a946a6bec899762a5b3ff5cd4204ea99a2c"
+      "bytes": 7232,
+      "sha256": "022b4d76703d6edd5ff48fd80ae583f12912bf3349613a2d55a414d5b5cf4fa5"
+    },
+    "REPRODUCIBILITY.md": {
+      "bytes": 6217,
+      "sha256": "c37b160e895a56f378658db90c5b5910b5a337360ea0f087af9a13305757172b"
     },
     "requirements.txt": {
       "bytes": 105,
@@ -179,28 +187,28 @@
       "sha256": "63ca4a2c2ebaec03f74843318e83729ec0c45abdf6a986b3ec2236f87ba44f1b"
     },
     "results/figures/quantum_landscape_main.csv": {
-      "bytes": 7423,
-      "sha256": "7eca50d509eddd7f3e0a303751d1d4f8d9136ac9c0cc1d4099fe8040459d3dfe"
+      "bytes": 7467,
+      "sha256": "056e052300d0874e6edeffae2a00f38fd46b545868f661c30eea697f6ef5ca0c"
     },
     "results/figures/quantum_landscape_maj.csv": {
-      "bytes": 2111,
-      "sha256": "163a01fae9f57770dd39895d504b9982181fb7188fb1c59c47ba81d7e7249284"
+      "bytes": 2120,
+      "sha256": "f8881e50dfbf1739f1b7fef7f8fc7863e37a182a5b6de6f3045673d80e70a19f"
     },
     "results/figures/quantum_landscape_reversal.pdf": {
-      "bytes": 89307,
-      "sha256": "aec66e0e3a083998b46804c9cd84a6d3529f4a1bf50e5304d91c8ee3d81e3940"
+      "bytes": 89140,
+      "sha256": "53f0ac352718a32d55478f2fc5c3c922427a5c43ddbb5af07cc02744f576b102"
     },
     "results/figures/quantum_landscape_reversal.tex": {
-      "bytes": 5583,
-      "sha256": "d1fc27f0f3d677de23e4fb60764d7aed4d833142fd7cc3dc8926d2c1d192deb5"
+      "bytes": 5588,
+      "sha256": "f4bd74c7a5032783b6abb987ee1d57974cbb411adced167564d71456eda8d37e"
     },
     "results/figures/quantum_landscape_reversal_manifest.json": {
       "bytes": 590,
-      "sha256": "08e8c1bd46670566cd3961eb1a14fb71ca3500ad3e1bd98221f06ebc05625612"
+      "sha256": "d12504a7f971bd3d9e48839469f73047adc9315e4d6a8c6d30ea8d19254ae3e8"
     },
     "results/figures/quantum_landscape_thinned.csv": {
-      "bytes": 5214,
-      "sha256": "8250fda3ffc764509902c16eecc7349d7cc01063109a7f7b73bcf09e255d3f6a"
+      "bytes": 5257,
+      "sha256": "b3624a8bbb7f5632622868acc72565cc03367c90a6d1908597ab203ca04d54fa"
     },
     "results/figures/quantum_protocol.pdf": {
       "bytes": 129709,
@@ -235,20 +243,20 @@
       "sha256": "9ed2c7f5bcd30ddfe2ba63599ba31d298b27df4d2881f0d095f24257dbf5ac31"
     },
     "results/figures/quantum_rank4_werner.pdf": {
-      "bytes": 133070,
-      "sha256": "e1c49464761cf61d45d654abb59d553be996b097ce74b52f69ab944a3428cc23"
+      "bytes": 107571,
+      "sha256": "fca212a6c5acb3ed537ec2d81a85df379bb449ccff736fa3476e4f2809b01775"
     },
     "results/figures/quantum_rank4_werner.tex": {
-      "bytes": 3834,
-      "sha256": "ca51dccb1d0bdb00ad400d669793ed76f384733806f2eccf0272b8976a910ea6"
+      "bytes": 4097,
+      "sha256": "9c316d74e749afd400b462fd6378dff6d022c026ae8b527441c43b77deb6b732"
     },
     "results/figures/quantum_rank4_werner_manifest.json": {
-      "bytes": 562,
-      "sha256": "ace3091d18dc9ece8dd275846676be13351e1545863c529e96426fe3bdabf200"
+      "bytes": 693,
+      "sha256": "5ba31c3b2c25c369a46e2ae26344c8807f356bad47fc099093b80417fc9aa467"
     },
     "results/figures/quantum_recovery_reversal.pdf": {
       "bytes": 139140,
-      "sha256": "26456c9404ee913c44f70787d55d35672e8a9381f0d8a18916b385a38aea4d33"
+      "sha256": "bf4507f6cdd10d5fb102467a32c0a8f854af959d3c6e11812e575ce6f8ed4fa7"
     },
     "results/figures/quantum_recovery_reversal.tex": {
       "bytes": 4851,
@@ -279,8 +287,8 @@
       "sha256": "c68484cd51a6d75c64c4d290fc6c0ea837aa9354c9aa93ed56c9aa5e0009a46a"
     },
     "results/figures/quantum_recovery_reversal_validation.json": {
-      "bytes": 2694,
-      "sha256": "47a2f881f1e9adaa545aec0d9e25bb6567b1b088cffcc2d27603141fc19785a0"
+      "bytes": 2822,
+      "sha256": "2675e03a7784d8a334f9157691518ec27b8e659da815cf4ca1f8703f8f8f3e57"
     },
     "results/figures/quantum_reversal_abort_poly.csv": {
       "bytes": 4960,
@@ -291,12 +299,12 @@
       "sha256": "913e3f1a248739d2b15fd8c4b7609e7c62978cd91f3a010840b0c0b254874b6f"
     },
     "results/figures/quantum_werner_curves.csv": {
-      "bytes": 55246,
-      "sha256": "ce7b46b11653e46a91954ba00ad702fddd00e996a0a13643dfe865035dfca8cc"
+      "bytes": 129967,
+      "sha256": "e5729bcae3ac2a9b7c342b4b689b45516f9e765d1f86390f9f3e1c566b474e59"
     },
     "results/figures/quantum_werner_thresholds.csv": {
-      "bytes": 445,
-      "sha256": "6fee363b52dc57cef4219092c738d39601b7a9303c8531b70fe85d89ab04d6c9"
+      "bytes": 594,
+      "sha256": "ec557a980c23888855d4d9a6c348eca515e5514517f37c615ce5f566b3917688"
     },
     "results/figures/round2_depth_trace.csv": {
       "bytes": 1281,
@@ -565,6 +573,30 @@
     "results/quantum_upgrade_recovery/recovery_extinction_certificate.py": {
       "bytes": 4445,
       "sha256": "d2fbbf0ed7725bb1347bff87ab421860ed37197a0f4764854f445a06cc0ec26c"
+    },
+    "results/round10_rank4_ext/hadamard_b6_resonant_probe.csv": {
+      "bytes": 1920,
+      "sha256": "71fc76f44b6c82f74694a9854a2e6f157dfc3fcd5645a06941316b360f8dabf6"
+    },
+    "results/round10_rank4_ext/noisy_gate_tolerance.csv": {
+      "bytes": 1305,
+      "sha256": "14c98f7163bfcdc15ead80e9f9034f1066c1046af7bb25049bee5b953e8704ea"
+    },
+    "results/round10_rank4_ext/repeated_dejmps_werner.csv": {
+      "bytes": 782,
+      "sha256": "4e49a1d1a498a796c6bc3e970966172ae151bde015a6ba78c93b258f832bd303"
+    },
+    "results/round10_rank4_ext/summary.json": {
+      "bytes": 11749,
+      "sha256": "17cc01d8ebdbbf68fa03565cf634e2429d760f5b32b1163d539e3bbf1065d9e3"
+    },
+    "results/round10_werner_cert/certify_werner.py": {
+      "bytes": 20476,
+      "sha256": "a569ee482e6d04b8b06a6ec908c12c6953e2056a5346c1d5bf028595144e571a"
+    },
+    "results/round10_werner_cert/werner_4d_certificates.json": {
+      "bytes": 5797,
+      "sha256": "eec4efd844b22cb8f601c5eee77381017d245a15eba2168fb500e29a7fdfc97d"
     },
     "results/round2_scan/audit.json": {
       "bytes": 783,
@@ -1023,12 +1055,12 @@
       "sha256": "8b3b1109322311378a1c9a475a3867c8daaf36f819d573524369679012d7bd9d"
     },
     "results/round9_global_landscape/branch_landscape.csv": {
-      "bytes": 7423,
-      "sha256": "7eca50d509eddd7f3e0a303751d1d4f8d9136ac9c0cc1d4099fe8040459d3dfe"
+      "bytes": 7467,
+      "sha256": "056e052300d0874e6edeffae2a00f38fd46b545868f661c30eea697f6ef5ca0c"
     },
     "results/round9_global_landscape/compute_landscape.py": {
-      "bytes": 11981,
-      "sha256": "80545ef4a077df4c6bce77b2e2dc6562aab3a7093220c16a0a45205dc3a2a520"
+      "bytes": 11853,
+      "sha256": "399e81e112c3de14d4fe58433eda569f732d40d2435e48b967d35ac13de160a1"
     },
     "results/round9_global_landscape/resource_budget.csv": {
       "bytes": 11877,
@@ -1043,8 +1075,8 @@
       "sha256": "ce2402f4759f77de323f413b928a110f050a1d37d3da078e253d883037f1f178"
     },
     "results/round9_rank4/werner_curves.csv": {
-      "bytes": 55246,
-      "sha256": "ce7b46b11653e46a91954ba00ad702fddd00e996a0a13643dfe865035dfca8cc"
+      "bytes": 129967,
+      "sha256": "e5729bcae3ac2a9b7c342b4b689b45516f9e765d1f86390f9f3e1c566b474e59"
     },
     "results/round9_rank4/werner_thresholds.csv": {
       "bytes": 2987,
@@ -1146,6 +1178,10 @@
       "bytes": 6854,
       "sha256": "cafc39ca25e511ca2a730cfa197b203ca7f58a85ec4e268172e99d77e5ae3c8b"
     },
+    "tests/test_round10_extensions.py": {
+      "bytes": 5056,
+      "sha256": "4effdd67abd30b13c786bfbd6f8e31f2da15c084b2dab5809a7eb38133d07641"
+    },
     "tests/test_self_averaging.py": {
       "bytes": 2046,
       "sha256": "b8e8465b6076ee51f4e6172620cd3ba32ec58ec37c5ae757083ccd5c392a5716"
@@ -1156,7 +1192,7 @@
     }
   },
   "release_scope": {
-    "verified_new_results": "results/quantum_upgrade_* and results/round9_* (including all 9 vector manuscript figures and 108 unit tests)",
+    "verified_new_results": "results/quantum_upgrade_*, results/round9_*, and results/round10_* (all 9 vector manuscript figures, REPRODUCIBILITY.md, and 114 unit tests)",
     "excluded_one_use_or_external_source_scripts": [
       "audit_correspondence.py",
       "build_quantum_manuscript.py",

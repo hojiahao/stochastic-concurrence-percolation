@@ -172,11 +172,12 @@ def majority_threshold(b: int) -> float | None:
 def compute_branch_landscape():
     rows = []
     for b in range(2, 41):
-        # 1. Axis attractor analysis for abort-on-rejection
-        q = 0.314159265358979
-        for _ in range(12000):
+        # 1. Axis attractor analysis for abort-on-rejection from the standard initial state q_0 = 1
+        # (total depth 32,768; retain the last half N = 16,384, matching Appendix J).
+        q = 1.0
+        for _ in range(16384):
             q = f_abort_stable(b, q)
-        N_meas = 8192
+        N_meas = 16384
         orb = np.empty(N_meas)
         lyap_q = 0.0
         log_trans = 0.0
@@ -189,34 +190,30 @@ def compute_branch_landscape():
         lyap_q /= N_meas
         c_abort_local = math.exp(-log_trans / N_meas)
 
-        # Detect period up to 32
+        # Detect period candidates up to 32 (finite-orbit diagnostic; does not prove chaos)
         period = 0
         for p in range(1, 33):
             if np.max(np.abs(orb[p:] - orb[:-p])) < 1e-9:
                 period = p
                 break
-        regime = f"period-{period}" if period > 0 else ("chaotic" if lyap_q > 1e-4 else "high-period")
+        regime = f"period-{period}" if period > 0 else ("irregular" if lyap_q > 1e-4 else "high-period")
 
-        # 2. Active random-thinning optimization (keep each child independently with prob theta in (0, 1])
+        # 2. Active random-thinning optimization from q_0 = 1 (keep each child independently with prob theta)
         best_c_thin = c_abort_local
         best_theta = 1.0
         if b >= 12:
             for ti in range(50, 201):
                 th = ti / 200.0
-                qt = 0.314159
-                for _ in range(2000):
-                    log_a = math.log(1.0 - th * qt / 2.0)
-                    log_1mq = math.log(1.0 - th * qt)
-                    qt = 2.0 * math.exp(b * log_a) * (-math.expm1(b * (log_1mq - log_a)))
+                qt = 1.0
+                for _ in range(4096):
+                    qt = f_abort_stable(b, th * qt)
                 if qt < 1e-14:
                     continue
                 lt = 0.0
-                for _ in range(2000):
+                for _ in range(4096):
                     lt += math.log(b * th) + (b - 1) * math.log(1.0 - th * qt / 2.0)
-                    log_a = math.log(1.0 - th * qt / 2.0)
-                    log_1mq = math.log(1.0 - th * qt)
-                    qt = 2.0 * math.exp(b * log_a) * (-math.expm1(b * (log_1mq - log_a)))
-                ct = math.exp(-lt / 2000)
+                    qt = f_abort_stable(b, th * qt)
+                ct = math.exp(-lt / 4096)
                 if ct < best_c_thin:
                     best_c_thin = ct
                     best_theta = th

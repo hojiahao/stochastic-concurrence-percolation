@@ -49,6 +49,7 @@ PAPER_FIGS = ROOT / "manuscript" / "figures"
 LANDSCAPE_CSV = ROOT / "results" / "round9_global_landscape" / "branch_landscape.csv"
 WERNER_TH_CSV = ROOT / "results" / "round9_rank4" / "werner_thresholds.csv"
 WERNER_CURVES_CSV = ROOT / "results" / "round9_rank4" / "werner_curves.csv"
+REP_DEJMPS_CSV = ROOT / "results" / "round10_rank4_ext" / "repeated_dejmps_werner.csv"
 REVERSAL_CERT = ROOT / "results" / "round9_reversal" / "reversal_certificates.json"
 
 
@@ -113,11 +114,11 @@ LANDSCAPE_TEX = PREAMBLE + r'''
 \addplot[black!22,dotted,line width=.55pt,forget plot] coordinates {(10.5,0.14) (10.5,0.95)};
 \node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:3.2,0.94) {fixed};
 \node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:7.6,0.94) {per.-2};
-\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:21,0.94) {per.-4+ / chaos};
+\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:21,0.94) {per.-4+ / irreg.};
 % Reference curves
 \addplot[muted,densely dotted,line width=.9pt]
  table[col sep=comma,x=b,y=c_effective_branch]{quantum_landscape_main.csv};
-\addlegendentry{Eff.\ branch [7]}
+\addlegendentry{Wang et al.\ (eff.)}
 \addplot[green,dashed,line width=1.0pt]
  table[col sep=comma,x=b,y=c_seq_exact]{quantum_landscape_main.csv};
 \addlegendentry{Seq.\ recovery}
@@ -167,29 +168,33 @@ LANDSCAPE_TEX = PREAMBLE + r'''
  at (axis cs:0.5345,0.161) {$[0.534,0.535]$};
 \end{axis}
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
- at (16mm,5mm) {Shaded zone: universal extinction $bc^2\le 1$ (EKPS)};
+ at (16mm,5mm) {Shaded zone: all-branch extinction $bc^2\le 1$ (EKPS)};
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
  at (106mm,5mm) {Gray band: sequential extinct, abort persists};
 ''' + ENDING
 
 WERNER_TEX = PREAMBLE + r'''
 \node[anchor=west,font=\fontsize{9}{10}\selectfont] at (15mm,76mm) {Werner-state thresholds across rotations};
-\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {First-order onset in average fidelity};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {Sharp jump in average fidelity};
 \begin{axis}[base,at={(16mm,17mm)},anchor=south west,
- xmin=1.8,xmax=8.2,ymin=0.880,ymax=0.972,
+ xmin=1.8,xmax=8.2,ymin=0.835,ymax=0.986,
  xtick={2,3,4,5,6,7,8},
- ytick={0.88,0.90,0.92,0.94,0.96},yticklabels={0.88,0.90,0.92,0.94,0.96},
+ ytick={0.84,0.86,0.88,0.90,0.92,0.94,0.96,0.98},yticklabels={0.84,0.86,0.88,0.90,0.92,0.94,0.96,0.98},
  xlabel={Bulk branching number $b$},ylabel={Critical Werner parameter $w_c$},
- legend style={at={(0.98,0.98)},anchor=north east}]
-\addplot[blue,mark=*,mark size=1.7pt,line width=1.0pt]
+ legend style={at={(0.99,0.985)},anchor=north east,legend columns=2,
+ column sep=2pt,font=\fontsize{6.3}{7.3}\selectfont}]
+\addplot[blue,mark=*,mark size=1.6pt,line width=1.0pt]
  table[col sep=comma,x=b,y=hadamard]{quantum_werner_thresholds.csv};
-\addlegendentry{Hadamard ($H\otimes H$)}
-\addplot[red,dashed,mark=square*,mark size=1.6pt,line width=1.0pt]
+\addlegendentry{Hadamard}
+\addplot[red,dashed,mark=square*,mark size=1.5pt,line width=1.0pt]
  table[col sep=comma,x=b,y=dejmps]{quantum_werner_thresholds.csv};
-\addlegendentry{DEJMPS ($R_x\otimes R_x^\dagger$)}
-\addplot[green,mark=triangle*,mark size=2.0pt,line width=1.05pt]
+\addlegendentry{DEJMPS batch}
+\addplot[green,mark=triangle*,mark size=1.9pt,line width=1.05pt]
  table[col sep=comma,x=b,y=cyclic]{quantum_werner_thresholds.csv};
-\addlegendentry{Cyclic ($SH\otimes S^\dagger H$)}
+\addlegendentry{Cyclic Clifford}
+\addplot[ink,densely dashdotted,mark=diamond*,mark size=1.9pt,line width=1.0pt]
+ table[col sep=comma,x=b,y=repeated_dejmps]{quantum_werner_thresholds.csv};
+\addlegendentry{Repeated DEJMPS}
 \end{axis}
 
 \begin{axis}[base,at={(108mm,17mm)},anchor=south west,
@@ -198,26 +203,26 @@ WERNER_TEX = PREAMBLE + r'''
  xticklabel style={/pgf/number format/fixed,/pgf/number format/precision=2,
  /pgf/number format/fixed zerofill},
  ytick={0.25,0.50,0.75,1.00},yticklabels={0.25,0.50,0.75,1.00},
- xlabel={Link Werner parameter $w$},ylabel={Average fidelity $\bar F_\infty$},
+ xlabel={Link Werner parameter $w$},ylabel={Tail-averaged fidelity $\bar F$},
  legend style={at={(0.98,0.08)},anchor=south east}]
 \addplot[black!35,dotted,line width=.7pt,forget plot]
  coordinates {(0.88,0.50) (0.96,0.50)};
 \node[anchor=south,text=muted,font=\fontsize{7}{8}\selectfont]
  at (axis cs:0.907,0.51) {separability $\bar F=1/2$};
 \addplot[green,line width=1.05pt]
- table[col sep=comma,x=w,y=cyclic_b6_even]{quantum_werner_curves.csv};
+ table[col sep=comma,x=w,y=cyclic_b6_tail64_avg]{quantum_werner_curves.csv};
 \addlegendentry{Cyclic, $b=6$}
 \addplot[blue,dashed,line width=1.0pt]
- table[col sep=comma,x=w,y=hadamard_b5_even]{quantum_werner_curves.csv};
+ table[col sep=comma,x=w,y=hadamard_b5_tail64_avg]{quantum_werner_curves.csv};
 \addlegendentry{Hadamard, $b=5$}
 \addplot[red,line width=1.0pt]
- table[col sep=comma,x=w,y=hadamard_b6_even]{quantum_werner_curves.csv};
+ table[col sep=comma,x=w,y=hadamard_b6_tail64_avg]{quantum_werner_curves.csv};
 \addlegendentry{Hadamard, $b=6$}
 \end{axis}
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
  at (16mm,5mm) {Link fidelity $F_{\rm link}=(1+3w)/4$; exact 4D Pauli recursion};
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
- at (108mm,5mm) {Discontinuous jump from $0.25$ to $>0.79$ at $w_c$};
+ at (108mm,5mm) {64-layer tail average after $10^4$ layers; sharp jump at $w_c$};
 ''' + ENDING
 
 
@@ -257,12 +262,15 @@ def prepare_data():
     poly += [{"c": r["c"], "m": r["abort_even"]} for r in rev_rows[::-1]]
     write_csv(OUT / "quantum_reversal_abort_poly.csv", poly)
 
-    # 3. Werner threshold table pivoted by rotation
+    # 3. Werner threshold table pivoted by rotation + repeated binary DEJMPS
     wth = read_csv(WERNER_TH_CSV)
     by_b: dict[int, dict] = {}
     for r in wth:
         b = int(r["b"])
         by_b.setdefault(b, {"b": b})[r["rotation"]] = r["w_c"]
+    for r in read_csv(REP_DEJMPS_CSV):
+        b = int(r["b"])
+        by_b.setdefault(b, {"b": b})["repeated_dejmps"] = r["w_c"]
     write_csv(OUT / "quantum_werner_thresholds.csv", [by_b[b] for b in sorted(by_b)])
 
     # 4. Werner fidelity curves (copy into OUT for PGFPlots cwd)
@@ -330,7 +338,7 @@ def compile_and_check(stem: str, tex: str, source_paths: list[Path]) -> dict:
 def main():
     prepare_data()
     m1 = compile_and_check("quantum_landscape_reversal", LANDSCAPE_TEX, [LANDSCAPE_CSV, REVERSAL_CERT])
-    m2 = compile_and_check("quantum_rank4_werner", WERNER_TEX, [WERNER_TH_CSV, WERNER_CURVES_CSV])
+    m2 = compile_and_check("quantum_rank4_werner", WERNER_TEX, [WERNER_TH_CSV, WERNER_CURVES_CSV, REP_DEJMPS_CSV])
     print(json.dumps({"figures": [m1, m2]}, indent=2))
 
 

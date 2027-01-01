@@ -380,22 +380,32 @@ def scan_werner_phase_diagram():
                 "two_step_residual_above": res2,
             })
 
-    # Also compute full F_bar(w) curves for b=3, 5, 6 (hadamard, dejmps, cyclic) for plotting.
-    curve_rows = []
+    # Compute full F_bar(w) curves for b=3, 5, 6 (hadamard, dejmps, cyclic) WITHOUT early breaking:
+    # run 10,000 exact layers from (1, 1, 1, 1), then average over a 64-layer tail window
+    # (depths 10,001..10,064) while also recording the terminal even/odd values.
     ws = np.linspace(0.86, 0.99, 261)
-    for w in ws:
-        row = {"w": float(w), "F_link": float((1 + 3 * w) / 4)}
-        for rot in ("hadamard", "dejmps", "cyclic"):
-            for b in (3, 5, 6):
-                q = mz = mx = my = 1.0
-                for _ in range(10000):
-                    q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (w, w, w), b, rotation=rot)
-                    if abs(average_fidelity(q, mz, mx, my) - 0.25) < 1e-8:
-                        break
-                q2, mz2, mx2, my2 = rank4_moment_step(q, mz, mx, my, (w, w, w), b, rotation=rot)
-                row[f"{rot}_b{b}_even"] = float(average_fidelity(q, mz, mx, my))
-                row[f"{rot}_b{b}_odd"] = float(average_fidelity(q2, mz2, mx2, my2))
-        curve_rows.append(row)
+    curve_data: dict[str, np.ndarray] = {"w": ws, "F_link": (1.0 + 3.0 * ws) / 4.0}
+    for rot in ("hadamard", "dejmps", "cyclic"):
+        for b in (3, 5, 6):
+            q = np.ones_like(ws)
+            mz = np.ones_like(ws)
+            mx = np.ones_like(ws)
+            my = np.ones_like(ws)
+            for _ in range(10000):
+                q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (ws, ws, ws), b, rotation=rot)
+            curve_data[f"{rot}_b{b}_even"] = average_fidelity(q, mz, mx, my)
+            tail_sum = np.zeros_like(ws)
+            for step_i in range(64):
+                q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (ws, ws, ws), b, rotation=rot)
+                f_cur = average_fidelity(q, mz, mx, my)
+                if step_i == 0:
+                    curve_data[f"{rot}_b{b}_odd"] = f_cur
+                tail_sum += f_cur
+            curve_data[f"{rot}_b{b}_tail64_avg"] = tail_sum / 64.0
+
+    curve_rows = []
+    for i in range(len(ws)):
+        curve_rows.append({k: float(v[i]) for k, v in curve_data.items()})
 
     # Biased Pauli noise perturbation away from rank-2 (p_Z = eps_Z):
     # Link Bell probs: (1-eps_Z)*(1+c)/2, (1-eps_Z)*(1-c)/2, eps_Z*(1+c)/2, eps_Z*(1-c)/2

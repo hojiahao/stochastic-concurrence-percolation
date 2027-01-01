@@ -27,7 +27,8 @@ STEM='quantum_recovery_reversal'
 CERT_DIR=ROOT/'results'/'quantum_upgrade_recovery'
 CERTIFICATES=(CERT_DIR/'abort_persistence_certificate.json',
               CERT_DIR/'recovery_extinction_certificate.json',
-              CERT_DIR/'bounded_review.json')
+              CERT_DIR/'bounded_review.json',
+              ROOT/'results'/'round9_reversal'/'reversal_certificates.json')
 
 def sha(path):
     return hashlib.sha256(path.read_bytes()).hexdigest()
@@ -130,9 +131,12 @@ def main():
     abort_cert=json.loads(CERTIFICATES[0].read_text(encoding='utf-8'))
     recovery_cert=json.loads(CERTIFICATES[1].read_text(encoding='utf-8'))
     review=json.loads(CERTIFICATES[2].read_text(encoding='utf-8'))
+    interval_cert=json.loads(CERTIFICATES[3].read_text(encoding='utf-8'))
     assert abort_cert['c']=='267/500' and abort_cert['b']==6
     assert recovery_cert['contraction_factor_after_capture']=='1999/2000'
     assert review['all_passed'] is True
+    assert interval_cert['b6_sequential_extinction']['all_c_at_most']=='107/200'
+    assert interval_cert['b6_sequential_extinction']['trapping_interval']==['3333/5000','4/5']
     depths=8192;rows=[];max_q_err=max_m_abs=max_m_rel=0.
     qf=mf=rf=sf=1.
     with mp.workdps(80):

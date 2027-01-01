@@ -47,12 +47,13 @@
     "results\\quantum_upgrade_recovery\\abort_persistence_certificate.json": "021c8a149176794e2e675e091767bf4cb9dd37b612689f529513398a79084615",
     "results\\quantum_upgrade_recovery\\recovery_extinction_certificate.json": "bcbc572646d27ec415c88dbe0b03c9b21a638f7eb24ed2ff21b2660dc5fab6da",
     "results\\quantum_upgrade_recovery\\bounded_review.json": "8b5b1c4dff8caadb31c91a6d635495605740179e068ea7dfd717d073dcac1bff",
+    "results\\round9_reversal\\reversal_certificates.json": "57253f9a6b4ef9036990d39a14b0c64be1c8b7663425efdc455b54ab371109a6",
     "src\\stochastic_tree.py": "811df1a3df89d48c070abd08369c72d1b7c6a7104442b277feeaeea52ff3becc",
     "src\\protocol_variants.py": "e36d324dc06f8972c4d93e57d82d7409632559470b17e88ac3a391b3c2016ffa",
-    "experiments\\build_quantum_recovery_figure.py": "7420c013848dca32c3ef49b77810ce16cd7cbded7a79ddb5ca226d074537fcc0"
+    "experiments\\build_quantum_recovery_figure.py": "b00e443050420a39b28cecfdabea4f61b8ddfe0158ce16fde51ff48b8c1719f3"
   },
-  "sha256_pdf": "26456c9404ee913c44f70787d55d35672e8a9381f0d8a18916b385a38aea4d33",
+  "sha256_pdf": "bf4507f6cdd10d5fb102467a32c0a8f854af959d3c6e11812e575ce6f8ed4fa7",
   "copy_hash_matches": true,
   "formal_main_tex_modified": false,
-  "runtime_seconds": 11.020355701446533
+  "runtime_seconds": 8.778902530670166
 }

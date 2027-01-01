@@ -6,8 +6,9 @@
   "embedded_fonts": true,
   "raster_images": 0,
   "sources_sha256": {
-    "experiments\\build_round9_figures.py": "3a82bb74b11835f77b8e03173b0e8fa36c69753b706da7b1ef5c2dcc84e027bd",
+    "experiments\\build_round9_figures.py": "7b5ae08a177c5e309f6778b6004f497c3524eec7bbf57c6253249320bd56cfc7",
     "results\\round9_rank4\\werner_thresholds.csv": "7127db1135a92a525ceb82f74cea0487fe9c4fecce7700aabc4a91ebcf95b805",
-    "results\\round9_rank4\\werner_curves.csv": "ce7b46b11653e46a91954ba00ad702fddd00e996a0a13643dfe865035dfca8cc"
+    "results\\round9_rank4\\werner_curves.csv": "e5729bcae3ac2a9b7c342b4b689b45516f9e765d1f86390f9f3e1c566b474e59",
+    "results\\round10_rank4_ext\\repeated_dejmps_werner.csv": "4e49a1d1a498a796c6bc3e970966172ae151bde015a6ba78c93b258f832bd303"
   }
 }

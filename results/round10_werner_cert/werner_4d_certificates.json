@@ -1,0 +1,222 @@
+{
+  "theorem": "Certified Rotation-Controlled Werner Entanglement Persistence and Separation",
+  "arithmetic": "Exact Fraction k-step contractive parallelepiped + outward interval entry (grid denominator 10^140)",
+  "certificates": [
+    {
+      "label": "b3_w0p92_cyclic_entangled",
+      "b": 3,
+      "w": "23/25",
+      "rotation": "cyclic",
+      "center": [
+        "186702965934927/250000000000000",
+        "600897336169849/1000000000000000",
+        "122625550661801/200000000000000",
+        "173347351554097/250000000000000"
+      ],
+      "r_y": "1/5000",
+      "contraction_step_k": 2,
+      "similarity_matrix_P": [
+        [
+          "-2977/10000",
+          "-5729/10000",
+          "-1653/5000",
+          "1151/2000"
+        ],
+        [
+          "-2919/5000",
+          "-751/2500",
+          "-5173/10000",
+          "3823/10000"
+        ],
+        [
+          "-1361/2500",
+          "-447/5000",
+          "-5891/10000",
+          "6721/10000"
+        ],
+        [
+          "-1309/2500",
+          "-7573/10000",
+          "0",
+          "2663/10000"
+        ]
+      ],
+      "k_step_P_norm_contraction_rho": 0.7981063727780034,
+      "fixed_point_radius_bound": 7.79665983266603e-15,
+      "inward_margins_decimal": [
+        4.037872544409951e-05,
+        0.00010986839146583369,
+        0.00010539419946488106,
+        0.0001509793075417673
+      ],
+      "entry_depth_from_perfect_boundary": 41,
+      "outer_union_F_bar_lower": 0.8878656899531713,
+      "outer_union_convex_concurrence_lower": 0.579601045977767,
+      "prefix_F_bar_lower": 0.8885787596633463,
+      "prefix_convex_concurrence_lower": 0.5804367310988024,
+      "converges_to_depolarized_fixed_point": false
+    },
+    {
+      "label": "b3_w0p92_hadamard_depolarized",
+      "b": 3,
+      "w": "23/25",
+      "rotation": "hadamard",
+      "center": [
+        "4/7",
+        "0",
+        "0",
+        "0"
+      ],
+      "r_y": "1/2000",
+      "contraction_step_k": 1,
+      "similarity_matrix_P": [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1029/2000",
+          "1029/2000",
+          "0",
+          "0"
+        ],
+        [
+          "343/400",
+          "-343/400",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ],
+      "k_step_P_norm_contraction_rho": 0.8624147513037728,
+      "fixed_point_radius_bound": 7.268221044596778e-140,
+      "inward_margins_decimal": [
+        6.87926243481136e-05,
+        6.87926243481136e-05,
+        0.0002823988431093238,
+        0.00024002630154830194
+      ],
+      "entry_depth_from_perfect_boundary": 81,
+      "outer_union_F_bar_lower": null,
+      "outer_union_convex_concurrence_lower": null,
+      "prefix_F_bar_lower": null,
+      "prefix_convex_concurrence_lower": null,
+      "converges_to_depolarized_fixed_point": true
+    },
+    {
+      "label": "b3_w0p92_dejmps_depolarized",
+      "b": 3,
+      "w": "23/25",
+      "rotation": "dejmps",
+      "center": [
+        "4/7",
+        "0",
+        "0",
+        "0"
+      ],
+      "r_y": "1/2000",
+      "contraction_step_k": 1,
+      "similarity_matrix_P": [
+        [
+          "0",
+          "0",
+          "1",
+          "0"
+        ],
+        [
+          "1029/2000",
+          "1029/2000",
+          "0",
+          "0"
+        ],
+        [
+          "0",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "343/400",
+          "-343/400",
+          "0",
+          "0"
+        ]
+      ],
+      "k_step_P_norm_contraction_rho": 0.8599098777389103,
+      "fixed_point_radius_bound": 7.138262026328115e-140,
+      "inward_margins_decimal": [
+        7.004506113054488e-05,
+        7.004506113054488e-05,
+        0.0002823988431093238,
+        0.00023873754409918014
+      ],
+      "entry_depth_from_perfect_boundary": 90,
+      "outer_union_F_bar_lower": null,
+      "outer_union_convex_concurrence_lower": null,
+      "prefix_F_bar_lower": null,
+      "prefix_convex_concurrence_lower": null,
+      "converges_to_depolarized_fixed_point": true
+    },
+    {
+      "label": "b6_w0p90_cyclic_entangled",
+      "b": 6,
+      "w": "9/10",
+      "rotation": "cyclic",
+      "center": [
+        "559065133133209/1000000000000000",
+        "5131365423893/12500000000000",
+        "83588121950671/200000000000000",
+        "526476287948567/1000000000000000"
+      ],
+      "r_y": "1/10000",
+      "contraction_step_k": 2,
+      "similarity_matrix_P": [
+        [
+          "-421/1250",
+          "-1447/2500",
+          "0",
+          "2837/10000"
+        ],
+        [
+          "-5681/10000",
+          "-907/2000",
+          "-933/5000",
+          "2993/10000"
+        ],
+        [
+          "-332/625",
+          "-39/80",
+          "-2541/10000",
+          "2139/2500"
+        ],
+        [
+          "-1327/2500",
+          "-4709/10000",
+          "1729/10000",
+          "-391/1250"
+        ]
+      ],
+      "k_step_P_norm_contraction_rho": 0.9316859231444038,
+      "fixed_point_radius_bound": 4.651019360492308e-14,
+      "inward_margins_decimal": [
+        2.3784577402346186e-05,
+        1.555691408153479e-05,
+        6.831407684710312e-06,
+        9.05916146729323e-05
+      ],
+      "entry_depth_from_perfect_boundary": 28,
+      "outer_union_F_bar_lower": 0.8555302130319572,
+      "outer_union_convex_concurrence_lower": 0.3976143692400765,
+      "prefix_F_bar_lower": 0.8469708329768346,
+      "prefix_convex_concurrence_lower": 0.334865076852529,
+      "converges_to_depolarized_fixed_point": false
+    }
+  ]
+}

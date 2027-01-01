@@ -44,11 +44,11 @@
 \addplot[black!22,dotted,line width=.55pt,forget plot] coordinates {(10.5,0.14) (10.5,0.95)};
 \node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:3.2,0.94) {fixed};
 \node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:7.6,0.94) {per.-2};
-\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:21,0.94) {per.-4+ / chaos};
+\node[anchor=north,text=muted,font=\fontsize{6.5}{7.5}\selectfont] at (axis cs:21,0.94) {per.-4+ / irreg.};
 % Reference curves
 \addplot[muted,densely dotted,line width=.9pt]
  table[col sep=comma,x=b,y=c_effective_branch]{quantum_landscape_main.csv};
-\addlegendentry{Eff.\ branch [7]}
+\addlegendentry{Wang et al.\ (eff.)}
 \addplot[green,dashed,line width=1.0pt]
  table[col sep=comma,x=b,y=c_seq_exact]{quantum_landscape_main.csv};
 \addlegendentry{Seq.\ recovery}
@@ -98,7 +98,7 @@
  at (axis cs:0.5345,0.161) {$[0.534,0.535]$};
 \end{axis}
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
- at (16mm,5mm) {Shaded zone: universal extinction $bc^2\le 1$ (EKPS)};
+ at (16mm,5mm) {Shaded zone: all-branch extinction $bc^2\le 1$ (EKPS)};
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
  at (106mm,5mm) {Gray band: sequential extinct, abort persists};
 \end{tikzpicture}
