@@ -4,8 +4,8 @@
    (a) Unified (b, c) phase-boundary landscape for b = 2..40 comparing:
        - Effective-branch approximation (Wang et al.)
        - Sequential recovery exact analytical threshold 1 / (2 - (2/3)^(b-1))
-       - Abort-on-rejection local transverse threshold (showing period-doubling / chaotic upturn)
-       - Active random-thinning abort threshold (b >= 15, theta < 1)
+       - Abort-on-rejection local transverse indicator (period-doubling / irregular upturn)
+       - Active random-thinning abort indicator (b >= 14, theta <= 1 on identical 32,768-step window)
        - Odd-b deterministic majority voting (bilateral bit-flip QEC benchmark)
        - Kesten-Stigum / EKPS information-theoretic lower bound 1/sqrt(b)
    (b) Certified global failure-rule phase-boundary reversal at b = 6 across
@@ -18,8 +18,8 @@
    (a) Exact 4D Pauli-moment closure thresholds w_c for Werner states across
        b = 2..8 under bilateral Hadamard (H x H), DEJMPS (R_x(pi/2) x R_x(-pi/2)),
        and cyclic Clifford ((S H) x (S^dag H)) rotations.
-   (b) First-order discontinuous jump in converged conditional average fidelity
-       F_bar(w) at threshold for b = 5 and b = 6 (contrasting with rank-2
+   (b) Abrupt finite-depth transition in 64-layer tail-averaged conditional fidelity
+       F_bar(w) after 10,000 exact layers for b = 5 and b = 6 (contrasting with rank-2
        continuous onset).
 
 All outputs are pure vector PDFs (width 180 mm), embedded Helvetica fonts,
@@ -127,7 +127,7 @@ LANDSCAPE_TEX = PREAMBLE + r'''
 \addlegendentry{Abort rule}
 \addplot[red,densely dashdotted,line width=.95pt]
  table[col sep=comma,x=b,y=c_abort_thinned]{quantum_landscape_thinned.csv};
-\addlegendentry{Thinned ($\theta<1$)}
+\addlegendentry{Thinned ($\theta\le 1$)}
 \addplot[ink,line width=.8pt]
  table[col sep=comma,x=b,y=c_ks_bound]{quantum_landscape_main.csv};
 \addlegendentry{EKPS $1/\sqrt{b}$}
@@ -175,12 +175,12 @@ LANDSCAPE_TEX = PREAMBLE + r'''
 
 WERNER_TEX = PREAMBLE + r'''
 \node[anchor=west,font=\fontsize{9}{10}\selectfont] at (15mm,76mm) {Werner-state thresholds across rotations};
-\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {Sharp jump in average fidelity};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {Abrupt transition in average fidelity};
 \begin{axis}[base,at={(16mm,17mm)},anchor=south west,
  xmin=1.8,xmax=8.2,ymin=0.835,ymax=0.986,
  xtick={2,3,4,5,6,7,8},
  ytick={0.84,0.86,0.88,0.90,0.92,0.94,0.96,0.98},yticklabels={0.84,0.86,0.88,0.90,0.92,0.94,0.96,0.98},
- xlabel={Bulk branching number $b$},ylabel={Critical Werner parameter $w_c$},
+ xlabel={Bulk branching number $b$},ylabel={Numerical threshold $w_c$},
  legend style={at={(0.99,0.985)},anchor=north east,legend columns=2,
  column sep=2pt,font=\fontsize{6.3}{7.3}\selectfont}]
 \addplot[blue,mark=*,mark size=1.6pt,line width=1.0pt]
@@ -222,7 +222,7 @@ WERNER_TEX = PREAMBLE + r'''
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
  at (16mm,5mm) {Link fidelity $F_{\rm link}=(1+3w)/4$; exact 4D Pauli recursion};
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
- at (108mm,5mm) {64-layer tail average after $10^4$ layers; sharp jump at $w_c$};
+ at (108mm,5mm) {64-layer tail average after $10^4$ layers; steep transition at $w_c$};
 ''' + ENDING
 
 

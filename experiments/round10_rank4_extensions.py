@@ -1,8 +1,8 @@
 """Round-10 extensions for rank-four Bell-diagonal stochastic purification:
 
 1. Exact density-operator verification of Briegel-Dur bilateral two-qubit
-   depolarizing CNOT gate noise (fidelity p_g) preserving exact 4D closure.
-2. Converged Werner-state thresholds w_c(b) across b = 2..8 for repeated
+   depolarizing CNOT gate noise (depolarizing parameter p_g) preserving exact 4D closure.
+2. Finite-depth (20,000-layer, no early stopping) Werner-state thresholds w_c(b) across b = 2..8 for repeated
    standard binary DEJMPS (eq:bell-dejmps-accumulator), plus equivalence check
    between per-layer output rotation and once-rotated input batch on Werner edges.
 3. Maximum tolerable CNOT gate error eps_g^max = 1 - p_g^max across b = 2..8
@@ -183,20 +183,46 @@ def verify_output_vs_once_rotated_equivalence():
 
 
 def scan_repeated_dejmps_werner():
-    """Scan converged Werner thresholds w_c(b) for repeated standard binary DEJMPS across b = 2..8."""
+    """Scan finite-depth (20,000-layer, no early break) Werner thresholds w_c(b)
+    for repeated standard binary DEJMPS across b = 2..8."""
+    def step_fast(p0, p1, p2, p3, w, b):
+        q = p0 + p1 + p2 + p3
+        if q <= 0.0:
+            return 0.0, 0.0, 0.0, 0.0
+        shift = 0.25 * (1.0 - w) * q
+        s0 = w * p0 + shift
+        s1 = w * p1 + shift
+        s2 = w * p2 + shift
+        s3 = w * p3 + shift
+        omq = 1.0 - q
+        a0 = a1 = a2 = a3 = 0.0
+        e0 = 1.0
+        for _ in range(b):
+            n0 = omq * a0 + e0 * s0 + a0 * s0 + a3 * s3
+            n1 = omq * a1 + e0 * s1 + a1 * s1 + a2 * s2
+            n2 = omq * a2 + e0 * s2 + a0 * s3 + a3 * s0
+            n3 = omq * a3 + e0 * s3 + a1 * s2 + a2 * s1
+            a0, a1, a2, a3 = n0, n1, n2, n3
+            e0 *= omq
+        return a0, a1, a2, a3
+
+    # Verify step_fast matches noisy_accumulator_step identically before scanning
+    test_p = (0.52, 0.14, 0.11, 0.07)
+    for b_chk in (2, 5, 8):
+        p_ref = noisy_accumulator_step(test_p, (0.91, 0.91, 0.91), b_chk, pg=1.0, mode="repeated_dejmps")
+        p_fst = step_fast(*test_p, 0.91, b_chk)
+        assert max(abs(x - y) for x, y in zip(p_ref, p_fst)) < 1e-15
+
     rows = []
     for b in range(2, 9):
         lo, hi = 0.5, 1.0
         for _ in range(45):
-            mid = (lo + hi) / 2
-            p = (1.0, 0.0, 0.0, 0.0)
-            for _ in range(12000):
-                p = noisy_accumulator_step(p, (mid, mid, mid), b, pg=1.0, mode="repeated_dejmps")
-                q = sum(p)
-                if q <= 1e-12 or p[0] / q < 0.35:
-                    break
-            q = sum(p)
-            fbar = p[0] / q if q > 1e-12 else 0.25
+            mid = 0.5 * (lo + hi)
+            p0, p1, p2, p3 = 1.0, 0.0, 0.0, 0.0
+            for _ in range(20000):
+                p0, p1, p2, p3 = step_fast(p0, p1, p2, p3, mid, b)
+            q = p0 + p1 + p2 + p3
+            fbar = p0 / q if q > 1e-12 else 0.25
             if fbar > 0.5:
                 hi = mid
             else:

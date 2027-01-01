@@ -117,5 +117,11 @@ def test_werner_curves_and_landscape_provenance_consistency():
     with land_path.open(encoding="utf-8", newline="") as fh:
         land_rows = {int(r["b"]): r for r in csv.DictReader(fh)}
     assert all(r["axis_regime"] != "chaotic" for r in land_rows.values())
+    for r in land_rows.values():
+        c_ab = float(r["c_abort_local"])
+        c_th = float(r["c_abort_thinned"])
+        assert c_th <= c_ab + 1e-15
+        if abs(float(r["theta_opt"]) - 1.0) < 1e-12:
+            assert abs(c_th - c_ab) < 1e-15
     assert abs(float(land_rows[25]["theta_opt"]) - 0.83) < 1e-9
-    assert abs(float(land_rows[40]["theta_opt"]) - 0.84) < 1e-9
+    assert abs(float(land_rows[40]["theta_opt"]) - 0.845) < 1e-9

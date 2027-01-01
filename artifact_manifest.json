@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.3.1",
   "repository": "https://github.com/hojiahao/stochastic-concurrence-percolation",
   "files": {
     ".gitattributes": {
@@ -16,7 +16,7 @@
     },
     "CITATION.cff": {
       "bytes": 406,
-      "sha256": "55205e39d2e48e43172b3c71a0fb3094b9115a9ad6cca85f8389d4c5888d8157"
+      "sha256": "4baccbd52ed9cfc1bac3bd5fb8d7858f5cab030c7fe7d8fa5198699685edf93a"
     },
     "DATA_LICENSE.md": {
       "bytes": 415,
@@ -51,8 +51,8 @@
       "sha256": "c9615e8845814c8deb84683a46f8d62012c27dd375d94d76585242d2a49a375d"
     },
     "experiments/build_round9_figures.py": {
-      "bytes": 16096,
-      "sha256": "7b5ae08a177c5e309f6778b6004f497c3524eec7bbf57c6253249320bd56cfc7"
+      "bytes": 16151,
+      "sha256": "1ca76b3104a8f887ef8b24f0affba3c12ab6cfd92c57d6b7020f6f164f79c5c5"
     },
     "experiments/build_validation_figure.py": {
       "bytes": 4449,
@@ -71,8 +71,8 @@
       "sha256": "e316d722e76d5254ed480b701ee856dd68c35d179bf138e58e8bd3c103d56625"
     },
     "experiments/round10_rank4_extensions.py": {
-      "bytes": 17320,
-      "sha256": "75a1789df72c814c8f0e22886fa5cbef7ff2c1d085237490a6bc9676b0978008"
+      "bytes": 18367,
+      "sha256": "ad937a692af9005feb29797822a52d52deebb15540526600bb76715cedfe9bf7"
     },
     "experiments/round2_protocol_scan.py": {
       "bytes": 5207,
@@ -107,8 +107,8 @@
       "sha256": "9a602bf895abd888d67ae53f67fa35637f7a94d179c3581eb79d65775ccd36ea"
     },
     "experiments/round9_rank4_audit.py": {
-      "bytes": 20164,
-      "sha256": "6d83145a78f221be5a1498881f974c8674d75ce9a239fb64a77ad542980ee45a"
+      "bytes": 20678,
+      "sha256": "cd23aa2f4b1e8d375a845853a0ca5623c0590f3fa6ccc9f4187bf848e73e4769"
     },
     "experiments/validate_stochastic_tree.py": {
       "bytes": 7428,
@@ -127,12 +127,12 @@
       "sha256": "3ad2e89323162695e464c7b060eef0481df4296e9b05f911fedc9a7b92976491"
     },
     "README.md": {
-      "bytes": 7232,
-      "sha256": "022b4d76703d6edd5ff48fd80ae583f12912bf3349613a2d55a414d5b5cf4fa5"
+      "bytes": 7504,
+      "sha256": "adb7428f2f1385971875df7640b55b0d750ad98a74e97c0573d9c08dea647a4d"
     },
     "REPRODUCIBILITY.md": {
-      "bytes": 6217,
-      "sha256": "c37b160e895a56f378658db90c5b5910b5a337360ea0f087af9a13305757172b"
+      "bytes": 6339,
+      "sha256": "b73692d44f27a4071b835a7f5e120a4db47424059c8ccd820936a0005602d659"
     },
     "requirements.txt": {
       "bytes": 105,
@@ -187,28 +187,28 @@
       "sha256": "63ca4a2c2ebaec03f74843318e83729ec0c45abdf6a986b3ec2236f87ba44f1b"
     },
     "results/figures/quantum_landscape_main.csv": {
-      "bytes": 7467,
-      "sha256": "056e052300d0874e6edeffae2a00f38fd46b545868f661c30eea697f6ef5ca0c"
+      "bytes": 7471,
+      "sha256": "562e418b5aa6f9ff2f1bbfab23f8dab26ad803be3dfedf31c072893521f57bcb"
     },
     "results/figures/quantum_landscape_maj.csv": {
-      "bytes": 2120,
-      "sha256": "f8881e50dfbf1739f1b7fef7f8fc7863e37a182a5b6de6f3045673d80e70a19f"
+      "bytes": 2122,
+      "sha256": "0c71c97068ccafe7d9dbb22fcb0b27761fd109d75ac72e73251df7484a2b813b"
     },
     "results/figures/quantum_landscape_reversal.pdf": {
-      "bytes": 89140,
-      "sha256": "53f0ac352718a32d55478f2fc5c3c922427a5c43ddbb5af07cc02744f576b102"
+      "bytes": 89003,
+      "sha256": "313dca04dad6a7075a929fc0e7c7d219aaedff523d5bb4015179aa7c7b6e16b5"
     },
     "results/figures/quantum_landscape_reversal.tex": {
-      "bytes": 5588,
-      "sha256": "f4bd74c7a5032783b6abb987ee1d57974cbb411adced167564d71456eda8d37e"
+      "bytes": 5591,
+      "sha256": "401c5f1653f81f388bd299c71babaf59c874563639835fb6f083b2c41fdb336f"
     },
     "results/figures/quantum_landscape_reversal_manifest.json": {
       "bytes": 590,
-      "sha256": "d12504a7f971bd3d9e48839469f73047adc9315e4d6a8c6d30ea8d19254ae3e8"
+      "sha256": "ebf9c6ce6d56c52332416ac3e6feff318a62de3fbb658293e52b96a868e2e8d6"
     },
     "results/figures/quantum_landscape_thinned.csv": {
-      "bytes": 5257,
-      "sha256": "b3624a8bbb7f5632622868acc72565cc03367c90a6d1908597ab203ca04d54fa"
+      "bytes": 5261,
+      "sha256": "1d4145e58552ae44a5b2b30a6814f45415be08e7e4bce4c7369f91c28d15bc13"
     },
     "results/figures/quantum_protocol.pdf": {
       "bytes": 129709,
@@ -243,16 +243,16 @@
       "sha256": "9ed2c7f5bcd30ddfe2ba63599ba31d298b27df4d2881f0d095f24257dbf5ac31"
     },
     "results/figures/quantum_rank4_werner.pdf": {
-      "bytes": 107571,
-      "sha256": "fca212a6c5acb3ed537ec2d81a85df379bb449ccff736fa3476e4f2809b01775"
+      "bytes": 107640,
+      "sha256": "437745c0e25bcecf731febd03754b4c4f80c533c8bbaca536fcb9e1bdce51347"
     },
     "results/figures/quantum_rank4_werner.tex": {
-      "bytes": 4097,
-      "sha256": "9c316d74e749afd400b462fd6378dff6d022c026ae8b527441c43b77deb6b732"
+      "bytes": 4104,
+      "sha256": "6a9f6631349e774fa2df8c83222f456458bd2405ce7506a499c45ed989781f41"
     },
     "results/figures/quantum_rank4_werner_manifest.json": {
       "bytes": 693,
-      "sha256": "5ba31c3b2c25c369a46e2ae26344c8807f356bad47fc099093b80417fc9aa467"
+      "sha256": "d69dad98a1f748b3242e9ae6495895398bed1eb5cff92963b5ffd8f9b8739655"
     },
     "results/figures/quantum_recovery_reversal.pdf": {
       "bytes": 139140,
@@ -304,7 +304,7 @@
     },
     "results/figures/quantum_werner_thresholds.csv": {
       "bytes": 594,
-      "sha256": "ec557a980c23888855d4d9a6c348eca515e5514517f37c615ce5f566b3917688"
+      "sha256": "7d1f091d428b0dd018251fe8ea55c2a3f6401f3fec38fc06b13122e00f3a514a"
     },
     "results/figures/round2_depth_trace.csv": {
       "bytes": 1281,
@@ -583,16 +583,16 @@
       "sha256": "14c98f7163bfcdc15ead80e9f9034f1066c1046af7bb25049bee5b953e8704ea"
     },
     "results/round10_rank4_ext/repeated_dejmps_werner.csv": {
-      "bytes": 782,
-      "sha256": "4e49a1d1a498a796c6bc3e970966172ae151bde015a6ba78c93b258f832bd303"
+      "bytes": 799,
+      "sha256": "142d679c797823eaed575d5e97b7432b878752f52e985e19692094298dba6107"
     },
     "results/round10_rank4_ext/summary.json": {
-      "bytes": 11749,
-      "sha256": "17cc01d8ebdbbf68fa03565cf634e2429d760f5b32b1163d539e3bbf1065d9e3"
+      "bytes": 11766,
+      "sha256": "a2c7b9920da8caa3f198cae7a27ae6e11ef7c0b9b4d67410c76cb728f66c5d80"
     },
     "results/round10_werner_cert/certify_werner.py": {
-      "bytes": 20476,
-      "sha256": "a569ee482e6d04b8b06a6ec908c12c6953e2056a5346c1d5bf028595144e571a"
+      "bytes": 20520,
+      "sha256": "14df566143e7a518337ceb49c9fe611cf7a81a8c42c97171c3ff96980aa5b468"
     },
     "results/round10_werner_cert/werner_4d_certificates.json": {
       "bytes": 5797,
@@ -1055,20 +1055,20 @@
       "sha256": "8b3b1109322311378a1c9a475a3867c8daaf36f819d573524369679012d7bd9d"
     },
     "results/round9_global_landscape/branch_landscape.csv": {
-      "bytes": 7467,
-      "sha256": "056e052300d0874e6edeffae2a00f38fd46b545868f661c30eea697f6ef5ca0c"
+      "bytes": 7471,
+      "sha256": "562e418b5aa6f9ff2f1bbfab23f8dab26ad803be3dfedf31c072893521f57bcb"
     },
     "results/round9_global_landscape/compute_landscape.py": {
-      "bytes": 11853,
-      "sha256": "399e81e112c3de14d4fe58433eda569f732d40d2435e48b967d35ac13de160a1"
+      "bytes": 12698,
+      "sha256": "72e5cd929647017d145f2687eb7fe122098384cb58cdbbc78ffb7c394128e670"
     },
     "results/round9_global_landscape/resource_budget.csv": {
       "bytes": 11877,
       "sha256": "c83d90ad10b21208a42fd2e6dc559a876c1ee11061352bf41dfb3f2893e97f5a"
     },
     "results/round9_rank4/audit.json": {
-      "bytes": 14880,
-      "sha256": "ce0f38b1a291e826b0d7586e9816d2bdf6a82d4266b3be52a4dccc7d9a5c07c1"
+      "bytes": 14677,
+      "sha256": "9aeeebfe81148cea1dc6570514111dd633f22c3b105e5fc40623448208a04739"
     },
     "results/round9_rank4/biased_pauli_thresholds.csv": {
       "bytes": 943,
@@ -1079,8 +1079,8 @@
       "sha256": "e5729bcae3ac2a9b7c342b4b689b45516f9e765d1f86390f9f3e1c566b474e59"
     },
     "results/round9_rank4/werner_thresholds.csv": {
-      "bytes": 2987,
-      "sha256": "7127db1135a92a525ceb82f74cea0487fe9c4fecce7700aabc4a91ebcf95b805"
+      "bytes": 2784,
+      "sha256": "5340e7181f6aad6169416c913d817eafe0a2a09ed3cb15b134253c1c31cf1417"
     },
     "results/round9_reversal/certify_reversal.py": {
       "bytes": 17202,
@@ -1179,8 +1179,8 @@
       "sha256": "cafc39ca25e511ca2a730cfa197b203ca7f58a85ec4e268172e99d77e5ae3c8b"
     },
     "tests/test_round10_extensions.py": {
-      "bytes": 5056,
-      "sha256": "4effdd67abd30b13c786bfbd6f8e31f2da15c084b2dab5809a7eb38133d07641"
+      "bytes": 5307,
+      "sha256": "39229ec924d551cb96590988668a57ea82f2c06e03935f5ebc95881323d47008"
     },
     "tests/test_self_averaging.py": {
       "bytes": 2046,

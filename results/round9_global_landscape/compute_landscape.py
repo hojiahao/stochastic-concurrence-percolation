@@ -198,11 +198,15 @@ def compute_branch_landscape():
                 break
         regime = f"period-{period}" if period > 0 else ("irregular" if lyap_q > 1e-4 else "high-period")
 
-        # 2. Active random-thinning optimization from q_0 = 1 (keep each child independently with prob theta)
+        # 2. Active random-thinning optimization from q_0 = 1 (keep each child independently with prob theta).
+        # First screen theta in [0.25, 0.995] on a 4,096 + 4,096 window, then re-evaluate the top candidates
+        # on the EXACT same 16,384 + 16,384 window used for c_abort_local so window variance never creates
+        # a spurious improvement at theta = 1.
         best_c_thin = c_abort_local
         best_theta = 1.0
         if b >= 12:
-            for ti in range(50, 201):
+            screened = []
+            for ti in range(50, 200):
                 th = ti / 200.0
                 qt = 1.0
                 for _ in range(4096):
@@ -214,6 +218,19 @@ def compute_branch_landscape():
                     lt += math.log(b * th) + (b - 1) * math.log(1.0 - th * qt / 2.0)
                     qt = f_abort_stable(b, th * qt)
                 ct = math.exp(-lt / 4096)
+                screened.append((ct, th))
+            screened.sort(key=lambda pair: pair[0])
+            for _, th in screened[:8]:
+                qt = 1.0
+                for _ in range(16384):
+                    qt = f_abort_stable(b, th * qt)
+                if qt < 1e-14:
+                    continue
+                lt = 0.0
+                for _ in range(N_meas):
+                    lt += math.log(b * th) + (b - 1) * math.log(1.0 - th * qt / 2.0)
+                    qt = f_abort_stable(b, th * qt)
+                ct = math.exp(-lt / N_meas)
                 if ct < best_c_thin:
                     best_c_thin = ct
                     best_theta = th

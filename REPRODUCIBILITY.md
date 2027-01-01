@@ -1,4 +1,4 @@
-# Reproducibility Map (`v0.3.0`)
+# Reproducibility Map (`v0.3.1`)
 
 This index maps every theorem, proposition, table, and figure in **Beyond Self-Averaging: Critical Behavior of Mixed-State Entanglement Percolation under Stochastic Purification** to the exact script, data artifact, and unit test that verifies it. All commands run from the repository root.
 
@@ -31,10 +31,10 @@ Expected result: **114 passed** (covers exact rank-2 & rank-4 closures, density-
 | **Fig. 1** (`quantum_protocol.pdf`) | `experiments/build_quantum_protocol_figure.py` | Vector TikZ diagram |
 | **Fig. 2** (`quantum_global_results.pdf`) | `experiments/build_quantum_main_figures.py` | `src/stochastic_tree.py` + Round 3–5 certificates |
 | **Fig. 3** (`round7_mechanism.pdf`) | `experiments/build_round7_mechanism_figure.py` | `results/round7_mechanism/mechanism_certificate.json`, `results/round7_cross_background/local_probes.csv` |
-| **Fig. 4** (`quantum_landscape_reversal.pdf`) | `experiments/build_round9_figures.py` | `results/round9_global_landscape/branch_landscape.csv` ($q_0=1$), `results/round9_reversal/reversal_certificates.json` |
+| **Fig. 4** (`quantum_landscape_reversal.pdf`) | `experiments/build_round9_figures.py` | `results/round9_global_landscape/branch_landscape.csv` ($q_0=1$, unified $32{,}768$-step window), `results/round9_reversal/reversal_certificates.json` |
 | **Fig. 5** (`quantum_recovery_reversal.pdf`) | `experiments/build_quantum_recovery_figure.py` | 80-digit mpmath trajectories + Round 9 / upgrade recovery certificates |
 | **Fig. 6** (`quantum_quality_boundaries.pdf`) | `experiments/build_quantum_main_figures.py` | `results/round8_quality_theory/quality_boundaries.csv`, `finite_depth_endpoint_certificate.json` |
-| **Fig. 7** (`quantum_rank4_werner.pdf`) | `experiments/build_round9_figures.py` | `results/round9_rank4/werner_thresholds.csv`, `werner_curves.csv` (64-layer tail window after $10^4$ layers, no early break), `results/round10_rank4_ext/repeated_dejmps_werner.csv` |
+| **Fig. 7** (`quantum_rank4_werner.pdf`) | `experiments/build_round9_figures.py` | `results/round9_rank4/werner_thresholds.csv` ($20{,}000$-layer bisection, no early break), `werner_curves.csv` (64-layer tail window after $10^4$ layers, no early break), `results/round10_rank4_ext/repeated_dejmps_werner.csv` ($20{,}000$-layer bisection, no early break) |
 | **Fig. 8** (`round8_quality_convergence.pdf`) | `experiments/build_round8_quality_figure.py` | `results/round8_quality_convergence/main/summary.csv` & `runs.csv` |
 | **Fig. 9** (`branching_diagnostics.pdf`) | `results/quantum_upgrade_branching/build_branching_figure.py` | `results/quantum_upgrade_branching/` |
 | **Deterministic 1D tails & correlated-error check** (Sec. 9) | `results/round9_deterministic_tails/deterministic_solver.py` | `results/round9_deterministic_tails/deterministic_tails.csv`, `cycle_sensitivity.csv` |

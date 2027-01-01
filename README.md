@@ -3,7 +3,7 @@
 Research code and data for **Beyond Self-Averaging: Critical Behavior of
 Mixed-State Entanglement Percolation under Stochastic Purification**, by Jiahao He.
 
-This `v0.3.0` release accompanies the restructured manuscript. It is a
+This `v0.3.1` release accompanies the restructured manuscript. It is a
 research artifact, not an accepted publication. Exact results concern declared
 instruments on independent, resource-disjoint tree modules with a jointly
 operable target meganode (ideal local operations for the rank-two theorems,
@@ -47,7 +47,7 @@ Saved PDFs are vector figures; raster previews are not figure inputs.
   certificates separate `b=5` extinction from `b=6` persistence across `[0.54, 0.555]`.
   Across `b=2..40` (evaluated uniformly from `q_0=1`), `compute_landscape.py` and
   `results/quantum_upgrade_branching/` compare abort, active random thinning
-  (`theta < 1`), sequential recovery, odd-`b` majority voting, effective-branch
+  (`theta <= 1`, re-evaluated on the identical 32,768-step window), sequential recovery, odd-`b` majority voting, effective-branch
   thresholds, EKPS (`1/sqrt(b)`), and matched leaf-resource budgets; high-branch
   irregular orbits are finite-window diagnostics and do not prove chaos.
 * **Double failure-rule reversal.** Exact rational Bernstein and interval-box
@@ -75,10 +75,11 @@ Saved PDFs are vector figures; raster previews are not figure inputs.
   rational `k`-step contractive parallelepipeds (`results/round10_werner_cert/certify_werner.py`)
   certify rotation-controlled Werner persistence versus exponential depolarization
   at `(b=3, w=23/25)` and cyclic-Clifford persistence at `(b=6, w=9/10)`. Finite-depth
-  numerical Werner threshold scans (`experiments/round9_rank4_audit.py`, 64-layer
-  tail averages after `10,000` layers without early stopping), noisy-CNOT gate-error
-  tolerances, and finite-depth rank-4 particle probes are explicitly distinguished
-  from the exact rational certificates.
+  numerical Werner threshold scans (`experiments/round9_rank4_audit.py` and
+  `experiments/round10_rank4_extensions.py`, 20,000-layer bisection without early
+  stopping plus 64-layer tail averages after `10,000` layers), noisy-CNOT depolarizing
+  error tolerances (`1 - p_g^max`), and finite-depth rank-4 particle probes are
+  explicitly distinguished from the exact rational certificates.
 
 See `REPRODUCIBILITY.md` for the complete theorem-, table-, and figure-to-script
 reproduction matrix.
@@ -114,12 +115,13 @@ rule, binary Fitch reconstruction, EKPS information contraction, full-distributi
 propagation, and single-step noisy Bell-diagonal / multi-axis Clifford purification
 maps---are attributed explicitly and not claimed as new.
 
-This is the `v0.3.0` artifact. `artifact_manifest.json` lists SHA-256 hashes
+This is the `v0.3.1` artifact. `artifact_manifest.json` lists SHA-256 hashes
 and byte counts; `CITATION.cff` records the same version. Code uses the MIT
 License; original numerical data and figure artwork use CC BY 4.0 (see
 `DATA_LICENSE.md`).
 
-Large-language-model assistance was used for literature work, mathematical
-exploration, implementation, computational checking, figure preparation and
-writing. Independent implementations here are computational checks, not
-independent human peer review.
+Large-language-model assistance was used for literature checks, exploratory
+derivations, code implementation, computational verification scripts, figure
+preparation, and manuscript drafting and editing. All analytical proofs were
+reviewed by the author, and independent implementations here are deterministic
+computational checks rather than independent human peer review.

@@ -333,51 +333,55 @@ def audit_exact_rational_closure_and_convexity():
 
 
 def scan_werner_phase_diagram():
-    """Scan Werner-state average-fidelity thresholds across b = 2..8 and rotations."""
+    """Scan Werner-state average-fidelity thresholds across b = 2..8 and rotations
+    using 20,000 exact layers without early stopping."""
     rows = []
+    bs = np.arange(2, 9)
     for rot in ("hadamard", "dejmps", "cyclic"):
-        for b in range(2, 9):
-            lo, hi = 0.5, 1.0
-            for _ in range(45):
-                mid = (lo + hi) / 2
-                q = mz = mx = my = 1.0
-                for _ in range(12000):
-                    q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (mid, mid, mid), b, rotation=rot)
-                    if average_fidelity(q, mz, mx, my) < 0.35:
-                        break
-                fbar = average_fidelity(q, mz, mx, my) if q > 1e-12 else 0.25
-                if fbar > 0.5:
-                    hi = mid
-                else:
-                    lo = mid
+        # Vectorized bisection across all b = 2..8 simultaneously at full 20,000 layers (no early break)
+        lo = np.full(len(bs), 0.5, dtype=np.float64)
+        hi = np.full(len(bs), 1.0, dtype=np.float64)
+        for _ in range(45):
+            mid = 0.5 * (lo + hi)
+            q = np.ones(len(bs), dtype=np.float64)
+            mz = np.ones(len(bs), dtype=np.float64)
+            mx = np.ones(len(bs), dtype=np.float64)
+            my = np.ones(len(bs), dtype=np.float64)
+            for _ in range(20000):
+                q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (mid, mid, mid), bs, rotation=rot)
+            fbar = np.where(q > 1e-12, average_fidelity(q, mz, mx, my), 0.25)
+            hi = np.where(fbar > 0.5, mid, hi)
+            lo = np.where(fbar > 0.5, lo, mid)
 
-            def eval_at(w):
-                q = mz = mx = my = 1.0
-                for _ in range(20000):
-                    q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (w, w, w), b, rotation=rot)
-                    if average_fidelity(q, mz, mx, my) < 0.26:
-                        break
-                q2, mz2, mx2, my2 = rank4_moment_step(q, mz, mx, my, (w, w, w), b, rotation=rot)
-                q3, mz3, mx3, my3 = rank4_moment_step(q2, mz2, mx2, my2, (w, w, w), b, rotation=rot)
-                f1 = average_fidelity(q, mz, mx, my) if q > 1e-12 else 0.25
-                f2 = average_fidelity(q2, mz2, mx2, my2) if q2 > 1e-12 else 0.25
-                res2 = max(abs(q3 - q), abs(mz3 - mz), abs(mx3 - mx), abs(my3 - my))
-                return q, f1, q2, f2, res2
+        def eval_vec(w_arr):
+            q = np.ones(len(bs), dtype=np.float64)
+            mz = np.ones(len(bs), dtype=np.float64)
+            mx = np.ones(len(bs), dtype=np.float64)
+            my = np.ones(len(bs), dtype=np.float64)
+            for _ in range(20000):
+                q, mz, mx, my = rank4_moment_step(q, mz, mx, my, (w_arr, w_arr, w_arr), bs, rotation=rot)
+            q2, mz2, mx2, my2 = rank4_moment_step(q, mz, mx, my, (w_arr, w_arr, w_arr), bs, rotation=rot)
+            q3, mz3, mx3, my3 = rank4_moment_step(q2, mz2, mx2, my2, (w_arr, w_arr, w_arr), bs, rotation=rot)
+            f1 = np.where(q > 1e-12, average_fidelity(q, mz, mx, my), 0.25)
+            f2 = np.where(q2 > 1e-12, average_fidelity(q2, mz2, mx2, my2), 0.25)
+            res2 = np.maximum.reduce([np.abs(q3 - q), np.abs(mz3 - mz), np.abs(mx3 - mx), np.abs(my3 - my)])
+            return q, f1, q2, f2, res2
 
-            w_above = min(1.0, hi + 1e-5)
-            w_below = max(0.0, lo - 1e-5)
-            qa, fa1, _, fa2, res2 = eval_at(w_above)
-            qb, fb1, _, fb2, _ = eval_at(w_below)
+        w_above = np.minimum(1.0, hi + 1e-5)
+        w_below = np.maximum(0.0, lo - 1e-5)
+        qa, fa1, _, fa2, res2 = eval_vec(w_above)
+        _, fb1, _, _, _ = eval_vec(w_below)
+        for i, b_val in enumerate(bs):
             rows.append({
                 "rotation": rot,
-                "b": b,
-                "w_c": hi,
-                "F_link_c": (1 + 3 * hi) / 4,
-                "F_bar_just_below": fb1,
-                "F_bar_just_above_even": fa1,
-                "F_bar_just_above_odd": fa2,
-                "q_just_above_even": qa,
-                "two_step_residual_above": res2,
+                "b": int(b_val),
+                "w_c": float(hi[i]),
+                "F_link_c": float((1.0 + 3.0 * hi[i]) / 4.0),
+                "F_bar_just_below": float(fb1[i]),
+                "F_bar_just_above_even": float(fa1[i]),
+                "F_bar_just_above_odd": float(fa2[i]),
+                "q_just_above_even": float(qa[i]),
+                "two_step_residual_above": float(res2[i]),
             })
 
     # Compute full F_bar(w) curves for b=3, 5, 6 (hadamard, dejmps, cyclic) WITHOUT early breaking:

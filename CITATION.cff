@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "Please cite the repository version used."
 title: "Beyond Self-Averaging: Stochastic Concurrence Percolation"
 type: software
-version: 0.3.0
+version: 0.3.1
 date-released: 2027-01-01
 authors:
   - family-names: He

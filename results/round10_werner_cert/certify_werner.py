@@ -3,7 +3,7 @@ and separation.
 
 Uses an explicit rational similarity matrix P (with exact rational inverse P^{-1})
 defining a parallelepiped E = {x_0 + P y : ||y||_inf <= r_y} and a small iterate k >= 1
-(k = 1 for real spectra, k = 3 for complex-conjugate cyclic spectra) on which the
+(k = 1 for real spectra, k = 2 for complex-conjugate cyclic spectra) on which the
 conjugated k-step map G^k(y) = P^{-1}(F^k(x_0 + P y) - x_0) satisfies:
     ||G^k(0)||_inf + ||D(G^k)(B_y)||_inf * r_y < r_y,    rho_k := ||D(G^k)(B_y)||_inf < 1,
 and ||G(0)||_inf + ||DG(B_y)||_inf * (||G^k(0)||_inf / (1 - rho_k)) < r_y.
@@ -20,11 +20,11 @@ rational interval propagation on the grid of denominator 10^140.
 
 Certifies rigorously:
 1. At b = 3, w = 23/25 = 0.92 (F_link = 47/50 = 0.94):
-   - Cyclic Clifford (SH x S^dag H): inf_{n>=0} F_bar_n > 4/5 and inf_{n>=0} E[C 1_A] > 2/5.
+   - Cyclic Clifford (SH x S^dag H): inf_{n>=0} F_bar_n > 0.8878 (> 4/5) and inf_{n>=0} E[C 1_A] > 0.5796 (> 1/2).
    - Bilateral Hadamard (H x H): F^n(1,1,1,1) -> (4/7, 0, 0, 0) exponentially, F_bar_n -> 1/4.
    - DEJMPS batch (R_x(pi/2) x R_x(-pi/2)): F^n(1,1,1,1) -> (4/7, 0, 0, 0) exponentially, F_bar_n -> 1/4.
 2. At b = 6, w = 9/10 = 0.90 (F_link = 37/40 = 0.925):
-   - Cyclic Clifford (SH x S^dag H): inf_{n>=0} F_bar_n > 4/5 and inf_{n>=0} E[C 1_A] > 3/10.
+   - Cyclic Clifford (SH x S^dag H): inf_{n>=0} F_bar_n > 0.8469 (> 4/5) and inf_{n>=0} E[C 1_A] > 0.3348 (> 3/10).
 """
 from __future__ import annotations
 

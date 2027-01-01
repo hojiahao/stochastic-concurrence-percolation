@@ -28,12 +28,12 @@
 \node[anchor=west,font=\bfseries\fontsize{10}{11}\selectfont] at (94mm,76mm) {b};
 
 \node[anchor=west,font=\fontsize{9}{10}\selectfont] at (15mm,76mm) {Werner-state thresholds across rotations};
-\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {Sharp jump in average fidelity};
+\node[anchor=west,font=\fontsize{9}{10}\selectfont] at (106mm,76mm) {Abrupt transition in average fidelity};
 \begin{axis}[base,at={(16mm,17mm)},anchor=south west,
  xmin=1.8,xmax=8.2,ymin=0.835,ymax=0.986,
  xtick={2,3,4,5,6,7,8},
  ytick={0.84,0.86,0.88,0.90,0.92,0.94,0.96,0.98},yticklabels={0.84,0.86,0.88,0.90,0.92,0.94,0.96,0.98},
- xlabel={Bulk branching number $b$},ylabel={Critical Werner parameter $w_c$},
+ xlabel={Bulk branching number $b$},ylabel={Numerical threshold $w_c$},
  legend style={at={(0.99,0.985)},anchor=north east,legend columns=2,
  column sep=2pt,font=\fontsize{6.3}{7.3}\selectfont}]
 \addplot[blue,mark=*,mark size=1.6pt,line width=1.0pt]
@@ -75,6 +75,6 @@
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
  at (16mm,5mm) {Link fidelity $F_{\rm link}=(1+3w)/4$; exact 4D Pauli recursion};
 \node[anchor=west,text=muted,font=\fontsize{7.5}{8.5}\selectfont]
- at (108mm,5mm) {64-layer tail average after $10^4$ layers; sharp jump at $w_c$};
+ at (108mm,5mm) {64-layer tail average after $10^4$ layers; steep transition at $w_c$};
 \end{tikzpicture}
 \end{document}
